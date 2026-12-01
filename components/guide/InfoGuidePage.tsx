@@ -1,9 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Container } from "@/components/layout/Container";
-import { RichContent } from "@/components/ui/RichContent";
+import { ArticleHtml } from "@/components/ui/ArticleHtml";
 import { AffiliateDisclosureBar } from "@/components/affiliate/AffiliateDisclosureBar";
 import { SITE_URL } from "@/lib/seo";
+import { getDefaultAuthor } from "@/data/authors";
 
 // ─── Informational guide served via the dynamic registry ───
 // data/guides/<slug>.ts exports kind = "info" plus pre-sanitised article HTML.
@@ -74,6 +75,7 @@ export function InfoGuidePage({ slug, guide }: { slug: string; guide: InfoGuideM
   const products = guide.products ?? [];
   const shopGuides = guide.shopGuides ?? [];
   const byId = new Map(products.map((p) => [p.id, p]));
+  const author = getDefaultAuthor();
 
   // Split article HTML on product markers: even indexes are HTML, odd are product ids.
   const parts = html.split(PRODUCT_MARKER);
@@ -85,7 +87,7 @@ export function InfoGuidePage({ slug, guide }: { slug: string; guide: InfoGuideM
     description: metaDescription,
     datePublished: lastUpdated,
     dateModified: lastUpdated,
-    author: { "@type": "Person", name: "Jamie Cole", url: `${SITE_URL}/author/jamie-cole` },
+    author: { "@type": "Person", name: author.name, jobTitle: author.role, url: `${SITE_URL}/author/${author.slug}` },
     publisher: { "@type": "Organization", name: "ChairAdviser", url: SITE_URL },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/guide/${slug}` },
   };
@@ -104,7 +106,7 @@ export function InfoGuidePage({ slug, guide }: { slug: string; guide: InfoGuideM
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <Container className="py-12 max-w-3xl">
+      <Container narrow className="py-12">
         <nav className="flex items-center gap-1.5 text-xs text-ink-muted mb-6">
           <Link prefetch={false} href="/" className="hover:text-brand transition-colors">Home</Link>
           <span>/</span>
@@ -123,7 +125,7 @@ export function InfoGuidePage({ slug, guide }: { slug: string; guide: InfoGuideM
           <p className="text-lg text-ink-secondary leading-relaxed">{metaDescription}</p>
           <p className="text-xs text-ink-muted mt-4">
             By{" "}
-            <Link prefetch={false} href="/author/jamie-cole" className="hover:text-brand">Jamie Cole</Link>
+            <Link prefetch={false} href={`/author/${author.slug}`} className="hover:text-brand">{author.name}</Link>
             {" "}&middot; Updated {lastUpdated}
           </p>
         </header>
@@ -143,7 +145,7 @@ export function InfoGuidePage({ slug, guide }: { slug: string; guide: InfoGuideM
               const product = byId.get(part);
               return product ? <InlineProductCard key={`p-${i}`} product={product} /> : null;
             }
-            return part.trim() ? <RichContent key={`h-${i}`} html={part} /> : null;
+            return part.trim() ? <ArticleHtml key={`h-${i}`} html={part} /> : null;
           })}
         </article>
 

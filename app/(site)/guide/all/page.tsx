@@ -8,7 +8,7 @@ import { categories } from "@/data/categories";
 export const revalidate = 604800;
 
 export const metadata: Metadata = buildMetadata({
-  title: "All Buying Guides",
+  title: "All Chair Guides",
   description:
     "Every ChairAdviser buying guide in one place, organised by category: office chairs, gaming chairs, recliners, dining seating, outdoor chairs and accessories.",
   path: "/guide/all",
@@ -32,14 +32,14 @@ export default async function AllGuidesPage() {
       <nav className="flex items-center gap-1.5 text-xs text-ink-muted mb-6">
         <Link prefetch={false} href="/" className="hover:text-brand transition-colors">Home</Link>
         <span>/</span>
-        <Link prefetch={false} href="/guide" className="hover:text-brand transition-colors">Buying Guides</Link>
+        <Link prefetch={false} href="/guide" className="hover:text-brand transition-colors">Guides</Link>
         <span>/</span>
         <span className="text-ink">All Guides</span>
       </nav>
 
       <div className="mb-10 max-w-3xl">
-        <span className="text-xs font-bold uppercase tracking-widest text-brand">Buying Guides</span>
-        <h1 className="text-4xl font-bold text-ink mt-3 mb-4 tracking-tight">All Buying Guides</h1>
+        <span className="text-xs font-bold uppercase tracking-widest text-brand">Guides</span>
+        <h1 className="text-4xl font-bold text-ink mt-3 mb-4 tracking-tight">All Chair Guides</h1>
         <p className="text-lg text-ink-secondary leading-relaxed">
           Every guide we&apos;ve published, {totalGuides} in total, organized by category. Jump to a
           section below or use your browser&apos;s find-on-page to search by product name.

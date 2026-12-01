@@ -10,7 +10,7 @@ import { categories } from "@/data/categories";
 export const revalidate = 604800;
 
 export const metadata: Metadata = buildMetadata({
-  title: "All Buying Guides - Easier-to-Use Home Products",
+  title: "All Chair Guides",
   description:
     "Every ChairAdviser buying guide: office chairs, gaming chairs, recliners, dining seating, outdoor chairs and accessories, compared on support and build.",
   path: "/guide",
@@ -63,7 +63,7 @@ function GuideCard({ guide, priority = false }: { guide: { slug: string; title: 
         </p>
         <div className="flex items-center justify-between pt-2 border-t border-border mt-auto">
           <span className="text-xs text-ink-muted">
-            {guide.recommendedProductIds.length > 0 ? `${guide.recommendedProductIds.length} picks evaluated` : "Full buying guide"}
+            {guide.recommendedProductIds.length > 0 ? `${guide.recommendedProductIds.length} picks evaluated` : "In-depth guide"}
           </span>
           <span className="text-xs font-semibold text-brand group-hover:text-brand-dark transition-colors flex items-center gap-0.5">
             Read guide
@@ -100,10 +100,10 @@ export default async function BuyingGuidesIndexPage() {
     <Container className="py-14">
       {/* Header */}
       <div className="mb-10 max-w-3xl">
-        <span className="text-xs font-bold uppercase tracking-widest text-brand">Buying Guides</span>
-        <h1 className="text-4xl font-bold text-ink mt-3 mb-4 tracking-tight">Buying Guides</h1>
+        <span className="text-xs font-bold uppercase tracking-widest text-brand">Guides</span>
+        <h1 className="text-4xl font-bold text-ink mt-3 mb-4 tracking-tight">Chair Guides</h1>
         <p className="text-lg text-ink-secondary leading-relaxed">
-          Honest picks for easy kitchen, easy cleaning, simple tech, and garden &amp; yard products. Updated regularly as better products appear.
+          How to choose, adjust, fix and care for a chair, plus the buying comparisons behind each recommendation. Updated as models and standards change.
         </p>
       </div>
 
@@ -115,7 +115,7 @@ export default async function BuyingGuidesIndexPage() {
               <h2 id="latest-guides" className="text-2xl font-bold text-ink tracking-tight mb-1">
                 Recently Updated
               </h2>
-              <p className="text-sm text-ink-secondary">Our {LATEST_COUNT} most recently updated buying guides.</p>
+              <p className="text-sm text-ink-secondary">Our {LATEST_COUNT} most recently updated guides.</p>
             </div>
             <span className="text-xs text-ink-muted hidden sm:block">{totalGuides} guides total</span>
           </div>

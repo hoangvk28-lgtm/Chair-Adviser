@@ -15,9 +15,12 @@ export function Container({
 }: ContainerProps) {
   return (
     <Tag
+      // A max-w-* passed in className wins outright. Emitting both it and the
+      // default would leave two same-specificity rules fighting, and which one
+      // applies then depends on stylesheet order rather than intent.
       className={clsx(
         "mx-auto w-full px-4 sm:px-6 lg:px-8",
-        narrow ? "max-w-3xl" : "max-w-7xl",
+        /\bmax-w-/.test(className ?? "") ? null : narrow ? "max-w-3xl" : "max-w-7xl",
         className
       )}
     >

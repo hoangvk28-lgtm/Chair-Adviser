@@ -48,7 +48,7 @@ export default async function HomePage() {
             </p>
             <div className="flex flex-wrap gap-3">
               <Link prefetch={false} href="/guide/all" className="inline-flex items-center gap-2 px-5 py-3 rounded-btn bg-cta hover:bg-cta-dark text-white font-semibold transition-colors">
-                Browse buying guides <span aria-hidden="true">→</span>
+                Browse chair guides <span aria-hidden="true">→</span>
               </Link>
               <Link prefetch={false} href="/how-we-review" className="inline-flex items-center px-5 py-3 rounded-btn border border-white/25 hover:bg-white/10 text-white font-semibold transition-colors">
                 How we rate chairs
@@ -116,7 +116,7 @@ export default async function HomePage() {
             <div className="flex items-end justify-between mb-8 gap-4">
               <div>
                 <p className="mf-spec uppercase text-cta mb-2">Freshly updated</p>
-                <h2>Latest buying guides</h2>
+                <h2>Latest chair guides</h2>
               </div>
               <Link prefetch={false} href="/guide/all" className="text-sm font-semibold text-cta hover:text-cta-dark">View all →</Link>
             </div>
