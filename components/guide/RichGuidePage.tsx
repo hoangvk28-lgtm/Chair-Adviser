@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
+import { AuthorAvatar } from "@/components/ui/AuthorAvatar";
 import { AtAGlance } from "@/components/product/AtAGlance";
 import { SpecComparisonTable, specComparisonColumns } from "@/components/guide/SpecComparisonTable";
 import { MobileProductCTA } from "@/components/guide/MobileProductCTA";
@@ -271,9 +272,7 @@ export function RichGuidePage({ slug, guide }: { slug: string; guide: RichGuideM
               <p className="text-lg text-white/70 max-w-2xl">{metaDescription}</p>
               <div className="flex flex-wrap items-center gap-x-6 gap-y-3 mt-6">
                 <Link prefetch={false} href={`/author/${author.slug}`} className="group flex items-center gap-3">
-                  <span className="relative w-11 h-11 rounded-full overflow-hidden ring-2 ring-cta shrink-0">
-                    <Image src={author.avatarUrl!} alt={author.name} fill sizes="44px" className="object-cover object-top" />
-                  </span>
+                  <AuthorAvatar src={author.avatarUrl!} alt={author.name} width={36} className="ring-2 ring-cta" />
                   <span className="leading-tight">
                     <span className="block text-sm font-semibold !text-white group-hover:!text-cta">By {author.name}</span>
                     <span className="block mf-spec text-white/55">{author.role}</span>
@@ -484,8 +483,8 @@ export function RichGuidePage({ slug, guide }: { slug: string; guide: RichGuideM
             </section>
 
             <section className="mb-14 rounded-card border border-border bg-surface p-6 flex flex-col sm:flex-row gap-5">
-              <Link prefetch={false} href={`/author/${author.slug}`} className="relative w-24 h-24 rounded-full overflow-hidden ring-4 ring-cta/30 shrink-0">
-                <Image src={author.avatarUrl!} alt={`${author.name}, ${author.role}`} fill sizes="96px" className="object-cover object-top" />
+              <Link prefetch={false} href={`/author/${author.slug}`} className="shrink-0">
+                <AuthorAvatar src={author.avatarUrl!} alt={`${author.name}, ${author.role}`} width={104} className="ring-4 ring-cta/30" />
               </Link>
               <div>
                 <p className="mf-spec uppercase text-cta mb-1">About the author</p>

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { Container } from "@/components/layout/Container";
+import { AuthorAvatar } from "@/components/ui/AuthorAvatar";
 import { getAuthorBySlug, authors } from "@/data/authors";
 import { categories } from "@/data/categories";
 import { getPublicGuides } from "@/lib/public-guides";
@@ -72,9 +73,13 @@ export default async function AuthorPage({ params }: Props) {
           </nav>
           <div className="grid md:grid-cols-[auto_1fr] gap-8 items-center">
             {author.avatarUrl && (
-              <div className="relative w-40 h-40 sm:w-48 sm:h-48 rounded-full overflow-hidden ring-4 ring-cta shadow-2xl">
-                <Image src={author.avatarUrl} alt={`${author.name}, ${author.role} at ChairAdviser`} fill sizes="192px" className="object-cover object-top" priority />
-              </div>
+              <AuthorAvatar
+                src={author.avatarUrl}
+                alt={`${author.name}, ${author.role} at ChairAdviser`}
+                width={200}
+                className="ring-4 ring-cta shadow-2xl"
+                priority
+              />
             )}
             <div>
               <p className="mf-spec uppercase text-cta mb-2">{author.role} · ChairAdviser</p>

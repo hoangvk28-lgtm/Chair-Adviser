@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Container } from "@/components/layout/Container";
+import { AuthorAvatar } from "@/components/ui/AuthorAvatar";
 import { ArticleHtml } from "@/components/ui/ArticleHtml";
 import { AffiliateDisclosureBar } from "@/components/affiliate/AffiliateDisclosureBar";
 import { SITE_URL } from "@/lib/seo";
@@ -123,11 +124,18 @@ export function InfoGuidePage({ slug, guide }: { slug: string; guide: InfoGuideM
           </div>
           <h1 className="text-3xl sm:text-4xl font-bold text-ink leading-tight tracking-tight mb-4">{guideTitle}</h1>
           <p className="text-lg text-ink-secondary leading-relaxed">{metaDescription}</p>
-          <p className="text-xs text-ink-muted mt-4">
-            By{" "}
-            <Link prefetch={false} href={`/author/${author.slug}`} className="hover:text-brand">{author.name}</Link>
-            {" "}&middot; Updated {lastUpdated}
-          </p>
+          <div className="flex items-center gap-3 mt-5">
+            {author.avatarUrl && (
+              <Link prefetch={false} href={`/author/${author.slug}`} className="shrink-0">
+                <AuthorAvatar src={author.avatarUrl} alt={`${author.name}, ${author.role}`} width={38} className="ring-1 ring-border" />
+              </Link>
+            )}
+            <p className="text-xs text-ink-muted leading-snug">
+              By{" "}
+              <Link prefetch={false} href={`/author/${author.slug}`} className="font-semibold text-ink hover:text-brand">{author.name}</Link>
+              <span className="block">{author.role} &middot; Updated {lastUpdated}</span>
+            </p>
+          </div>
         </header>
 
         {products.length > 0 && <AffiliateDisclosureBar className="mb-6" />}
