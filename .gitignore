@@ -1,0 +1,22 @@
+node_modules/
+.next/
+.env.local
+.env*.local
+*.tsbuildinfo
+.DS_Store
+npm-debug.log*
+.vercel/
+.vercel
+.env*
+
+/photo/
+!.env.example
+
+# clone pipeline scratch (keep specs only)
+scripts/clone/work/*
+!scripts/clone/work/*.spec.json
+build.log
+
+# Cloudflare / static export
+/out
+.wrangler

@@ -1,0 +1,158 @@
+# ChairAdviser
+
+Independent, spec-driven buying guides for office chairs, gaming chairs, recliners, dining and outdoor seating.
+
+Next.js 16 App Router, Tailwind v4, **static export**, deployed to **Cloudflare Pages**.
+
+---
+
+## 1. Architecture in one minute
+
+There is no database and no server. Every page is prerendered to plain HTML at build time.
+
+| Layer | Where |
+|---|---|
+| Brand name, tagline, Amazon tag, score weights | `lib/brand.ts` |
+| Categories and nav | `data/categories.ts`, `data/nav.ts` |
+| Author profile(s) | `data/authors.ts` |
+| Guide content, one file per guide | `data/guides/<slug>.ts` |
+| Which slugs the guide route serves | `data/dynamic-guides-registry.ts` |
+| Guide index used by sitemap, `/guide`, category pages | `data/guides.ts` |
+| Shared guide renderer | `components/guide/RichGuidePage.tsx` |
+| Header / footer / homepage copy | `lib/public-settings.ts`, `app/(site)/page.tsx` |
+| Metadata, canonical URLs, OG tags | `lib/seo.ts` (`buildMetadata()`) |
+
+`app/(site)/guide/[slug]/page.tsx` serves two things: a registered guide, or a
+category listing when the slug matches a category. `dynamicParams = false`, so
+anything else 404s.
+
+### Why static export
+
+Cloudflare Pages serves files. `output: "export"` in `next.config.ts` writes the
+whole site to `./out`. The consequences are permanent and worth remembering:
+
+- `headers()`, `redirects()` and `rewrites()` in `next.config.ts` do **nothing**.
+  Use `public/_headers` and `public/_redirects`, which Cloudflare reads.
+- No ISR, no `revalidate`, no API routes, no server actions, no middleware.
+- Every dynamic route needs an exhaustive `generateStaticParams()`.
+- Any route that renders at build time and is not a page (`app/icon.tsx`,
+  `app/apple-icon.tsx`, `app/opengraph-image.tsx`, `app/robots.ts`,
+  `app/sitemap.ts`) needs `export const dynamic = "force-static"`.
+- `next/image` optimisation is off; images are served as they are.
+
+---
+
+## 2. Local development
+
+```bash
+npm install
+cp .env.example .env.local     # set NEXT_PUBLIC_SITE_URL, optionally NEXT_PUBLIC_GA_ID
+npm run dev                    # http://localhost:3000
+```
+
+Checks before any commit:
+
+```bash
+npm run typecheck              # tsc --noEmit, must be clean
+npm run lint
+npm run build                  # writes ./out
+npm run preview                # serves ./out as Cloudflare will
+```
+
+---
+
+## 3. Adding a guide
+
+Three steps, in this order. All of them are zero-token scripts.
+
+```bash
+node scripts/build-guide.mjs <spec.json>          # -> data/guides/<slug>.ts
+node scripts/register-dynamic-guide.mjs <slug>    # -> dynamic-guides-registry.ts
+node scripts/register-new-guides.mjs <slug>       # -> data/guides.ts (sitemap + index)
+npm run build
+```
+
+The spec JSON shape is defined by `scripts/build-guide.mjs`. Required keys:
+
+`guideSlug`, `guideTitle`, `metaTitle`, `metaDescription`, `mainKeyword`,
+`categorySlug`, `lastUpdated`, `readTime`, `heroImage`, `introParagraphs[]`,
+`products[]`, `buyingCriteria[]`, `howWeEvaluated[]`, `howToChoose[]`, `faq[]`,
+`relatedGuides[]`. Optional: `expertTake`, `specDecoder[]`, `maintenance[]`.
+
+**Registry entries must stay literal** `() => import("./guides/exact-slug")`.
+A template-literal import (`import(\`./guides/${slug}\`)`) makes the bundler treat
+all of `data/guides/` as a glob and exhausts the build heap once the site grows.
+`register-dynamic-guide.mjs` already writes the correct form.
+
+### Content rules that apply to every guide
+
+- `guideTitle` always carries `(2026)`.
+- `metaTitle.length + 12 <= 60`. Check the number, do not eyeball it.
+- `metaDescription` between 120 and 160 characters.
+- Never display a price anywhere: no price badge, no price column, no dollar
+  figure in prose. The "Check price on Amazon" button covers it.
+- Never state an Amazon star rating or review count, in prose or as a field.
+  Qualitative framing ("well reviewed") is fine; the number is not.
+- Never write "we tested" or "we tried". Use "we evaluated", "we researched",
+  "based on published specs and buyer feedback".
+- No em dashes or en dashes in any public-facing text.
+- Every internal `<Link>` needs `prefetch={false}`.
+- Each product `description` is 3 paragraphs separated by `\n\n`, 8 to 10
+  sentences total. `pros`/`cons` stay short bullet fragments, roughly 60 to 90
+  characters, not paragraphs.
+- Every `howToChoose` row must end at a **named pick from this guide**, not
+  generic advice.
+- `faq` has 5 to 7 entries covering genuinely different angles.
+
+---
+
+## 4. Deploying to Cloudflare Pages
+
+### First time
+
+1. Push the repo to GitHub.
+2. Cloudflare dashboard, Workers & Pages, Create, Pages, Connect to Git.
+3. Build settings:
+   - Framework preset: **None**
+   - Build command: `npm run build`
+   - Build output directory: `out`
+   - Node version: 20 or newer (set `NODE_VERSION=20` as a build variable)
+4. Environment variables (Production and Preview):
+   - `NEXT_PUBLIC_SITE_URL=https://www.chairadviser.com`
+   - `NEXT_PUBLIC_GA_ID=` (optional)
+5. Custom domains: add `www.chairadviser.com`.
+6. Apex redirect: add a **Redirect Rule** in the Cloudflare dashboard,
+   `chairadviser.com/*` to `https://www.chairadviser.com/$1`, status 301. Do not
+   try to do this in `next.config.ts`, a static export ignores it.
+
+### Manual deploy from this machine
+
+```bash
+npm run deploy    # build + wrangler pages deploy out
+```
+
+`wrangler.toml` points at `.env.cloudflare`, an intentionally empty file, so
+wrangler never picks up `.env.local` and uploads local keys.
+
+### After launch
+
+- Submit `https://www.chairadviser.com/sitemap.xml` in Google Search Console
+  and Bing Webmaster Tools.
+- `public/_headers` carries the security headers and cache policy.
+- `public/_redirects` is where every renamed slug gets its 301. Never rename a
+  published slug without adding one.
+
+---
+
+## 5. Before launch, open items
+
+- [ ] Replace `AMAZON_ASSOCIATE_TAG` in `lib/brand.ts` once the chairadviser.com
+      Associates account is approved. It is currently the placeholder
+      `chairadviser-20` and every Amazon link on the site reads from it.
+- [ ] Confirm or remove the `@chairadviser` Twitter handle in `lib/seo.ts`.
+- [ ] Set a real contact address if `hello@chairadviser.com` is not live
+      (`lib/brand.ts`, and the contact page).
+- [ ] Add `NEXT_PUBLIC_GA_ID` once the GA4 property exists.
+- [ ] Review the author profile in `data/authors.ts`. Every claim there must be
+      true: do not add years of experience, certifications or employers that
+      cannot be backed up.
