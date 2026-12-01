@@ -44,7 +44,7 @@ export default function AboutPage() {
       <Container className="py-14 max-w-4xl">
         <section className="mb-14 space-y-4 text-[17px] text-ink-secondary leading-relaxed">
           <p>
-            Most product roundups stop at a feature list. We think that is where the useful part begins. A listing says "ergonomic", but the figure that decides whether you can sit flat-footed is the seat height range, and a 17 to 21 inch chair is a different purchase from an 18.5 to 22 inch one. A listing says "4D armrests", but what matters is whether they drop low enough to clear your desk. We write guides that make those differences obvious.
+            Most product roundups stop at a feature list. We think that is where the useful part begins. A listing says &ldquo;ergonomic&rdquo;, but the figure that decides whether you can sit flat-footed is the seat height range, and a 17 to 21 inch chair is a different purchase from an 18.5 to 22 inch one. A listing says &ldquo;4D armrests&rdquo;, but what matters is whether they drop low enough to clear your desk. We write guides that make those differences obvious.
           </p>
           <p>
             ChairAdviser is not a store. We do not sell, stock or ship anything. When you click a product link you go to a retailer, usually Amazon, and we may earn a small commission at no extra cost to you. That commission is how the site is funded, and it never decides which chair we recommend.

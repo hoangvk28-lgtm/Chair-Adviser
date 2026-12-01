@@ -6,8 +6,8 @@ interface LogoProps {
 }
 
 /**
- * ChairAdviser mark: a task-chair silhouette in profile (backrest with a
- * lumbar notch, seat, cylinder, base and casters) plus a two-tone
+ * ChairAdviser mark: a chair silhouette in profile (backrest with a
+ * lumbar notch, seat and two legs) plus a two-tone
  * "Chair" / "Adviser" wordmark. Pure SVG, no image asset.
  */
 export function Logo({ className, inverse = false, showWordmark = true }: LogoProps) {
@@ -23,13 +23,11 @@ export function Logo({ className, inverse = false, showWordmark = true }: LogoPr
       xmlns="http://www.w3.org/2000/svg"
     >
       <g transform="translate(18 18)">
-        <rect x="-11" y="-15" width="7.5" height="17" rx="3.4" fill={accent} />
-        <rect x="-9.6" y="-6.5" width="4.7" height="3" rx="1.5" fill={inverse ? "#1F2A33" : "#FFFFFF"} />
-        <rect x="-11" y="2" width="20" height="5" rx="2.4" fill={accent} />
-        <rect x="-1.9" y="7" width="3.8" height="6" rx="1.6" fill={ink} />
-        <rect x="-10.5" y="12.4" width="21" height="3.2" rx="1.6" fill={ink} />
-        <circle cx="-9" cy="16.2" r="1.9" fill={accent} />
-        <circle cx="9" cy="16.2" r="1.9" fill={accent} />
+        <rect x="-11.5" y="-15" width="6.5" height="18.5" rx="2.6" fill={accent} />
+        <rect x="-10.3" y="-5.5" width="4.1" height="2.6" rx="1.3" fill={inverse ? "#1F2A33" : "#FFFFFF"} />
+        <rect x="-11.5" y="3" width="22.5" height="5.5" rx="2.2" fill={accent} />
+        <rect x="-11.5" y="8.5" width="6" height="8.5" rx="2.2" fill={ink} />
+        <rect x="5" y="8.5" width="6" height="8.5" rx="2.2" fill={ink} />
       </g>
       {showWordmark && (
         <text x="44" y="25" fontFamily="Space Grotesk, system-ui, sans-serif" fontWeight="700" fontSize="20" letterSpacing="-0.02em">

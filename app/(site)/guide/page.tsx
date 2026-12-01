@@ -12,7 +12,7 @@ export const revalidate = 604800;
 export const metadata: Metadata = buildMetadata({
   title: "All Buying Guides - Easier-to-Use Home Products",
   description:
-    "All our buying guides for easy kitchen, easy cleaning, simple tech, and garden & yard products. Compared on ease of use, controls, setup, and value.",
+    "Every ChairAdviser buying guide: office chairs, gaming chairs, recliners, dining seating, outdoor chairs and accessories, compared on support and build.",
   path: "/guide",
 });
 

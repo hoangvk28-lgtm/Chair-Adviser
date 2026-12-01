@@ -6,6 +6,7 @@ import { categories } from "@/data/categories";
 import { getPublicGuides } from "@/lib/public-guides";
 import { RATING_CRITERIA } from "@/lib/brand";
 import { buildMetadata } from "@/lib/seo";
+import { CategoryArt, categoryArtColors } from "@/components/ui/CategoryArt";
 
 export const revalidate = 604800;
 
@@ -80,17 +81,29 @@ export default async function HomePage() {
           <h2 className="mb-8">Pick your seating category</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {categories.map((c) => (
-              <Link prefetch={false} key={c.slug} href={`/categories/${c.slug}`} className="group rounded-card bg-surface border border-border p-5 hover:border-cta hover:shadow-card-hover transition-all">
-                <div className="flex items-center justify-between mb-6">
-                  <span className="mf-spec text-ink-muted">{String(countFor(c.slug)).padStart(3, "0")} guides</span>
-                  <span className="text-cta transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
+              <Link prefetch={false} key={c.slug} href={`/categories/${c.slug}`} className="group flex flex-col rounded-card bg-surface border border-border overflow-hidden hover:border-cta hover:shadow-card-hover transition-all">
+                <div
+                  className="relative flex items-center justify-center h-40 border-b border-border"
+                  style={{ backgroundColor: categoryArtColors(c.slug).bg }}
+                >
+                  <div style={{ color: categoryArtColors(c.slug).ink }}>
+                    <CategoryArt slug={c.slug} className="h-32 w-auto transition-transform duration-300 group-hover:scale-105" />
+                  </div>
+                  <span className="absolute top-3 left-3 mf-spec px-2 py-0.5 rounded bg-surface/85 text-ink-secondary">
+                    {String(countFor(c.slug)).padStart(3, "0")} guides
+                  </span>
                 </div>
-                <h3 className="text-lg mb-2">{c.name}</h3>
-                <p className="text-sm text-ink-secondary mb-4">{c.shortDescription}</p>
-                <div className="flex flex-wrap gap-1.5">
-                  {(CATEGORY_SPECS[c.slug] ?? []).map((s) => (
-                    <span key={s} className="mf-spec px-2 py-0.5 rounded bg-bg border border-border text-ink-secondary">{s}</span>
-                  ))}
+                <div className="flex flex-col flex-1 p-5">
+                  <div className="flex items-start justify-between gap-3 mb-2">
+                    <h3 className="text-lg">{c.name}</h3>
+                    <span className="text-cta transition-transform group-hover:translate-x-1 shrink-0" aria-hidden="true">→</span>
+                  </div>
+                  <p className="text-sm text-ink-secondary mb-4 flex-1">{c.shortDescription}</p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {(CATEGORY_SPECS[c.slug] ?? []).map((s) => (
+                      <span key={s} className="mf-spec px-2 py-0.5 rounded bg-bg border border-border text-ink-secondary">{s}</span>
+                    ))}
+                  </div>
                 </div>
               </Link>
             ))}

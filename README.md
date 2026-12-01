@@ -19,6 +19,7 @@ There is no database and no server. Every page is prerendered to plain HTML at b
 | Which slugs the guide route serves | `data/dynamic-guides-registry.ts` |
 | Guide index used by sitemap, `/guide`, category pages | `data/guides.ts` |
 | Shared guide renderer | `components/guide/RichGuidePage.tsx` |
+| Category illustrations | `components/ui/CategoryArt.tsx` |
 | Header / footer / homepage copy | `lib/public-settings.ts`, `app/(site)/page.tsx` |
 | Metadata, canonical URLs, OG tags | `lib/seo.ts` (`buildMetadata()`) |
 
@@ -39,6 +40,23 @@ whole site to `./out`. The consequences are permanent and worth remembering:
   `app/apple-icon.tsx`, `app/opengraph-image.tsx`, `app/robots.ts`,
   `app/sitemap.ts`) needs `export const dynamic = "force-static"`.
 - `next/image` optimisation is off; images are served as they are.
+
+### Category artwork
+
+The six category cards on the homepage and `/categories` use inline SVG chair
+illustrations from `components/ui/CategoryArt.tsx`, one per category, with a
+panel tint and line colour from `categoryArtTheme` in the same file.
+
+They are drawn rather than photographed on purpose: the free photo pools for
+this niche (Wikimedia Commons, Openverse/Flickr) return amateur interiors,
+trade-show shots and catalogue scans, nearly all under CC BY or CC BY-SA, which
+would mean an attribution line under every card and a grid that does not hang
+together. Drawn art stays on brand, needs no extra request and no credit line.
+
+To move to real photos later, the clean route is Amazon product imagery through
+the Creators / Product Advertising API, or a paid stock licence. Add an `image`
+field to the category and render it in place of `<CategoryArt>`; nothing else in
+the card has to change.
 
 ---
 

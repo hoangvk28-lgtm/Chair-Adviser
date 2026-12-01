@@ -78,7 +78,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!category) return {};
   return buildMetadata({
     title: `${category.name} Buying Guides`,
-    description: `Browse ${category.name.toLowerCase()} buying guides and product reviews on ChairAdviser, compared on ease of use, setup, and long-term value.`,
+    description: `Browse ${category.name.toLowerCase()} buying guides and product reviews on ChairAdviser, compared on support, adjustment range, materials and long-term value.`,
     path: `/categories/${slug}`,
   });
 }
