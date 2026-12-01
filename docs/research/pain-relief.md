@@ -1,0 +1,21 @@
+# pain-relief cluster research
+- Top pages lead with adjustable lumbar (height AND depth); fixed lumbar is the common pitfall.
+- Seat depth should be judged against femur length; a chair with no seat depth adjustment fails shorter and taller sitters.
+- Seat pan too deep presses the back of the knee and pushes the sitter forward off the backrest; leave about 2 to 4 fingers behind the knee.
+- Seat too high lets feet dangle and loads the thighs; too low rotates the pelvis backward.
+- Waterfall front edge reduces pressure behind the thighs; hard flat edges are a trap for hamstring and sit-bone complaints.
+- Foam density matters: thin foam bottoms out and loads the sit bones within months; high-resilience molded foam holds shape longer.
+- Mesh seats spread load but can leave sit bones on the frame edge; foam is kinder at the tailbone.
+- Tilt that locks in several positions beats a free rock for people who need to unload the spine at set angles.
+- Headrests help neck and shoulder fatigue only if height and depth adjust; fixed headrests push the head forward.
+- Armrests that adjust in height, width and depth keep shoulders from shrugging; flip-up arms help under-desk fit but do not support loads.
+- Seat tilt forward is rare on budget chairs; most only recline the backrest.
+- "Ergonomic" and "4D" on a listing cover armrest axes only, not the quality of back support.
+- BIFMA with no number is not a standard; X5.1 covers durability and stability tests for general-purpose chairs.
+- Brand claims of "reduces pressure 50 percent" have no test published; buy on adjustment range, not percentages.
+- Gas cylinder class 3 and a metal-core base matter for sustained use and for heavier sitters.
+- Weight capacity of 330 to 400 lb does not mean the seat is wide enough; check seat width separately.
+- Sources are thin on clinical claims; sellers imply treatment. Seating mechanics are the only defensible claim; direct readers to a clinician for their own condition.
+- Movement matters more than any chair: change position often, stand regularly.
+- Year three failures: seat foam flattening, lumbar mechanism creep, armrest pad peeling, gas lift sink.
+- Test cheaply: return windows are the real safeguard because fit is personal.

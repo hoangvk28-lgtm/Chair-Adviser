@@ -26,3 +26,12 @@ build.log
 
 # Source bundles for the imported informational guides (published copies live in data/guides/)
 /informational guide/
+tmp/
+
+# Amazon credential drops, never commit
+api amzon/
+*credentials*.csv
+
+# Coordinator scratch reports
+scripts/clone/cross-dupe-*.txt
+scripts/clone/near-dupe-*.txt

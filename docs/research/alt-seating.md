@@ -1,0 +1,20 @@
+# alt-seating cluster research
+- Kneeling chairs tilt the pelvis forward and open the hip angle; weight splits between seat and shins.
+- Saddle stools have no knee pads; they use a split seat, closer to a horse saddle, with legs apart.
+- Kneeling chairs are not designed for all-day sitting; use in short intervals, as tolerated.
+- Most users alternate with a normal task chair that has lumbar support.
+- Knee, shin, ankle and circulation issues can make kneeling chairs uncomfortable; saddle seats are an alternative.
+- Weight capacity usually 250 to 300 lb on kneeling chairs; some go higher.
+- Padding thickness, breathability and placement matter because weight lands on the pads.
+- Height range is narrow on many models; tall and short sitters fall outside it.
+- Saddle stool fit is personal: seat width must match the frame, cylinder height matches leg and torso length.
+- Improper size can cause more trouble than it solves; try before buying where possible.
+- Cheap kneeling chairs fail at the pivot and pad: plan on replacing a low-end one in a year or two.
+- Rocker-base kneeling chairs move with the sitter; fixed frames hold still.
+- Ball chairs and wobble stools demand constant micro balance; fatigue appears with long use and they do not support the back.
+- Active sitting increases small muscle movement but does not remove the need to stand and walk.
+- Storage and footprint matter since they sit beside a regular chair.
+- Wheels on stools can roll away when mounting; locking casters or glides help.
+- Footrests on stools matter for tall seat heights; feet hanging loads thighs.
+- Desk height decides the seat height: forward-tilted seats lower the sitter, so check desk clearance.
+- Foot-ring and backrest-less designs need a fit check against the desk height.

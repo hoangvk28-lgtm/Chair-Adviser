@@ -1,0 +1,21 @@
+# sizing-fit research
+- Seat height from floor: standard task chairs run roughly 16 to 21 inches; tall-oriented chairs reach 20 to 23; short-oriented need 15 to 17 minimum.
+- Feet flat, knees near 90 degrees is the fit test; if feet dangle the chair is too high, a footrest is a patch not a fix.
+- Seat depth: leave 2 to 4 finger widths between seat edge and back of knee. Tall users often need 19 to 20 inches or more; short users need 16 to 17.
+- Most ergonomic chairs lack seat-depth adjustment; a sliding seat is the single most useful fit feature for outliers.
+- Backrest height matters for tall users: a back that stops at mid-spine leaves shoulders unsupported; headrests only help if they sit at the right height.
+- Weight capacity is among the most misrepresented specs; a 500 lb rating says nothing about seat width.
+- Seat width should be 2 to 4 inches wider than hips at the broadest point; measure seated.
+- Usable width is the gap between armrests or bolsters, not overall chair width.
+- Side bolsters on gaming-style seats shrink sitting area and trap wide hips.
+- Low cylinders ("short cylinder", class 1 vs class 2/3 gas lifts) lower seat range; heavy-duty class 4 lifts raise it.
+- Low chairs only help short users at standard 29 to 30 inch desks if armrests lower and tuck in.
+- Armrests that cannot lower or narrow push short or narrow users into shrugged shoulders.
+- Big and tall chairs typically have taller seat range and deeper seats but often a fixed, shared back geometry.
+- Base diameter and caster type matter for heavy users: steel base and 60mm+ casters resist flex and floor damage.
+- Faux leather seats on heavy-duty chairs crack at edges in year two or three; mesh sags if tension is cheap.
+- Foam density decides whether a wide seat bottoms out; thin padding on wide pans feels fine at first then flattens.
+- Gaming chairs: bucket seats run narrow; check seat width at widest point and stated user height.
+- Footrests and cross-legged sitting need a wide, flat seat without strong side bolsters and armrests that flip up or remove.
+- Brands often state a user height band; outside that band the chair rarely adjusts enough.
+- Returns policy is the real test: sit for a full workday before the window closes.
