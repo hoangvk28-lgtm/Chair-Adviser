@@ -1,0 +1,19 @@
+# gaming-fit cluster research
+- Three numbers decide fit and top pages give one: seated hip width, height, body weight. Hip width is the one nobody publishes advice on.
+- Measure hips at the widest point while seated on a firm surface. A chair's usable seat width is the flat area BETWEEN the bolsters, not the overall seat width in the listing.
+- Seat width rule splits by body type: about 2 inches over hip width for a standard frame, 4 to 6 inches over for a big-and-tall buyer who wants to shift position. A 20 inch hip at 4 to 6 inches over means a 24 to 26 inch seat, which almost no racing chair has.
+- Standard racing-style gaming seats run roughly 19 to 20 inches wide. Big-and-tall models list 21 to 23 inches. XXL territory starts near 22 inches with 350 to 400 lb ratings.
+- Capacity margin: sources split between 20 and 30 percent over body weight. Neither is a standard, so treat a rating at or near body weight as the real failure point and buy margin.
+- Weight capacity is not seat width and not frame width. A 400 lb rating on a 19 inch pan still pinches a wide hip. Check both separately, always.
+- Height drives backrest height and seat height range, not seat width. A 6 foot plus sitter wants a backrest near 33 inches or more and a seat that reaches about 22 inches.
+- Petite and short fit is the reverse problem and the real gap in this cluster: the number that matters is the BOTTOM of the seat height range and the seat depth, measured against a shorter femur. A racing chair with a 19 inch minimum leaves a 5 foot 2 sitter's feet dangling whatever else it adjusts.
+- Popliteal height, floor to the back of the knee while seated, is the figure that sets correct seat height. Few listings help, so tell the reader to measure it.
+- Bolsters are the hidden sizing trap: the aggressive side bolsters that define a racing chair narrow the usable pan and press a wide hip, so a wide sitter often wants a flat ergonomic pan instead of a bigger racing chair.
+- A tall chair is not a tall-person chair. Backrest height, seat height and seat depth adjust independently or not at all, and most racing shells fix the depth.
+- Kids and teens: the growth problem is the criterion. Adjustment range beats a perfect fit today, because a chair bought at 13 is sat in at 16. Check the bottom of the seat height range, whether feet reach the floor, and whether the headrest sits at the base of the neck rather than pushing the head forward.
+- Many "kids gaming chair" listings are small adult chairs with a lower gas lift. Say which it is and whether the capacity suits a growing teen.
+- Women-specific is a marketing label, not a measurement. The real content is narrower shoulders, shorter femur and lower seat, so answer it with the petite numbers and say the label covers colour, not geometry.
+- "Ergonomic" and "4D" on a gaming listing describe armrest axes only. They say nothing about lumbar quality or whether seat depth moves.
+- Moulded foam bolster lumbar is not adjustable lumbar. A strapped lumbar pillow is a cushion that slides, not a mechanism.
+- Year three failures in this cluster: foam flattening under a heavier sitter first, bolster stitching splitting at the seat edge, gas lift sink, armrest pad peeling.
+- Return window is the real safeguard, because hip width and femur length are personal and no listing settles them.

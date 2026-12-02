@@ -21,11 +21,21 @@
 # Restored in batch 11. The slug keeps the legacy plural spelling, because the
 # indexed URL is the asset being recovered, and the root path still needs the
 # 301 because guides are served under /guide/.
-/best-office-chairs-under-100                /guide/best-office-chairs-under-100                 301
-/best-office-chairs-under-150                /guide/best-office-chairs-under-150                 301
-/best-office-chairs-under-200                /guide/best-office-chairs-under-200                 301
-/best-office-chairs-under-300                /guide/best-office-chairs-under-300                 301
-/best-office-chairs-under-500                /guide/best-office-chairs-under-500                 301
+/best-office-chairs-under-100                /guide/best-office-chair-under-100                  301
+/best-office-chairs-under-150                /guide/best-office-chair-under-150                  301
+/best-office-chairs-under-200                /guide/best-office-chair-under-200                  301
+/best-office-chairs-under-300                /guide/best-office-chair-under-300                  301
+/best-office-chairs-under-500                /guide/best-office-chair-under-500                  301
+
+# The office chair caps shipped once under the legacy plural slug, so the
+# /guide/ plural URL was live and needs its own 301. The site now uses the
+# singular everywhere, matching the gaming caps, and the topic pool's own
+# canonical form. The legacy root URLs above point straight at the singular.
+/guide/best-office-chairs-under-100          /guide/best-office-chair-under-100                  301
+/guide/best-office-chairs-under-150          /guide/best-office-chair-under-150                  301
+/guide/best-office-chairs-under-200          /guide/best-office-chair-under-200                  301
+/guide/best-office-chairs-under-300          /guide/best-office-chair-under-300                  301
+/guide/best-office-chairs-under-500          /guide/best-office-chair-under-500                  301
 /best-study-chairs-for-students              /guide/best-study-chairs-for-students               301
 /best-standing-desk-chairs                   /guide/best-standing-desk-chairs                    301
 /top-9-best-standing-desk-chairs             /guide/best-standing-desk-chairs                    301

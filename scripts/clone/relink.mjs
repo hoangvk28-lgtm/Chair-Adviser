@@ -24,7 +24,12 @@ const titleOf = new Map();
 const catOf = new Map();
 for (const s of onDisk) {
   const src = readFileSync(`data/guides/${s}.ts`, "utf-8");
-  titleOf.set(s, (src.match(/export const guideTitle = "([^"]+)"/)?.[1] || s).replace(/\s*\(2026\)\s*$/, ""));
+  // The title may contain an escaped quote, because an inch mark is a quote:
+  // `Best Gaming Chairs for 6'5\" (2026)`. A plain [^"]+ capture stops at the
+  // backslash and hands back a title ending in one, which then escapes the
+  // closing quote of the line this script writes and breaks the build.
+  const raw = src.match(/export const guideTitle = "((?:[^"\\]|\\.)*)"/)?.[1] || s;
+  titleOf.set(s, raw.replace(/\\(.)/g, "$1").replace(/\s*\(2026\)\s*$/, ""));
   catOf.set(s, src.match(/export const categorySlug = "([^"]+)"/)?.[1] || meta.get(s)?.category || "");
 }
 
@@ -52,7 +57,9 @@ wave.forEach((slug, i) => {
   if (targets.length < 6) { console.log(`  warn ${slug}: only ${targets.length} link targets exist`); }
 
   const block = `export const relatedGuides: { title: string; href: string }[] = [\n${
-    targets.map((t) => `  { title: "${titleOf.get(t).replace(/"/g, '\\"')}", href: "/guide/${t}" }`).join(",\n")
+    // Escape the backslash BEFORE the quote, or a title that legitimately ends
+    // in a quote emits a trailing backslash and swallows the line.
+    targets.map((t) => `  { title: "${titleOf.get(t).replace(/\\/g, "\\\\").replace(/"/g, '\\"')}", href: "/guide/${t}" }`).join(",\n")
   }\n];`;
   const p = `data/guides/${slug}.ts`;
   const src = readFileSync(p, "utf-8");

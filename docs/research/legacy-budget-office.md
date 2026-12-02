@@ -1,5 +1,5 @@
 # legacy-budget-office cluster research
-Covers best-office-chairs-under-100 / -150 / -200 / -300 / -500.
+Covers best-office-chair-under-100 / -150 / -200 / -300 / -500.
 
 Content gaps in the pages that currently rank:
 

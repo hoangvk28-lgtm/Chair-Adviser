@@ -1,0 +1,17 @@
+# gaming-platform cluster research
+- The platform decides the chair TYPE before any spec matters, and most top pages skip straight to specs. Couch and TV play wants a floor or rocker chair at floor height. Desk play wants a wheeled base at desk height. These are different products, not grades of one.
+- Console versus PC is really sitting distance, not console brand. A PS5 or Xbox on a TV across the room is couch seating; the same console on a desk is desk seating. Say that once, then answer the real question.
+- There is almost nothing chair-specific about PS5 versus Xbox. The honest line is that no chair is tied to a console, and the only genuine platform features are speaker and audio wiring and whether the chair clears a coffee table. Do not invent console compatibility.
+- Chairs advertising speakers or "bluetooth gaming chair" carry the platform's only real compatibility question: a wired 3.5 mm or RCA input behaves differently from bluetooth, console audio routing differs from a PC's, and a chair that needs mains power is a different buy from a USB one. Name the input the chair actually has.
+- Session length is the sharpest criterion and the one top pages avoid: a floor chair or rocker is comfortable for roughly under two hours, after which the lower back and hips go first, because there is no lumbar mechanism and the hip angle is fixed and closed.
+- Floor chairs have no seat height, no casters and usually no lumbar adjustment. The specs that matter instead are backrest angle stops, how flat it folds, floor footprint and whether it has a headrest at all.
+- Rocker chairs sit on a curved base. The real spec is whether the base locks or free-rocks, and free-rocking is not a recline. Many add a swivel pedestal, which raises the seat and changes it into a low desk chair.
+- Racing-style gaming chair versus dedicated sim racing seat: deep side bolsters and casters versus a rigid fixed frame. The sim answer nobody gives plainly is that a wheeled chair is the wrong base for a direct drive wheel, because the chair rolls away under load and the frame flexes. A casual wheel clamped to a desk is fine in a gaming chair; a direct drive wheel is not.
+- A sim cockpit takes permanent floor space, roughly a 4 by 6 foot area for a basic rig, and that space cost is the real decision, not the frame material. Steel or aluminium beats plastic where a frame is named.
+- If the chair is used for work more often than racing, the gaming chair plus caster cups is the practical answer and the rig is not.
+- Small desk and small room are different constraints: a small desk is about armrest clearance under the desk lip and overall chair depth when reclined, a small room is about floor footprint and the clearance a recline needs behind the backrest.
+- Flip-up or retractable armrests are what let a chair tuck under a shallow desk, and they carry no load when up.
+- Floor type belongs here too: hard floors want rubber or polyurethane coated casters, and a stock nylon caster is what marks a wood floor. A chair that does not name its caster material probably ships nylon.
+- Locking casters stop a chair drifting on a hard floor or a sloped room, and a lock on two of five casters behaves differently from all five.
+- Never claim a chair is certified for a console or endorsed by a platform. No such certification exists in these listings.
+- Year three failures in this cluster: rocker base padding compressing flat, speaker wiring failing at the strain point, floor chair hinge loosening, caster cores cracking on hard floors.

@@ -36,6 +36,16 @@ const NOT_A_CHAIR = [
   // listings and zero real chairs. A heavy-duty chair says "steel base", never
   // "chair base replacement".
   "base replacement", "chair base", "replacement part", "cylinder replacement",
+  // Car neck and headrest pillows. A search for a gaming chair with a neck
+  // pillow returns these before it returns a chair, and they slipped through
+  // because their titles say "Gaming Chair Pillow" and "Office Chair Neck
+  // Pillow". The phrases are deliberately narrow: a plain "neck pillow" or
+  // "headrest pillow" would one day drop a real chair whose title lists the
+  // pillow it ships with. Each phrase below carries a car or driving word that
+  // no chair title does. Verified against every kept title in the corpus: these
+  // five matched all 5 pillow listings and zero of the 1,548 real chairs.
+  "car neck pillow", "car headrest pillow", "pillow for driving", "car head rest",
+  "for driving seat",
 ];
 
 // A chair, but from a different category than the guide. One list per category,

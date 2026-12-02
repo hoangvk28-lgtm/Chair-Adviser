@@ -231,6 +231,183 @@ rewrite is both dearer and worse.
 The coordinator then registers, links, runs typecheck, lint and build, checks
 sibling lineups do not share 4 or more of 6 picks, and commits.
 
+## 4b. What waves 1 to 5 got wrong
+
+Every rule here was paid for once. Do not relearn them.
+
+### A gate hit is a question, not a verdict
+
+`asin-provenance` once flagged EXCEBET's seat range as fabricated. The listing
+printed `18-7/8" to 22"` and the gate could not parse fractions. Acting on the
+gate without checking the record cost a true spec and shipped a guide that told
+the reader the chair publishes no seat range, which was worse than the original
+flag. **Before ordering a writer to delete a figure, open the record and read
+it.** Then fix the gate. A false positive that makes a writer delete a fact is
+more expensive than a miss, because it converts a gap into a false statement.
+
+Gates have been wrong in these specific ways, all now fixed, all worth
+remembering as a class:
+- `asin-provenance` could not read fractional specs.
+- `selfcheck` scanned `relatedGuides` for prices and failed every guide linked
+  to a capped sibling over a cap it does not itself name.
+- `numeric-provenance` reports arithmetic on two published figures as unsourced.
+  A subtraction such as "2.3 inches lower than the BestOffice" is the comparison
+  the reader came for. Only a figure with no record behind it is a real hit, and
+  `0 with a fabricated PRODUCT figure` is the line that matters.
+
+### Check the pool's drop reasons, never just the count
+
+A thin pool and an over-filtered pool look identical in the item count. Print
+`junkReason` per candidate before you trust a number. Two different failures
+have both been caught this way:
+- **Lost real chairs.** `fetch.mjs` did not carry `categorySlug`, so every topic
+  was filtered as `office-chairs` and accent and slipper chairs were discarded
+  as "wrong category". `junk.mjs` rejected `standing desk` as an accessory
+  phrase, which also rejects the drafting chairs whose own titles read "Tall
+  Office Chair for Standing Desk".
+- **Kept things that are not chairs.** Car neck pillows passed because their
+  titles say "Gaming Chair Pillow". A lineup once contained a wheel stand with
+  no seat on it. **A lineup is never padded with an accessory, whatever the
+  guide is about.**
+
+Before spawning, confirm each compact file's `categorySlug` and `cluster` are
+the ones you intended, and skim the kept titles of any topic whose count is
+unusual in either direction.
+
+### Adding a phrase to junk.mjs has a fixed procedure
+
+1. Prefer the narrowest phrase that does the job. `neck pillow` would one day
+   drop a real chair that ships a pillow; `car neck pillow` cannot.
+2. Test the candidate against **every title the filter currently keeps**, not
+   against a guess. The corpus holds roughly 1,500 kept titles. Required result:
+   catches every accessory you are targeting, matches zero real chairs.
+3. Diff old against new `junkReason` over the whole corpus and state the number.
+   `3,682 candidates, 0 verdicts changed` is what a safe category change looks
+   like.
+
+### A thin pool usually deserves one retry before a skip
+
+Fresh keywords rescued `best-gaming-chair-with-neck-pillow` from 2 items to 17
+and `best-quiet-gaming-chair` from 1 to 9. Stage A costs no AI tokens, so retry
+before skipping. Skip when the keyword's SERP is genuinely not seating:
+`best-gaming-chair-for-hardwood-floors` returned 24 mats and caster sets against
+2 chairs across two keyword attempts. Record every skip with its reason.
+
+### Writers template sentences, and only the coordinator can see it
+
+`selfcheck` reads one guide, so a writer can pass every per-slug check and still
+put one sentence on twenty-two pages. One wave came back with 35 cross-dupe
+sentences and 296 near-dupe pairs, of which six template sentences accounted for
+most of the count: the Comfort Score disclosure on 17 pages, the BIFMA scope on
+12, a tilt-pivot fix on 8.
+
+- **The Comfort Score disclosure is written per guide, around that guide's own
+  axes.** It is not boilerplate. Ninety published guides each word it
+  differently and a new guide joins them.
+- A standard's scope is the same standard everywhere, which the project accepts,
+  but anchor each statement of it to the chair in *that* guide that does or does
+  not name a number.
+- **Never let a writer fix a dupe report with a script.** A script that swaps
+  nouns is what produces near-duplicates. Send the report back; the writer still
+  holds the context and a coordinator rewrite is dearer and worse.
+- The guide appearing in the most pairs is the one that borrowed hardest from
+  its siblings. Name it to the writer and have it reread that guide first.
+
+### Four gates no writer can run on itself
+
+Run all four before registering, and send the reports back to the writer:
+
+```bash
+node scripts/clone/cross-dupe.mjs <wave list> 45 2     # must reach zero
+node scripts/clone/near-dupe.mjs  <wave list> 0.9      # will not reach zero
+node scripts/clone/asin-provenance.mjs <wave list>     # must reach zero
+node scripts/clone/numeric-provenance.mjs <wave list>  # 0 fabricated PRODUCT figures
+```
+
+Then run `cross-dupe` again over **every published slug**, not just the wave.
+Writers cannot see the published set, and that run has twice found a new guide
+reusing a sentence from a page shipped months earlier. Build the list with
+`ls data/guides/*.ts`.
+
+`lineup-overlap.mjs` reads the specs, so run it **before** registering rather
+than discovering a 4-of-6 pair afterwards.
+
+### A pool can be exhausted, and the fix is Stage A, not a swap
+
+When two published guides shared 4 of 6 picks, the obvious fix failed: 16 of the
+17 candidates in that topic's pool already sat in another lineup and the 17th
+was off topic. A fresh `search.mjs` on three new keywords took the pool to 32
+and freed 11 candidates. **Check a candidate against every published spec, not
+just against the sibling you are fixing.**
+
+Where one chair legitimately appears in several guides, each guide must give its
+own reason for ranking it, because each guide ranks it on a different axis.
+
+### Audit topic families yourself, semantically
+
+`wave.mjs` family() strips only a price cap and a cheap/budget prefix, so it
+splits families it cannot see. It put `best-big-and-tall-gaming-chair` with one
+writer and `-for-300-lbs`, `-for-heavy-people`, `-for-tall-people` and
+`-for-6-5-tall` with the other, and separated `best-mesh-gaming-chair` from its
+two capped siblings. Read both lists before spawning and move slugs until every
+family sits with one writer. A split family produces two lineups arguing the
+same thing in the same words.
+
+Within one writer's list, give each sibling an axis it owns and say so in the
+brief: height for tall, height and width together for big-and-tall, capacity and
+frame for 300 lbs, leg length for short, whole-frame scale for petite.
+
+### Dedupe against the published set catches what word overlap misses
+
+Normalising and sorting words finds `best-white-gaming-chair` against the
+published `best-white-gaming-chairs`. It does not find
+`best-gaming-chair-with-massage` against `best-vibrating-gaming-chair`, which is
+the same topic in different words. **Read the published slug list for the
+category by eye as well.** Where the owner elects to keep a close pair, brief
+the writer on the exact angle each page owns and state what the published
+sibling already argues, so the new page cannot repeat it.
+
+### Word budget: the gate counts lower than you do
+
+Writers keep drafting descriptions at 11 to 14 sentences against a cap of 10,
+trimming with a script, falling through the 4,200 floor and padding back. That
+cycle cost about three `finish.mjs` rounds per article across two waves and was
+the largest avoidable cost of wave 5.
+
+- Tell writers **9 sentences** per description, not 10. The gate counts every
+  period followed by whitespace.
+- The gate's word count runs roughly 600 below a naive count. Aim near 5,300
+  naive words to land safely inside 4,200 to 6,000.
+- **Never trim by dropping the shortest sentences.** That pass deleted the "who
+  this chair does not fit" sentence from several picks, and a `cons` bullet does
+  not discharge that requirement. Trim by replacing the least specific sentence,
+  the one that would read fine in any guide.
+- A guide that lands within about 30 words of either limit is brittle: the next
+  edit breaks its own gate. Flag it rather than leave it at the edge.
+
+### Figures: round up or keep the decimal
+
+Writers truncate downward, turning a recorded 104.72 pounds into "104 Pounds"
+and 21.61 into "21 Pounds". Both understate the product and both trip
+`asin-provenance`. Quote the decimal or round up. The habit is systemic rather
+than occasional: one wave carried seven of them across 21 guides, so when you
+find one, have the writer scan every product's own fields against its record
+weight instead of fixing only the ones the gate named.
+
+### The provenance gates only see numbers
+
+`asin-provenance` and `numeric-provenance` compare figures. A claim with no
+digit in it is invisible to both, so a standard, a certification, a material or
+a mechanism can be lifted from a sibling chair's record and ship unflagged. One
+wave attributed "BIFMA certified" to a chair whose record says no such thing,
+carried in alongside a capacity figure the gate did catch.
+
+So when a gate flags one figure on a product, treat the whole product entry as
+suspect and have the writer re-read that chair's record end to end. And when
+auditing by hand, check the non-numeric claims: a named standard, a named
+certifying body, the upholstery type, and whether a recline is described as
+locking. Those are the claims a reader acts on and no script defends them.
+
 ---
 
 ## 5. Slugs, links, redirects

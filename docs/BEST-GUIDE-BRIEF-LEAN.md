@@ -11,6 +11,13 @@ rule is condensed here.
    (dining, gaming-only, patio, recliners) do not count. At most ONE
    `node scripts/clone/search.mjs <slug> "<query>"` then `node scripts/clone/compact.mjs <slug>`.
    Do this BEFORE any research, from the compact file only. Record skips with a reason.
+   **A pick must be something a person sits on, and a short lineup is never
+   padded to length.** The junk filter is phrase based, so an accessory whose
+   title borrows a chair word gets through: wave 5 nearly shipped car neck
+   pillows titled "Gaming Chair Pillow" in a chair lineup, and did ship a wheel
+   stand with no seat on it. Read the kept titles yourself before you rank them.
+   Five picks is the floor; four real chairs plus an accessory is a skip, and a
+   skip with a reason costs the round far less than a page we have to pull.
 3. Research: check `docs/research/<cluster>.md`. The cluster name is the
    `cluster` field in the compact file. Live clusters: accessories, alt-seating,
    budget-caps, dining-budget, dining-core, dining-practical, features,
@@ -167,6 +174,28 @@ it excludes, but the dimension changes.
   "relatedGuides": [{"title","href":"/guide/<slug>"} x6] }  // verify every slug exists in data/guides/ first
 ```
 
+### Write descriptions at 9 sentences, and never trim with a script
+
+The description cap is 10 sentences and the gate counts every period followed by
+whitespace, so **aim at 9**. Both wave 5 writers drafted at 11 to 14, and the
+whole cost of that wave came from what happened next: they trimmed, fell through
+the 4,200 word floor, and padded back. That cycle ran about three `finish.mjs`
+rounds per article and was the largest avoidable cost of the round.
+
+**Do not cut sentence count with a script that drops the shortest sentences.**
+Both writers did, and it deleted the "who this chair does not fit" sentence from
+several picks. A `cons` bullet does not discharge that requirement: naming who
+the chair fails belongs in the description.
+
+Trim by replacing the least specific sentence in the paragraph, the one that
+would read fine in any guide of this category, and spend its words on the thing
+you were going to cut. You stay at 9 sentences and the paragraph gets better.
+
+Two more numbers worth knowing: the gate's word count runs roughly 600 below a
+naive count, so aim near 5,300 naive words. And a guide that finishes within
+about 30 words of 4,200 or 6,000 is brittle, because the next edit breaks its own
+gate. Report any guide that lands there.
+
 ## Budget topics ("under-N", "budget", "cheap")
 - `-under-N` slugs: every pick must actually sit at or below the cap. `$N` may
   appear in guideTitle, metaTitle, metaDescription and prose. No other dollar
@@ -190,8 +219,20 @@ count, which is when the temptation to invent a number is highest.
   and the data has none, use a COUNT from your own lineup instead: "only 2 of the
   6 state up and down travel" is a real number, it is checkable, and it is more
   useful to the reader than an invented average.
-- **Rounding a published figure is fine.** 28.88 pounds may be written "about
-  28.9 pounds". That is honest and the gate allows it.
+- **Rounding a published figure is fine. Truncating it is not.** 28.88 pounds
+  may be written "about 28.9 pounds". Writing a recorded 104.72 pounds as "104
+  Pounds" or 21.61 as "21 Pounds" is a different thing: it drops the decimal
+  instead of rounding it, understates the product, and trips `asin-provenance`.
+  Keep the decimal or round up. Wave 5 shipped seven of these across 21 guides,
+  so it is a habit rather than a slip. When you finish a guide, check every
+  weight and dimension you shortened to a whole number.
+- **The provenance gates only see digits, so your non-numeric claims are on
+  you.** A named standard, a certifying body, an upholstery type or a mechanism
+  has no number in it, so nothing flags it when you lift it from a sibling
+  chair's record. Wave 5 gave one chair a "BIFMA certified" line that belonged
+  to another chair in the same pool, and only a hand audit found it. When you
+  write a chair's standard, certification, material or recline type, read it off
+  that ASIN's own record.
 - **Never invent a RANGE where the listing gives one number.** This is the
   inverse of the range rule and it is the harder error to spot, because it wears
   a real figure at one end. A chair that states a 51.38 inch overall height does
@@ -240,6 +281,40 @@ locking tilt here, and it pays for that with a seat that stops at 19.1 inches."
 Every sentence in a methodology or note field must carry something only this
 guide can say: its own topic, a named pick from its own lineup, or a number from
 its own data. That is also what makes the guide worth reading.
+
+**These five sentences are where wave 5 lost a round.** Writer A built one
+sentence table and reused it, and `cross-dupe` came back at 35 shared sentences
+and `near-dupe` at 296 pairs on a list of 22. The repeat counts were:
+
+- 17 pages: "Editorial Comfort Scores reflect this judgement and are not lab
+  measurements."
+- 12 pages: "A real standard names a number such as BIFMA X5.1."
+- 8 pages: "A back that sinks slowly needs the pivot tightened."
+- 4 pages: "The PU leather is called breathable, which means it wipes clean and
+  does not vent."
+- 3 pages: "A heavier grade of the lifting cylinder, as on the LEMBERI."
+
+**The Comfort Score disclosure is the single worst offender and it is not
+boilerplate.** Ninety published guides each word it around their own criteria,
+and yours joins them. Keep the substance exactly, which is that no chair was sat
+in and the scores are editorial rather than measurements, and build the wording
+on this guide's own axes:
+
+> "Comfort Scores weigh stated backrest, seat depth and user limit for a long
+> body, and they are editorial rankings with no laboratory number under them."
+> "Comfort Scores here rank the massage unit's type, coverage and power
+> arrangements, and they are editorial opinions that no testing stands behind."
+
+The same applies to a standard's scope. BIFMA X5.1 covers the same thing in
+every guide, which is fine, but anchor the statement to the chair in YOUR guide
+that does or does not name a number: "The FDW would have to print a number,
+X5.1 for instance, for the badge to count against its 250 lb." A mechanical fact
+such as a sinking back or a PU coating is about one chair, so write it about the
+chair in front of you.
+
+If one chair appears in several of your guides, each guide ranks it on a
+different axis, so it needs a different reason for being there. Repeating its
+pros bullets verbatim is the commonest source of near-duplicates.
 
 **A category rule must reach the reader through this guide's own numbers.** This
 is where wave 3 lost a whole round. Told that every dining guide must give the

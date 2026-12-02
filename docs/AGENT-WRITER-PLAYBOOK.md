@@ -84,11 +84,23 @@ npm run typecheck && npm run lint && npm run build
 Grep the build output for `Compiled successfully` **and** `Finished TypeScript`:
 a wrapping pipe can report exit 0 over a crashed build.
 
-Before registering, run the two checks a writer cannot run on itself:
+Before registering, run the four checks a writer cannot run on itself:
 
 ```bash
 node scripts/clone/cross-dupe.mjs scripts/clone/list-b<N>-<W>.txt 45 2
+node scripts/clone/near-dupe.mjs  scripts/clone/list-b<N>-<W>.txt 0.9
+node scripts/clone/asin-provenance.mjs    scripts/clone/list-b<N>-<W>.txt
+node scripts/clone/numeric-provenance.mjs scripts/clone/list-b<N>-<W>.txt
 ```
+
+Then run `cross-dupe` a second time over **every** published slug, built with
+`ls data/guides/*.ts`, not just the wave. Writers cannot see the published set,
+and that run has twice caught a new guide reusing a sentence from a page shipped
+months earlier. Run `lineup-overlap.mjs` here too, since it reads the specs and
+you want the answer before you register, not after.
+
+CLAUDE.md section 4b holds the full list of what waves 1 to 5 got wrong and the
+procedures that came out of it. Read it before planning a wave.
 
 `cross-dupe.mjs` catches prose repeated across guides. `selfcheck.mjs` only ever
 reads one guide, so a writer can pass every per-slug check and still ship the
