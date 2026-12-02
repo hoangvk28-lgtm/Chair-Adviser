@@ -12,6 +12,78 @@ explicitly: the base guide is already published, so give the cap guide a
 different lineup order and a different lead criterion, and reuse at most 2 picks
 from it. Every other family group sits with exactly one writer.
 
+## 2026-12-02 Wave 2 (done, 43 guides)
+- Clusters features, materials, floors-mobility plus one use-case topic. Two
+  writers, 24 and 22 topics. Stage A data was already on disk from batch 1's
+  round, so this wave cost no fetch.
+- **The brief's raised word budgets worked.** Batch 1 paid 2 to 6 padding rounds
+  on every article. Here writer B's first drafts landed at 4,200 to 4,400 and
+  only 4 of 20 needed a padding round; writer A's landed at 4,100 to 4,880.
+  Still short of the 4,700 target, so the brief now says what to do when a draft
+  lands under 4,400: add a sentence naming a second pick to each buyingCriteria,
+  never pad prose.
+- **Dedupe is close to solved.** Across all 43 guides together: 0 cross
+  duplicates, and 1 near-duplicate pair at 0.9 out of 7,285 sentences, kept
+  because the scope of ANSI/BIFMA X5.1 is the same scope in both guides. Batch 1
+  had 68 shared sentences and 481 near-duplicate pairs at the same stage.
+- **Four topics dropped from the 500 on evidence, not on convenience.**
+  `best-assembled-office-chair` (1 of 20 real chairs ships assembled),
+  `best-office-chair-that-does-not-squeak` (3 of 20 state quiet operation, and no
+  chair can honestly be sold as squeak-free), `best-office-chair-for-hardwood-floors`
+  (4 real chairs, 3 of them already carpet picks) and
+  `best-office-chair-under-200` (deferred, not dropped: its 8 cap siblings sit in
+  one later writer's list and splitting the family would duplicate lineups).
+- **`junk.mjs` was the wave's biggest hidden cost.** It was category-blind, so it
+  rejected every dining chair, bar stool and patio chair outright, which would
+  have emptied all 49 topics of wave 3. It also failed to reject caster sets,
+  felt pads, spare bases, armrest pairs and gas cylinders, which is what made
+  four topics look thin enough to skip: two were rescued once the filter was
+  fixed and the queries were pointed at chairs instead of floors. Every new
+  phrase was tested against the whole kept corpus before being added, as the
+  playbook requires, and each matched only accessories. One false positive was
+  caught the same way: `slipcover` was rejecting "Slipcovered Upholstered Parsons
+  Dining Chairs Set of 6", so a `DEFINITELY_A_CHAIR` override now runs first.
+- **Four new coordinator gates, all zero AI tokens.** The playbook asked for two
+  of these checks and no script existed, so batch 1 did them by eye.
+  - `lineup-overlap.mjs` enforces the 4-of-6 sibling rule. It found
+    `best-office-chair-with-neck-support` sharing 5 of 6 picks with the published
+    `best-office-chair-for-neck-pain`. Reworked to 2.
+  - `numeric-provenance.mjs` checks every measurement against the guide's own
+    fetched payload. After writer A stripped the anatomical rules of thumb it had
+    volunteered, the batch reads 0 unsourced prose figures.
+  - `asin-provenance.mjs` checks `name`, `specs` and `specList` against THAT
+    ASIN's record. It caught a guide giving one CASASIO a "1.8 inch lumbar
+    travel" belonging to a different CASASIO: the figure was real and in the
+    pool, so the pool-wide gate passed it.
+  - `relink.mjs` rewrites relatedGuides after the build. selfcheck requires link
+    targets to exist on disk, so the first guide of a new cluster has no sibling
+    to point at; 540 links now resolve and none is a self-link.
+- **Both new gates over-reported on their first run, and both were calibrated
+  before any writer was told.** The numeric gate compared text and flagged 20 of
+  42 guides, all of which turned out to be honest rounding of published values
+  (28.88 pounds written "about 28.9 pounds"); it now compares numerically with a
+  rounding tolerance. The ASIN gate scanned the whole product block and flagged
+  18, nearly all legitimate: a description may name another chair's figure and
+  may give the reader a threshold, so it now reads only the three specification
+  fields. Sending either report unchecked would have damaged 20 sound guides.
+  **Calibrate a gate on real context before acting on it.**
+- Two honesty catches came from the writers unprompted: an invented "5 to 10
+  degrees warmer" claim and a dust-layer claim, both removed by their author
+  before any gate saw them.
+- One coordinator correction of a writer fix: a seat HEIGHT range of 18.5 to 22.2
+  inches had been used to answer a seat DEPTH question. The figures were real;
+  the label was not. A real number wearing the wrong label is the one error no
+  gate here can catch.
+- Writer cost: ~670k and ~595k subagent tokens, 142 and 148 tool uses, for 22 and
+  21 guides including dedupe, provenance and lineup rounds. 6 to 9 tool calls per
+  article against a brief budget of 5.
+- Gate at commit: typecheck clean, lint clean, build printed both success lines
+  (one earlier run failed on a `next/font/google` network fetch and was retried),
+  127 guide pages, 142 sitemap entries. On the built HTML of all 43 pages, with
+  scripts stripped: 0 prices, 0 dashes, 0 star ratings or review counts. A naive
+  grep had reported 1,164 dollar figures, which were Next.js RSC payload markers
+  like `"$1"`; visible text carries none.
+
 ## 2026-12-01 Batch 1 (done, 45 guides)
 - **Both writers finished their lists, then both needed a dedupe round.** This
   is the batch that exposed a structural hole: `selfcheck.mjs` reads one guide

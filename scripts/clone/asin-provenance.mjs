@@ -1,0 +1,82 @@
+// Coordinator gate, zero AI tokens. Checks each product's figures against THAT
+// product's own record, not against the guide's whole pool.
+//
+// Why this exists separately from numeric-provenance.mjs: batch 2 produced a
+// guide that gave chair B0HMQ5LHLG a "1.8 inch lumbar travel" taken from
+// B0H7VNJXS4, a different chair by the same brand that really does state it.
+// The figure was real and in the pool, so a pool-wide gate passed it. Only a
+// per-ASIN check sees "right number, wrong chair", and a reader who buys on
+// that line gets a chair that does not do what we said.
+//
+// Scope: ONLY the fields that are purely this chair's specification, which are
+// `name`, the `specs` chips and `specList`. Deliberately NOT the product
+// `description`, `pros`, `cons` or `bestFor`. A description legitimately names
+// other chairs ("the pad is thinner than the CASASIO's 3.5 inches"), quotes a
+// category class ("moves the pan toward the 20 inch class") and gives the reader
+// thresholds ("leaves 20 inches of clearance behind the chair"). Scanning those
+// produced 18 flagged guides of which almost none was wrong, so the gate now
+// looks only where a figure can only mean this chair.
+//
+// Usage: node scripts/clone/asin-provenance.mjs <listfile>|--all
+import { readFileSync, existsSync, readdirSync } from "fs";
+
+const arg = process.argv[2];
+const slugs = (!arg || arg === "--all")
+  ? readdirSync("data/guides").filter((f) => f.endsWith(".ts")).map((f) => f.replace(/\.ts$/, ""))
+  : readFileSync(arg, "utf-8").split(/\s+/).filter(Boolean);
+
+// Every record for every ASIN, from the whole fetched corpus: a chair's specs
+// are the same wherever it was fetched, so the widest evidence is the fairest.
+const recs = new Map();
+for (const f of readdirSync("scripts/clone/work").filter((x) => x.endsWith(".input.json"))) {
+  for (const c of JSON.parse(readFileSync(`scripts/clone/work/${f}`, "utf-8")).candidates || []) {
+    const blob = [c.title, (c.features || []).join(" "), JSON.stringify(c.dimensions || {})].join(" ");
+    recs.set(c.asin, (recs.get(c.asin) || "") + " " + blob);
+  }
+}
+const numsOf = (s) => [...new Set([...s.matchAll(/\d+(?:\.\d+)?/g)].map((m) => Number(m[0])))];
+const supported = (v, pool) => pool.some((p) =>
+  p === v || Math.abs(p - v) <= 0.051 || Math.round(p) === v || Math.round(p * 10) / 10 === v ||
+  Math.abs(p * 2.54 - v) <= 0.2 || Math.abs(p / 2.54 - v) <= 0.2); // tolerate cm/inch conversion
+
+const UNIT = String.raw`(?:inch|inches|in\b|lb|lbs|pound|pounds|degree|degrees|cm)`;
+const RE = new RegExp(String.raw`(\d+(?:\.\d+)?)(?:\s*(?:-|to|–)\s*\d+(?:\.\d+)?)?\s*${UNIT}`, "gi");
+const ALLOW = new Set([1,2,3,4,5,6,7,8,9,10,11,12,2025,2026]);
+
+let bad = 0, checked = 0, prods = 0;
+for (const slug of slugs) {
+  const g = `data/guides/${slug}.ts`;
+  if (!existsSync(g)) continue;
+  const src = readFileSync(g, "utf-8");
+  const block = src.match(/export const products[\s\S]*?\n\];/)?.[0];
+  if (!block) continue;
+  checked++;
+  // One segment per product: split on the amazonUrl, which every product has.
+  const parts = block.split(/(?=\{\s*id:)/).filter((p) => /\/dp\/[A-Z0-9]{10}/.test(p));
+  const hits = [];
+  for (const p of parts) {
+    prods++;
+    const asin = p.match(/\/dp\|?\/?([A-Z0-9]{10})/)?.[1] || p.match(/\/dp\/([A-Z0-9]{10})/)?.[1];
+    const rec = asin && recs.get(asin);
+    if (!rec) { hits.push(`${asin || "?"}: no fetched record`); continue; }
+    const pool = numsOf(rec);
+    const seen = new Set();
+    // Carve out just the specification fields.
+    const specOnly = [
+      p.match(/name:\s*"([^"]*)"/)?.[1] || "",
+      p.match(/specs:\s*\[([^\]]*)\]/s)?.[1] || "",
+      p.match(/specList:\s*\[([\s\S]*?)\]/)?.[1] || "",
+    ].join(" ");
+    for (const m of specOnly.replace(/https?:\/\/\S+/g, "").matchAll(RE)) {
+      const v = Number(m[1]);
+      if (ALLOW.has(v) || supported(v, pool) || seen.has(m[0])) continue;
+      seen.add(m[0]);
+      const at = specOnly.indexOf(m[0]);
+      const ctx = specOnly.slice(Math.max(0, at - 90), at + 50).replace(/\s+/g, " ");
+      const own = [...new Set(rec.match(RE) || [])].slice(0, 8).map((x) => x.trim()).join(", ");
+      hits.push(`${asin}  "${m[0].trim()}"  NOT in this chair's record\n        where: ...${ctx}...\n        this chair actually states: ${own || "(no figures)"}`);
+    }
+  }
+  if (hits.length) { bad++; console.log(`\n${slug}`); hits.forEach((h) => console.log(`   ${h}`)); }
+}
+console.log(`\nchecked ${checked} guides / ${prods} products: ${bad} guides attribute a figure to the wrong chair or to no record.`);

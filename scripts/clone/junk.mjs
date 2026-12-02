@@ -1,37 +1,101 @@
-// The single accessory filter, shared by compact.mjs and prefilter.mjs.
-// Phrase-based only. Test any new term against a real product title first:
-// "lumbar support office chair" is a chair, "lumbar support pillow" is not.
+// The single accessory and wrong-category filter, shared by compact.mjs and
+// prefilter.mjs. Phrase based only. Test any new term against a real product
+// title first: "lumbar support office chair" is a chair, "lumbar support pillow"
+// is not.
+//
+// The filter is CATEGORY AWARE. A dining guide wants the dining chairs an office
+// guide must reject, and a seating-accessories guide wants the cushions and mats
+// every seating guide must reject. Calling it without a category keeps the
+// original office-chairs behaviour, so the 45 published office guides still
+// verify against the same pool they were written from.
 
-// Things that are not chairs, however the title is worded.
+// Phrases that make an item a chair whatever else the title says. Checked first,
+// because "Slipcovered Upholstered Parsons Dining Chairs Set of 6" is a chair and
+// "Stretch Slipcovers for Dining Room Chairs" is not, and the two share a word.
+const DEFINITELY_A_CHAIR = ["slipcovered", "with slipcover", "removable cover"];
+
+// Not a chair, however the title is worded. Applied to every seating category
+// and deliberately NOT to seating-accessories, where these are the product.
 const NOT_A_CHAIR = [
   "seat cushion", "cushion for office chair", "lumbar support pillow", "back support pillow",
-  "chair cover", "slipcover", "chair mat", "floor mat", "caster wheels", "replacement casters",
+  "chair cover", "chair slipcover", "slipcovers for", "seat covers", "seat cover set",
+  "chair mat", "floor mat", "caster wheels", "replacement casters",
   "gas cylinder", "gas lift replacement", "footrest for", "foot rest under desk",
   "headrest attachment", "armrest pads", "arm rest cover", "chair glides", "monitor stand",
   "desk pad", "keyboard tray", "standing desk", "desk converter", "anti fatigue mat",
   "wobble stool cushion", "coccyx", "donut pillow", "wedge cushion",
+  // Floor protection hardware. A search for a chair that suits hardwood returns
+  // pads and sliders before it returns a chair. No real chair title carries these.
+  "floor protector", "leg floor protectors", "furniture pads", "felt pads",
+  "furniture sliders", "leg caps", "leg covers", "silicone caps",
+  // Caster sets. Verified against every kept item in the corpus: these four
+  // phrases matched 10 accessory titles and zero real chairs. A chair says
+  // "with wheels", never "chair wheels".
+  "chair wheels", "chair casters", "set of 5", "universal fit",
+  // Spare mechanisms and bases. Verified the same way: these matched 10 parts
+  // listings and zero real chairs. A heavy-duty chair says "steel base", never
+  // "chair base replacement".
+  "base replacement", "chair base", "replacement part", "cylinder replacement",
 ];
 
-// Chair, but a different category from an office chair guide.
-const WRONG_CATEGORY = [
-  "dining chair", "bar stool", "folding chair", "camping chair", "beach chair",
-  "patio chair", "outdoor chair", "accent chair", "recliner sofa", "massage chair",
-  "kids chair", "toddler", "high chair", "wheelchair", "shower chair", "salon chair",
-  "car seat", "stadium seat", "kneeling stool",
-];
+// A chair, but from a different category than the guide. One list per category,
+// kept deliberately short: a term is only here when it names a product the
+// guide can never legitimately rank.
+const WRONG_CATEGORY = {
+  // Unchanged from the single list the published office guides were built with.
+  "office-chairs": [
+    "dining chair", "bar stool", "folding chair", "camping chair", "beach chair",
+    "patio chair", "outdoor chair", "accent chair", "recliner sofa", "massage chair",
+    "kids chair", "toddler", "high chair", "wheelchair", "shower chair", "salon chair",
+    "car seat", "stadium seat", "kneeling stool",
+  ],
+  // Office and ergonomic task chairs stay: the gaming-crossover topics rank them.
+  "gaming-chairs": [
+    "dining chair", "bar stool", "folding chair", "camping chair", "beach chair",
+    "patio chair", "outdoor chair", "accent chair", "recliner sofa", "massage chair",
+    "kids chair", "toddler", "high chair", "wheelchair", "shower chair", "salon chair",
+    "car seat", "stadium seat",
+  ],
+  // Bar and counter stools stay: the stools cluster lives in this category.
+  "dining-kitchen": [
+    "office chair", "desk chair", "gaming chair", "computer chair", "task chair",
+    "camping chair", "beach chair", "lawn chair", "recliner sofa", "recliner chair",
+    "wheelchair", "shower chair", "salon chair", "car seat", "stadium seat",
+    "baby high chair", "infant", "booster seat", "kneeling chair", "massage chair",
+  ],
+  // Patio dining chairs and outdoor recliners stay.
+  "outdoor-patio": [
+    "office chair", "desk chair", "gaming chair", "computer chair", "task chair",
+    "wheelchair", "shower chair", "salon chair", "car seat", "high chair",
+    "toddler", "infant", "kneeling chair",
+  ],
+  // Massage chairs and lift chairs stay: this category ranks them.
+  "recliners-lounge": [
+    "office chair", "desk chair", "gaming chair", "computer chair", "task chair",
+    "dining chair", "bar stool", "camping chair", "beach chair", "lawn chair",
+    "patio chair", "outdoor chair", "wheelchair", "shower chair", "salon chair",
+    "car seat", "stadium seat", "high chair", "toddler", "infant", "kneeling chair",
+  ],
+  // The accessory IS the product here, so nothing is filtered by phrase.
+  "seating-accessories": [],
+};
 
 const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");
 
-export function junkReason(item) {
+export function junkReason(item, categorySlug = "office-chairs") {
+  const cat = WRONG_CATEGORY[categorySlug] ? categorySlug : "office-chairs";
   const t = norm(item.title);
   if (!t) return "no title";
-  for (const p of NOT_A_CHAIR) if (t.includes(p)) return `accessory: ${p}`;
-  for (const p of WRONG_CATEGORY) if (t.includes(p)) return `wrong category: ${p}`;
-  if (item.productGroup && /pillow|cushion|home improvement/i.test(item.productGroup)) {
-    return `product group: ${item.productGroup}`;
+  const definitelyChair = DEFINITELY_A_CHAIR.some((p) => t.includes(p));
+  if (cat !== "seating-accessories" && !definitelyChair) {
+    for (const p of NOT_A_CHAIR) if (t.includes(p)) return `accessory: ${p}`;
+    if (item.productGroup && /pillow|cushion|home improvement/i.test(item.productGroup)) {
+      return `product group: ${item.productGroup}`;
+    }
   }
+  for (const p of WRONG_CATEGORY[cat]) if (t.includes(p)) return `wrong category: ${p}`;
   if (!item.imageUrl) return "no image";
   return null;
 }
 
-export const isChair = (item) => junkReason(item) === null;
+export const isChair = (item, categorySlug) => junkReason(item, categorySlug) === null;

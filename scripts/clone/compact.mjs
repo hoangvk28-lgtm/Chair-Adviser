@@ -31,7 +31,7 @@ for (const slug of slugs) {
   const seen = new Set();
   const kept = [], dropped = [];
   for (const c of d.candidates) {
-    const why = junkReason(c);
+    const why = junkReason(c, d.categorySlug || "office-chairs");
     if (why) { dropped.push(`${c.asin} ${why}`); continue; }
     const k = titleKey(c.title);
     if (seen.has(k)) { dropped.push(`${c.asin} duplicate of a kept item`); continue; }

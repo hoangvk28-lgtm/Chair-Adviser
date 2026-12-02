@@ -8,9 +8,10 @@
    "office chair for lower back pain",
    "lumbar support desk chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-sciatica",
@@ -21,9 +22,10 @@
    "office chair for sciatica",
    "sciatica desk chair seat"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-herniated-disc",
@@ -34,9 +36,10 @@
    "office chair for herniated disc",
    "disc support office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-neck-pain",
@@ -47,9 +50,10 @@
    "office chair for neck pain",
    "office chair with neck support"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-shoulder-pain",
@@ -60,9 +64,10 @@
    "office chair for shoulder pain",
    "office chair adjustable armrests shoulder"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-hip-pain",
@@ -73,9 +78,10 @@
    "office chair for hip pain",
    "wide seat office chair hip"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-tailbone-pain",
@@ -86,9 +92,10 @@
    "office chair for tailbone pain",
    "coccyx relief office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-scoliosis",
@@ -99,9 +106,10 @@
    "office chair for scoliosis",
    "adjustable back office chair scoliosis"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-posture",
@@ -112,9 +120,10 @@
    "office chair for posture",
    "posture correcting desk chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-after-back-surgery",
@@ -125,9 +134,10 @@
    "office chair after back surgery",
    "high back supportive office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-pregnancy",
@@ -138,9 +148,10 @@
    "office chair for pregnancy",
    "pregnancy desk chair support"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-arthritis",
@@ -151,9 +162,10 @@
    "office chair for arthritis",
    "easy adjust office chair arthritis"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-tall-people",
@@ -164,9 +176,10 @@
    "office chair for tall people",
    "high back office chair tall"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-short-people",
@@ -177,9 +190,10 @@
    "office chair for short people",
    "petite office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-petite-office-chair",
@@ -190,9 +204,10 @@
    "petite office chair",
    "small frame office chair women"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-big-and-tall-office-chair",
@@ -203,9 +218,10 @@
    "big and tall office chair",
    "heavy duty office chair 400 lbs"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-heavy-people",
@@ -216,9 +232,10 @@
    "office chair for heavy people",
    "office chair 500 lb capacity"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-500-lb-capacity",
@@ -229,9 +246,10 @@
    "office chair 500 lb capacity",
    "extra heavy duty office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-400-lb-capacity",
@@ -242,9 +260,10 @@
    "office chair 400 lb capacity",
    "reinforced base office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-long-legs",
@@ -255,9 +274,10 @@
    "office chair for long legs",
    "deep seat office chair tall"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-short-torso",
@@ -268,9 +288,10 @@
    "office chair for short torso",
    "low back office chair adjustable"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-wide-seat-office-chair",
@@ -281,9 +302,10 @@
    "wide seat office chair",
    "extra wide desk chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-women",
@@ -294,9 +316,10 @@
    "office chair for women",
    "smaller ergonomic office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-6-foot-plus",
@@ -307,9 +330,10 @@
    "office chair for 6 foot tall",
    "tall back office chair headrest"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-narrow-office-chair",
@@ -320,9 +344,10 @@
    "narrow office chair",
    "slim office chair small desk"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-teens",
@@ -333,9 +358,10 @@
    "office chair for teens",
    "teen desk chair ergonomic"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-with-footrest",
@@ -348,7 +374,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-adjustable-arms",
@@ -361,7 +389,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-armless-office-chair",
@@ -374,7 +404,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-without-wheels",
@@ -387,7 +419,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-reclining-office-chair",
@@ -398,9 +432,11 @@
    "reclining office chair",
    "office chair reclines flat"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-high-back-office-chair",
@@ -411,9 +447,11 @@
    "high back office chair",
    "executive high back desk chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-mid-back-office-chair",
@@ -424,9 +462,11 @@
    "mid back office chair",
    "mid back task chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-neck-support",
@@ -439,7 +479,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-swivel-office-chair",
@@ -450,9 +492,11 @@
    "swivel office chair",
    "360 swivel desk chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-flip-up-arms",
@@ -465,7 +509,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-seat-depth-adjustment",
@@ -478,7 +524,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-tilt-lock",
@@ -489,9 +537,11 @@
    "office chair with tilt lock",
    "locking recline office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-heated-office-chair",
@@ -504,7 +554,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-massage",
@@ -517,7 +569,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-mesh-office-chair",
@@ -530,7 +584,8 @@
   ],
   "status": "done",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-leather-office-chair",
@@ -541,9 +596,11 @@
    "leather office chair",
    "genuine leather executive chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-fabric-office-chair",
@@ -556,7 +613,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-full-mesh-office-chair",
@@ -567,9 +626,11 @@
    "full mesh office chair",
    "mesh seat and back office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-breathable-office-chair",
@@ -580,9 +641,11 @@
    "breathable office chair",
    "cooling office chair summer"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-faux-leather-office-chair",
@@ -595,7 +658,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-office-chair-for-hot-weather",
@@ -606,9 +671,11 @@
    "office chair for hot weather",
    "ventilated office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-velvet-office-chair",
@@ -621,7 +688,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-white-office-chair",
@@ -634,7 +703,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-black-office-chair",
@@ -647,7 +718,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-office-chair-for-long-hours",
@@ -660,7 +733,9 @@
   ],
   "status": "todo",
   "batch": 2,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-office-chair-for-home-office",
@@ -866,9 +941,12 @@
    "office chair for hardwood floors",
    "soft caster office chair"
   ],
-  "status": "inprogress",
+  "status": "skipped",
   "batch": 7,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B",
+  "skipReason": "pool holds 4 real chairs and 3 of them are already carpet picks; would be our 6th near-identical caster guide"
  },
  {
   "slug": "best-office-chair-for-carpet",
@@ -881,7 +959,9 @@
   ],
   "status": "inprogress",
   "batch": 7,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-office-chair-with-quiet-casters",
@@ -894,7 +974,9 @@
   ],
   "status": "inprogress",
   "batch": 7,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-rolling-office-chair",
@@ -907,7 +989,9 @@
   ],
   "status": "inprogress",
   "batch": 7,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-office-chair-for-tile-floors",
@@ -920,7 +1004,9 @@
   ],
   "status": "inprogress",
   "batch": 7,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-kneeling-chair",
@@ -931,9 +1017,10 @@
    "kneeling chair",
    "ergonomic kneeling office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-saddle-chair",
@@ -944,9 +1031,10 @@
    "saddle chair",
    "saddle stool ergonomic"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-active-sitting-chair",
@@ -957,9 +1045,10 @@
    "active sitting chair",
    "wobble stool office"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-ball-chair",
@@ -970,9 +1059,10 @@
    "exercise ball chair",
    "balance ball office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-ergonomic-stool",
@@ -983,9 +1073,10 @@
    "ergonomic stool",
    "adjustable work stool"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-leaning-chair",
@@ -1177,9 +1268,11 @@
    "gaming chair",
    "ergonomic gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-ergonomic-gaming-chair",
@@ -1190,9 +1283,11 @@
    "ergonomic gaming chair",
    "gaming chair lumbar support"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-mesh-gaming-chair",
@@ -1216,9 +1311,11 @@
    "fabric gaming chair",
    "cloth gaming chair breathable"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-leather-gaming-chair",
@@ -1320,9 +1417,11 @@
    "gaming chair for streaming",
    "streamer chair comfortable"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-for-tall-people",
@@ -1463,9 +1562,11 @@
    "gaming chair under 100",
    "cheap gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-under-150",
@@ -1476,9 +1577,11 @@
    "gaming chair under 150",
    "affordable gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-under-200",
@@ -1489,9 +1592,11 @@
    "gaming chair under 200",
    "budget gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-under-300",
@@ -1502,9 +1607,11 @@
    "gaming chair under 300",
    "mid range gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-under-500",
@@ -1515,9 +1622,11 @@
    "gaming chair under 500",
    "premium gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-budget-gaming-chair-for-back-pain",
@@ -2139,9 +2248,11 @@
    "dining chairs set",
    "dining room chairs set of 4"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-upholstered-dining-chairs",
@@ -2152,9 +2263,11 @@
    "upholstered dining chairs",
    "fabric dining chairs set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-wood-dining-chairs",
@@ -2165,9 +2278,11 @@
    "wood dining chairs",
    "solid wood dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-metal-dining-chairs",
@@ -2178,9 +2293,11 @@
    "metal dining chairs",
    "industrial metal dining chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-dining-chairs-with-arms",
@@ -2191,9 +2308,11 @@
    "dining chairs with arms",
    "dining armchair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-armless-dining-chairs",
@@ -2204,9 +2323,11 @@
    "armless dining chairs",
    "side chairs dining set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-set-of-6",
@@ -2217,9 +2338,11 @@
    "dining chairs set of 6",
    "six dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-set-of-4",
@@ -2230,9 +2353,11 @@
    "dining chairs set of 4",
    "four dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-leather-dining-chairs",
@@ -2243,9 +2368,11 @@
    "leather dining chairs",
    "faux leather dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-velvet-dining-chairs",
@@ -2256,9 +2383,11 @@
    "velvet dining chairs",
    "velvet upholstered dining chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-wicker-dining-chairs",
@@ -2269,9 +2398,11 @@
    "wicker dining chairs",
    "rattan dining chair indoor"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-mid-century-dining-chairs",
@@ -2282,9 +2413,11 @@
    "mid century modern dining chairs",
    "mcm dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-farmhouse-dining-chairs",
@@ -2295,9 +2428,11 @@
    "farmhouse dining chairs",
    "rustic dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-counter-height-stools",
@@ -2308,9 +2443,11 @@
    "counter height stools",
    "counter stools 24 inch"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-bar-stools",
@@ -2321,9 +2458,11 @@
    "bar stools",
    "bar stools 30 inch set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-swivel-bar-stools",
@@ -2334,9 +2473,11 @@
    "swivel bar stools",
    "swivel counter stools back"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-backless-bar-stools",
@@ -2347,9 +2488,11 @@
    "backless bar stools",
    "backless counter stool"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-adjustable-height-bar-stools",
@@ -2360,9 +2503,11 @@
    "adjustable height bar stools",
    "gas lift bar stool"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-upholstered-bar-stools",
@@ -2373,9 +2518,11 @@
    "upholstered bar stools",
    "fabric bar stools set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-wood-bar-stools",
@@ -2386,9 +2533,11 @@
    "wood bar stools",
    "solid wood counter stool"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-metal-bar-stools",
@@ -2399,9 +2548,11 @@
    "metal bar stools",
    "industrial bar stool set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-bar-stools-with-backs",
@@ -2412,9 +2563,11 @@
    "bar stools with backs",
    "counter stools with back support"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-outdoor-bar-stools",
@@ -2425,9 +2578,11 @@
    "outdoor bar stools",
    "patio bar stools weatherproof"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-stackable-dining-chairs",
@@ -2438,9 +2593,11 @@
    "stackable dining chairs",
    "stacking chairs dining"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-folding-dining-chairs",
@@ -2451,9 +2608,11 @@
    "folding dining chairs",
    "padded folding chairs dining"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-for-small-spaces",
@@ -2464,9 +2623,11 @@
    "dining chairs for small spaces",
    "space saving dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-scratch-resistant-dining-chairs",
@@ -2477,9 +2638,11 @@
    "easy to clean dining chairs",
    "wipe clean dining chairs kids"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-for-heavy-people",
@@ -2490,9 +2653,11 @@
    "heavy duty dining chairs",
    "dining chairs 400 lb capacity"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-dining-bench",
@@ -2503,9 +2668,11 @@
    "dining bench",
    "upholstered dining bench"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-dining-chairs-for-hardwood-floors",
@@ -2516,9 +2683,11 @@
    "dining chairs for hardwood floors",
    "dining chairs floor protection"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-kitchen-chairs",
@@ -2529,9 +2698,11 @@
    "kitchen chairs",
    "kitchen table chairs set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-under-100",
@@ -2542,9 +2713,11 @@
    "dining chairs under 100",
    "cheap dining chairs set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-under-200",
@@ -2555,9 +2728,11 @@
    "dining chairs under 200",
    "affordable dining chairs set of 4"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-under-300",
@@ -2568,9 +2743,11 @@
    "dining chairs under 300",
    "budget dining chair set of 6"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-bar-stools-under-100",
@@ -2581,9 +2758,11 @@
    "bar stools under 100",
    "cheap bar stools set of 2"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-bar-stools-under-200",
@@ -2594,9 +2773,11 @@
    "bar stools under 200",
    "affordable counter stools set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-cheap-upholstered-dining-chairs",
@@ -2607,9 +2788,11 @@
    "cheap upholstered dining chairs",
    "budget fabric dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-patio-chairs",
@@ -3168,7 +3351,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-office-chair-with-wide-seat-and-arms",
@@ -3181,7 +3366,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-adjustable-lumbar-height",
@@ -3194,7 +3381,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-synchro-tilt",
@@ -3205,9 +3394,11 @@
    "office chair synchro tilt",
    "synchronous tilt mechanism chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-bifma-certified-office-chair",
@@ -3220,7 +3411,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-long-warranty",
@@ -3233,7 +3426,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-assembled-office-chair",
@@ -3244,9 +3439,12 @@
    "office chair no assembly required",
    "pre assembled office chair"
   ],
-  "status": "inprogress",
+  "status": "skipped",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A",
+  "skipReason": "only 1 of 20 real chairs in the pool ships assembled; a guide with this title would mislead"
  },
  {
   "slug": "best-office-chair-with-thick-cushion",
@@ -3259,7 +3457,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-with-steel-base",
@@ -3272,7 +3472,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-for-si-joint-pain",
@@ -3283,9 +3485,10 @@
    "office chair for si joint pain",
    "pelvic support office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-spinal-stenosis",
@@ -3296,9 +3499,10 @@
    "office chair for spinal stenosis",
    "supportive chair stenosis sitting"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-degenerative-disc-disease",
@@ -3309,9 +3513,10 @@
    "office chair for degenerative disc",
    "supportive office chair disc"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-fibromyalgia",
@@ -3322,9 +3527,10 @@
    "office chair for fibromyalgia",
    "soft supportive office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-piriformis-syndrome",
@@ -3335,9 +3541,10 @@
    "office chair for piriformis",
    "pressure relief seat office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-leg-circulation",
@@ -3348,9 +3555,10 @@
    "office chair for leg circulation",
    "waterfall seat edge office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "A"
+  "writer": "A",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-5-foot-tall",
@@ -3361,9 +3569,10 @@
    "office chair for 5 foot tall",
    "low seat height office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-with-low-seat-height",
@@ -3374,9 +3583,10 @@
    "office chair low seat height",
    "office chair 16 inch seat height"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-with-high-seat-height",
@@ -3399,9 +3609,10 @@
    "office chair for 300 lbs",
    "office chair 300 lb capacity"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-plus-size",
@@ -3412,9 +3623,10 @@
    "plus size office chair",
    "office chair wide hips"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-shallow-seat-office-chair",
@@ -3425,9 +3637,10 @@
    "shallow seat depth office chair",
    "short seat depth desk chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-gaming-chair-with-4d-armrests",
@@ -3438,9 +3651,11 @@
    "gaming chair 4d armrests",
    "gaming chair adjustable arms"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-with-adjustable-lumbar",
@@ -3451,9 +3666,11 @@
    "gaming chair adjustable lumbar",
    "built in lumbar gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-with-neck-pillow",
@@ -3490,9 +3707,11 @@
    "gaming chair reclines flat 180",
    "gaming chair nap recline"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-cooling-gaming-chair",
@@ -3503,9 +3722,11 @@
    "cooling gaming chair",
    "ventilated gaming chair summer"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-recliner-with-heat-and-massage",
@@ -3594,9 +3815,11 @@
    "dining chairs for kids",
    "kid friendly dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-boucle-dining-chairs",
@@ -3607,9 +3830,11 @@
    "boucle dining chairs",
    "boucle upholstered dining chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-rattan-dining-chairs",
@@ -3620,9 +3845,11 @@
    "rattan dining chairs",
    "cane dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-black-dining-chairs",
@@ -3633,9 +3860,11 @@
    "black dining chairs",
    "black upholstered dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-white-dining-chairs",
@@ -3646,9 +3875,11 @@
    "white dining chairs",
    "white modern dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-high-back-dining-chairs",
@@ -3659,9 +3890,11 @@
    "high back dining chairs",
    "tall back dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-outdoor-recliner",
@@ -4157,9 +4390,11 @@
    "cheap gaming chair",
    "affordable gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-under-400",
@@ -4171,9 +4406,11 @@
    "cheap gaming chair",
    "affordable gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-under-700",
@@ -4185,9 +4422,11 @@
    "cheap gaming chair",
    "affordable gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 3,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-big-and-tall-gaming-chair-under-300",
@@ -4563,9 +4802,11 @@
    "cheap dining chairs",
    "affordable dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-under-400",
@@ -4577,9 +4818,11 @@
    "cheap dining chairs",
    "affordable dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-under-500",
@@ -4591,9 +4834,11 @@
    "cheap dining chairs",
    "affordable dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-upholstered-dining-chairs-under-200",
@@ -4605,9 +4850,11 @@
    "cheap upholstered dining chairs",
    "affordable upholstered dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-upholstered-dining-chairs-under-300",
@@ -4619,9 +4866,11 @@
    "cheap upholstered dining chairs",
    "affordable upholstered dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-dining-chairs-set-of-6-under-300",
@@ -4633,9 +4882,11 @@
    "cheap dining chairs set of 6",
    "affordable dining chairs set of 6"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-set-of-6-under-500",
@@ -4647,9 +4898,11 @@
    "cheap dining chairs set of 6",
    "affordable dining chairs set of 6"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 4,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-bar-stools-under-150",
@@ -4661,9 +4914,11 @@
    "cheap bar stools",
    "affordable bar stools"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-bar-stools-under-300",
@@ -4675,9 +4930,11 @@
    "cheap bar stools",
    "affordable bar stools"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-counter-stools-under-200",
@@ -4689,9 +4946,11 @@
    "cheap counter stools",
    "affordable counter stools"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 10,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-counter-stools-under-300",
@@ -4703,9 +4962,11 @@
    "cheap counter stools",
    "affordable counter stools"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 10,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-swivel-bar-stools-under-200",
@@ -4717,9 +4978,11 @@
    "cheap swivel bar stools",
    "affordable swivel bar stools"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-swivel-bar-stools-under-300",
@@ -4731,9 +4994,11 @@
    "cheap swivel bar stools",
    "affordable swivel bar stools"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-patio-chairs-under-300",
@@ -5182,7 +5447,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-gray-office-chair",
@@ -5195,7 +5462,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-pink-office-chair",
@@ -5208,7 +5477,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-beige-office-chair",
@@ -5221,7 +5492,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-boucle-office-chair",
@@ -5234,7 +5507,9 @@
   ],
   "status": "inprogress",
   "batch": 6,
-  "writer": "B"
+  "writer": "B",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-for-6-5-tall",
@@ -5518,9 +5793,11 @@
    "parsons dining chairs",
    "parson chair set upholstered"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-cross-back-dining-chairs",
@@ -5531,9 +5808,11 @@
    "cross back dining chairs",
    "x back dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-ladder-back-dining-chairs",
@@ -5544,9 +5823,11 @@
    "ladder back dining chairs",
    "slat back dining chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-windsor-dining-chairs",
@@ -5557,9 +5838,11 @@
    "windsor dining chairs",
    "spindle back dining chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-tufted-dining-chairs",
@@ -5570,9 +5853,11 @@
    "tufted dining chairs",
    "tufted back dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-dining-chairs-set-of-2",
@@ -5583,9 +5868,11 @@
    "dining chairs set of 2",
    "two dining chairs pair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-dining-chairs-for-round-table",
@@ -5596,9 +5883,11 @@
    "dining chairs for round table",
    "round table chairs set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-gray-dining-chairs",
@@ -5609,9 +5898,11 @@
    "gray dining chairs",
    "grey upholstered dining chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-green-dining-chairs",
@@ -5622,9 +5913,11 @@
    "green velvet dining chairs",
    "emerald dining chair set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-beige-dining-chairs",
@@ -5635,9 +5928,11 @@
    "beige dining chairs",
    "cream dining chairs set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-24-inch-counter-stools",
@@ -5648,9 +5943,11 @@
    "24 inch counter stools",
    "counter height stool 24"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-29-inch-bar-stools",
@@ -5661,9 +5958,11 @@
    "29 inch bar stools",
    "bar height stool 29 inch"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-swivel-counter-stools-with-arms",
@@ -5674,9 +5973,11 @@
    "swivel counter stools with arms",
    "counter stool arms swivel"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-low-back-counter-stools",
@@ -5687,9 +5988,11 @@
    "low back counter stools",
    "low back bar stool set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-rattan-bar-stools",
@@ -5700,9 +6003,11 @@
    "rattan bar stools",
    "woven counter stools"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-leather-bar-stools",
@@ -5713,9 +6018,11 @@
    "leather bar stools",
    "faux leather counter stools"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-bar-stools-for-heavy-people",
@@ -5726,9 +6033,11 @@
    "heavy duty bar stools",
    "bar stools 400 lb capacity"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-kitchen-island-stools",
@@ -5739,9 +6048,11 @@
    "kitchen island stools",
    "island counter stools set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-plastic-patio-chairs",
@@ -6064,9 +6375,10 @@
    "office chair for wide hips",
    "wide hip friendly desk chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-ergonomic-office-chair-for-tall-and-heavy",
@@ -6077,9 +6389,10 @@
    "ergonomic office chair tall and heavy",
    "tall heavy duty ergonomic chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-for-cross-legged-sitting",
@@ -6090,9 +6403,10 @@
    "office chair for sitting cross legged",
    "wide seat no arms office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 1,
-  "writer": "B"
+  "writer": "B",
+  "wave": 1
  },
  {
   "slug": "best-office-chair-with-adjustable-headrest-and-lumbar",
@@ -6105,7 +6419,9 @@
   ],
   "status": "inprogress",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A"
  },
  {
   "slug": "best-office-chair-that-does-not-squeak",
@@ -6116,9 +6432,12 @@
    "quiet office chair no squeak",
    "office chair squeak free"
   ],
-  "status": "inprogress",
+  "status": "skipped",
   "batch": 2,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "A",
+  "skipReason": "only 3 of 20 real chairs state quiet operation, and no chair can honestly be sold as squeak-free"
  },
  {
   "slug": "best-office-chair-for-sweaty-back",
@@ -6129,9 +6448,11 @@
    "office chair for sweaty back",
    "cooling mesh back office chair"
   ],
-  "status": "inprogress",
+  "status": "done",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 2,
+  "w": "B"
  },
  {
   "slug": "best-office-chair-for-night-shift",
@@ -6168,9 +6489,11 @@
    "gaming chair for adults",
    "grown up gaming chair comfortable"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-chair-for-office-use",
@@ -6181,9 +6504,11 @@
    "gaming chair for office work",
    "professional looking gaming chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "B"
  },
  {
   "slug": "best-gaming-stool",
@@ -6350,9 +6675,11 @@
    "dining chairs with casters",
    "rolling dining chairs set"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-captains-chairs-dining",
@@ -6363,9 +6690,11 @@
    "captains chairs dining",
    "dining captain chair arms"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-dining-chairs-for-seniors",
@@ -6376,9 +6705,11 @@
    "dining chairs for seniors",
    "dining chairs with arms elderly"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-slipcovered-dining-chairs",
@@ -6389,9 +6720,11 @@
    "slipcovered dining chairs",
    "dining chairs washable covers"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 8,
-  "writer": "B"
+  "writer": "B",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-industrial-dining-chairs",
@@ -6402,9 +6735,11 @@
    "industrial dining chairs",
    "metal and wood dining chair"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "B"
  },
  {
   "slug": "best-acrylic-dining-chairs",
@@ -6415,9 +6750,11 @@
    "acrylic dining chairs",
    "clear ghost dining chairs"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 9,
-  "writer": "A"
+  "writer": "A",
+  "wave": 3,
+  "w": "A"
  },
  {
   "slug": "best-counter-stools-for-kids",
@@ -6428,9 +6765,11 @@
    "counter stools for kids",
    "kids kitchen counter stool"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-saddle-seat-bar-stools",
@@ -6441,9 +6780,11 @@
    "saddle seat bar stools",
    "saddle stool kitchen counter"
   ],
-  "status": "todo",
+  "status": "inprogress",
   "batch": 6,
-  "writer": "A"
+  "writer": "A",
+  "wave": 4,
+  "w": "A"
  },
  {
   "slug": "best-outdoor-chairs-for-seniors",

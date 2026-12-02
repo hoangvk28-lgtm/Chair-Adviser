@@ -11,14 +11,21 @@ rule is condensed here.
    (dining, gaming-only, patio, recliners) do not count. At most ONE
    `node scripts/clone/search.mjs <slug> "<query>"` then `node scripts/clone/compact.mjs <slug>`.
    Do this BEFORE any research, from the compact file only. Record skips with a reason.
-3. Research: check `docs/research/<cluster>.md`. Clusters: ergonomic-support,
-   sizing-fit, materials-mesh, budget-caps, big-and-tall, gaming-crossover,
-   task-chairs. If the file exists, use it and do NOT web search. If not, run 2
+3. Research: check `docs/research/<cluster>.md`. The cluster name is the
+   `cluster` field in the compact file. Live clusters: accessories, alt-seating,
+   budget-caps, dining-budget, dining-core, dining-practical, features,
+   floors-mobility, gaming-budget, gaming-core, gaming-fit, gaming-platform,
+   lounge-seating, materials, pain-relief, patio-budget, patio-core, patio-use,
+   recliner-budget, recliner-core, recliner-fit, sizing-fit, stools, use-case.
+   If the file exists, use it and do NOT web search. If not, run 2
    WebSearch queries (how to choose, misleading listing specs, buying mistakes,
    year-three ownership), then write that file: 15 to 25 terse bullet facts, no
    sources, no fabricated stats.
-4. Competitor scan, once per slug, cheap: ONE standard WebSearch for
-   `best <mainKeyword>`. From result snippets only, never fetch pages. Note which
+4. Competitor scan. SKIP THIS ENTIRELY when `docs/research/<cluster>.md` already
+   exists, which it does for every cluster the coordinator has prepared: the
+   content gaps are already in that file and a second scan per slug buys almost
+   nothing. Where no research file exists, run it once per slug, cheap: ONE
+   standard WebSearch for `best <mainKeyword>`. From result snippets only, never fetch pages. Note which
    criteria the top pages lead with, how they split picks, what they answer.
    Append 4 to 6 bullets under `## <slug>` in `docs/research/serp-<cluster>.md`.
    Cover those angles at least as well and add one they miss (an honest tradeoff,
@@ -31,8 +38,17 @@ rule is condensed here.
 7. `node scripts/clone/finish.mjs <slug>`. If it prints FIX lines, correct only
    those in ONE combined Edit and rerun. Done when it prints `finish ok`.
    Do not register, build, commit or push.
-8. Aim for about 4,700 words. The gate is 4,200 to 6,000, so a draft near 4,200
-   usually lands under the floor and costs you a padding round.
+8. **Aim for 4,700 to 4,900 words.** The gate is 4,200 to 6,000. Every writer so
+   far has drafted 3,600 to 4,000 and then paid 2 to 6 padding rounds per
+   article, which was the single largest cost in batch 1. The per-section
+   budgets below sum to about 4,750 on purpose: write to them and you clear the
+   floor on the first run. If a section feels long, the answer is a more
+   specific sentence, not a shorter one.
+   Batch 2's writers still settled at 4,200 to 4,400, which passes but leaves no
+   margin. If your draft lands under 4,400, do not pad prose: add one sentence to
+   each `buyingCriteria` entry that names a second pick from this lineup and what
+   it measures. Six sentences of real content is about 150 words and it is the
+   cheapest honest way up.
 
 ## Tool-call budget, about 5 per slug after research
 One cluster read, ONE Write, ONE `finish.mjs`, at most ONE fix Edit, then rerun.
@@ -45,6 +61,13 @@ figure; a banned sourcing phrase; a bullet outside 55 to 90 chars; a
 `buyingCriteria` entry with no number; a product description that is not exactly
 3 paragraphs of 8 to 10 sentences; an intro paragraph carrying a spec number or
 a brand name.
+
+**The single most common fix line is a pros or cons bullet under 55 characters.**
+Batch 2's writer B had 10 to 25 bullets rejected per guide on the first run. A
+55 character bullet is longer than it feels: "Seat drops to 17.2 inches" is 25
+and fails. "Seat drops to 17.2 inches, low enough for a 5 foot 4 frame" is 57
+and passes. Write every bullet as a claim plus its consequence and you will clear
+it without counting.
 
 ## Voice: a chair specialist, not a document reviewer
 You fit chairs to bodies for a living and have taken hundreds apart. Write that way.
@@ -121,26 +144,26 @@ it excludes, but the dimension changes.
 { "guideSlug","categorySlug":"office-chairs","mainKeyword" (from compact),
   "guideTitle": "Best X (2026)", "metaTitle": "<=48 chars", "metaDescription": "120-160 chars",
   "lastUpdated": "2026-12-01", "readTime": "15 min",
-  "introParagraphs": ["70-90 words","70-90 words","70-90 words"],  // category framing ONLY: no brand, no spec number
-  "expertTake": "60-80 words: how to decide, in what order, and what to ignore",
+  "introParagraphs": ["85-105 words","85-105 words","85-105 words"],   // 255-315  // category framing ONLY: no brand, no spec number
+  "expertTake": "75-95 words: how to decide, in what order, and what to ignore",
   "products": [{ "asin": "B0...", "badge": "distinct, e.g. Best overall / Best value / Best for X",
     "name": "Brand Model key-spec, <=70 chars, your wording",
     "specs": ["4-5 chips <=46 chars"], "specList": [{"label","value"} x6-8],
-    "description": "3 paragraphs split by \n\n, 8-10 sentences, about 230 words: P1 the mechanism that earns its rank and who it is for; P2 dimensions and ranges with a named sibling comparison; P3 genuinely new information (assembly reality, year-three wear, a claim to discount, who it excludes)",
+    "description": "3 paragraphs split by \n\n, 8-10 sentences, 250-275 words (x6 = 1500-1650): P1 the mechanism that earns its rank and who it is for; P2 dimensions and ranges with a named sibling comparison; P3 genuinely new information (assembly reality, year-three wear, a claim to discount, who it excludes)",
     "bestFor": "1 sentence naming the body or use it suits",
     "pros": ["4-5 x 55-90 chars, one clause, no label prefix"],
     "cons": ["2-3 x 55-90 chars, at least one substantive tradeoff"] } x5-7],
-  "buyingCriteria": [{"criterion":"3-7 words","explanation":"4-5 sentences, ~110 words: the mechanism, a threshold with a real number, the mistake buyers make, and named picks from this lineup"} x6],
-  "howWeEvaluated": [{"title","description":"3 sentences, ~70 words; one entry carries the single allowed \"we evaluated\""} x5],
+  "buyingCriteria": [{"criterion":"3-7 words","explanation":"4-5 sentences, 120-135 words (x6 = 720-810): the mechanism, a threshold with a real number, the mistake buyers make, and named picks from this lineup"} x6],
+  "howWeEvaluated": [{"title","description":"3-4 sentences, 85-95 words (x5 = 425-475); one entry carries the single allowed \"we evaluated\""} x5],
   "howToChoose": [  // 5 or 6, every row and card ending at a named pick from THIS guide
     {"subheading":"Start from <the measurement that rules chairs out>","intro":"1-2 sentences","table":{"headers":["Your measurement","What you need","The pick that fits"],"rows":[...]},"note":"1 sentence"},
     {"subheading":"<Match the chair to the complaint>","intro":"...","table":{"headers":["What you feel","Why it happens","The pick that addresses it"],"rows":[...]},"note":"..."},
     {"subheading":"<A> versus <B>","intro":"...","cards":[{"label","text"} x4]},
     {"subheading":"<category-specific axis>","intro":"...","table":{...}},
     {"subheading":"What you give up going cheaper","intro":"...","cards":[{"label","text"} x4]} ],
-  "specDecoder": [{"spec":"as a listing writes it","meaning":"2 sentences citing a lineup pick","watchFor":"1 sentence"} x7],
-  "maintenance": [{"task","interval","why":"1-2 sentences tying back to a pick"} x5],
-  "faq": [{"q","a":"3-4 sentences, ~85 words"} x7],  // genuinely different angles: is price worth it, two-type choice, a spec myth, fit for a named height, how long before it helps, what a standard covers
+  "specDecoder": [{"spec":"as a listing writes it","meaning":"2 sentences citing a lineup pick","watchFor":"1 sentence"} x7],   // 7 x ~45 words = ~315
+  "maintenance": [{"task","interval","why":"2 sentences tying back to a pick, ~35 words"} x5],   // ~175
+  "faq": [{"q","a":"3-4 sentences, 95-110 words (x7 = 665-770)"} x7],  // genuinely different angles: is price worth it, two-type choice, a spec myth, fit for a named height, how long before it helps, what a standard covers
   "relatedGuides": [{"title","href":"/guide/<slug>"} x6] }  // verify every slug exists in data/guides/ first
 ```
 
@@ -155,6 +178,37 @@ it excludes, but the dimension changes.
 - "budget" or "cheap" slugs: pick from the lower `priceTier` and frame value
   against the compromises. No dollar figures at all.
 
+## Every figure belongs to the chair you attribute it to
+The coordinator runs two provenance gates you cannot run on yourself, and batch 2
+failed each of them once. Both failures were made while padding to reach the word
+count, which is when the temptation to invent a number is highest.
+
+- **Never invent a figure, and never hedge one into existence.** "About 18 inches
+  from knee to ankle" and "a typical desk leaves 25 to 27 inches of knee
+  clearance" are fabricated statistics under CLAUDE.md even though they are
+  roughly true and even though "about" softens them. If a sentence needs a digit
+  and the data has none, use a COUNT from your own lineup instead: "only 2 of the
+  6 state up and down travel" is a real number, it is checkable, and it is more
+  useful to the reader than an invented average.
+- **Rounding a published figure is fine.** 28.88 pounds may be written "about
+  28.9 pounds". That is honest and the gate allows it.
+- **Never invent a RANGE where the listing gives one number.** This is the
+  inverse of the range rule and it is the harder error to spot, because it wears
+  a real figure at one end. A chair that states a 51.38 inch overall height does
+  not get "44 to 51 inches" because its seat adjusts. Quote the one figure, then
+  say the seat adjusts, with no number you were not given.
+- **Never move a figure between two chairs, especially two by the same brand.** A
+  batch 2 guide gave one CASASIO a "1.8 inch lumbar travel" that belongs to a
+  different CASASIO. The figure was real and in the pool, so the pool-wide gate
+  passed it, and only a per-ASIN check caught it. When you read a whole cluster's
+  compact files in one call, every figure you use must come from the item whose
+  ASIN you are writing under.
+- **`name`, `specs` and `specList` are that chair's specification and nothing
+  else.** A `description` may compare to another chair by name ("the pad is
+  thinner than the CASASIO's 3.5 inches") and may give the reader a threshold
+  ("check your desk leaves 20 inches of clearance"), and both are fine there. In
+  the three specification fields, every figure must be that chair's own.
+
 ## No padding by repetition, and no boilerplate across your guides
 Never repeat a sentence to reach the word count. `selfcheck.mjs` rejects any
 30+ character sentence appearing 3 or more times inside one guide.
@@ -164,7 +218,17 @@ writing many guides from one product pool and they all compete in the same
 search results, so an identical sentence on two pages is duplicate content.
 `selfcheck.mjs` cannot see this, because it only ever reads one guide. The
 coordinator runs `node scripts/clone/cross-dupe.mjs <your list file> 45 2` and
-sends it back to you if it finds anything, so save yourself the round trip.
+`node scripts/clone/near-dupe.mjs <your list file> 0.9` and sends both back to
+you if they find anything, so save yourself the round trip.
+
+**Do not fix duplicates with a script.** Batch 1's writer A cleared
+`cross-dupe` by swapping the topic noun in each copy of a shared sentence. That
+left 39 pairs still matching at 0.90 similarity, which is why `near-dupe.mjs`
+exists now. A duplicate is fixed by rewriting the sentence around this guide's
+own pick and its own number, not by renaming the subject. `near-dupe` will not
+reach zero and is not meant to: two chairs really can both assemble in fifteen
+minutes, and a standard's scope is the same standard everywhere. Say which
+near-duplicates you kept and why.
 
 Where this goes wrong, every time, is the sections that feel like procedure:
 `howWeEvaluated`, `howToChoose` intro and note, `specDecoder`, and the safety or
