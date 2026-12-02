@@ -313,6 +313,16 @@ most of the count: the Comfort Score disclosure on 17 pages, the BIFMA scope on
 - The guide appearing in the most pairs is the one that borrowed hardest from
   its siblings. Name it to the writer and have it reread that guide first.
 
+### The portable closer
+
+A sentence that is true, useful, and names no chair and no number fits any guide
+and belongs to none. It passes the writer's own `cross-dupe` run and collides
+with a page from another wave. Wave 6 shipped four, including "Prices move, so
+the cap is a ceiling and not a quote" and "Assembly takes about 15 minutes with
+no extra tools". They appear in `howWeEvaluated`, `howToChoose` notes,
+`maintenance`, FAQ answers and closing lines. The published-set `cross-dupe` run
+is the only thing that catches them, which is why that run is not optional.
+
 ### Four gates no writer can run on itself
 
 Run all four before registering, and send the reports back to the writer:

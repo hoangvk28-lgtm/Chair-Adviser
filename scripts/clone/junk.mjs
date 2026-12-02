@@ -46,6 +46,13 @@ const NOT_A_CHAIR = [
   // five matched all 5 pillow listings and zero of the 1,548 real chairs.
   "car neck pillow", "car headrest pillow", "pillow for driving", "car head rest",
   "for driving seat",
+  // Sofa bed and folding bed hardware. A search for a recliner at a price cap
+  // returns 800mm gas struts, because the listing matches the number. Both
+  // phrases are narrow on purpose: a real lift chair can legitimately say "lift
+  // mechanism" in its title, so that phrase is NOT used here. Verified against
+  // every kept title in the corpus: these two matched all 4 hardware listings
+  // and zero of the 3,073 real chairs.
+  "folding bed", "gas strut",
 ];
 
 // A chair, but from a different category than the guide. One list per category,

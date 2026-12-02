@@ -43,7 +43,12 @@ for (const slug of slugs) {
     await sleep(1100);
   }
   writeFileSync(`scripts/clone/work/${slug}.input.json`, JSON.stringify({
+    // junkProfile overrides which phrase list compact.mjs filters against,
+    // without changing the guide's category. A drafting chair topic needs it,
+    // because those chairs title themselves "for Standing Desk" and the
+    // office-chairs profile rejects that phrase as an accessory.
     guideSlug: slug, categorySlug: r.category, cluster: r.cluster,
+    junkProfile: r.junkProfile || null,
     mainKeyword: r.mainKeyword, fetchedAt: new Date().toISOString().slice(0, 10),
     candidates: items,
   }, null, 1));

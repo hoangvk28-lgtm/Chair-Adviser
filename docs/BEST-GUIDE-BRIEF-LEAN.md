@@ -316,6 +316,30 @@ If one chair appears in several of your guides, each guide ranks it on a
 different axis, so it needs a different reason for being there. Repeating its
 pros bullets verbatim is the commonest source of near-duplicates.
 
+### The portable closer, the duplicate that survives your own gate
+
+A **portable closer** is a sentence that is true, useful, and names no chair and
+no number. It therefore fits any guide and belongs to none. These pass your own
+`cross-dupe` run, because your sibling guides happen not to use that exact
+wording, and then collide with a page written in another wave by another writer.
+Wave 6 shipped four of them and every one had to be rewritten after the fact:
+
+> "Prices move, so the cap is a ceiling and not a quote."
+> "Keep the return window in mind, since fit is personal."
+> "A degree range with no stops named was treated as a rock."
+> "Assembly takes about 15 minutes with no extra tools."
+
+Each is a fine thought. None of them could be dropped from the guide it was in
+without the guide losing anything, which is the test.
+
+**Before you finish a guide, scan `howWeEvaluated`, every `howToChoose` note,
+`maintenance`, the FAQ answers and every closing line for sentences with no
+chair name and no number in them.** That is where portable closers live. Fix
+them by doing the arithmetic or naming the pick: not "prices move, so the cap is
+a ceiling", but "the FLEXISPOT sits closest to the line here, so if anything
+drifts above the cap it is that one". The specific version is also the more
+useful sentence, which is the point.
+
 **A category rule must reach the reader through this guide's own numbers.** This
 is where wave 3 lost a whole round. Told that every dining guide must give the
 seat height against the table, the writer put the rule itself on ten pages as
