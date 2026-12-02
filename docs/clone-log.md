@@ -2,6 +2,15 @@
 
 Newest first. One entry per batch. The coordinator writes this, not the writers.
 
+## Standing note: a cap in a related-guide title is not a price
+Owner's ruling, 2026-12-02. The "Related guides" block renders sibling guide
+TITLES, so a page can display "Best Dining Chairs Under $500" even when its own
+slug carries a different cap or none. This is fine and needs no change. Section
+4's price ban is about product prices and prose: a cap inside the title of
+another of our guides is that guide's keyword, not a quote for anything. Do not
+strip these, do not raise it again, and do not count them when scanning built
+pages for prices.
+
 ## Standing note: two family groups are split across writers
 `best-kneeling-chair` sits with batch 1 writer A while its cap siblings
 (`-under-150`, `-under-300`) land in batch 10 A. `best-big-and-tall-office-chair`
@@ -69,13 +78,12 @@ from it. Every other family group sits with exactly one writer.
   continuing: zero slug overlap with wave 3, no pipeline file touched, and the
   only cross-link it introduced into the dining set is
   `backless-vs-backed-bar-stool`, which is a genuinely relevant explainer.
-- **Open question for the owner, not a defect found in prose.** 13 of the cap
-  guides' built pages display a `$` figure that is not their own cap, and every
-  one of them comes from the "Related guides" block rendering a sibling guide's
-  TITLE, such as "Best Dining Chairs Under $500". No product price appears
-  anywhere. Section 4's literal wording allows a page to name only its own cap,
-  so either the rule means prose (in which case this is fine) or the related
-  links to cap guides need their figures stripped.
+- **Raised with the owner and ruled on, no change needed.** 13 of the cap guides'
+  built pages display a `$` figure that is not their own cap, and every one of
+  them comes from the "Related guides" block rendering a sibling guide's TITLE,
+  such as "Best Dining Chairs Under $500". No product price appears anywhere.
+  The owner's ruling: a cap inside the title of another of our guides is that
+  guide's keyword and is fine. See the standing note at the top of this file.
 - Writer cost: ~670k and ~655k subagent tokens, 103 and 132 tool uses for 22 and
   27 guides including three correction rounds each. 3.6 to 5 tool calls per
   article, the best ratio so far, because the research files were written before
