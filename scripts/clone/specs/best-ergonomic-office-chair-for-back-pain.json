@@ -15,64 +15,69 @@
   ],
   "products": [
     {
-      "id": "holludle-v-back",
-      "rank": 1,
+      "id": "sihoo-b300-pro",
+      "asin": "B0HN5317FT",
       "badge": "Best overall",
-      "name": "HOLLUDLE Ergonomic Mesh Office Chair with 3D Lumbar Support",
-      "amazonUrl": "https://www.amazon.com/dp/B0DGTBNFRP?tag=chairadviser-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/51fJRFV6UfL._SL500_.jpg",
-      "price": "",
+      "name": "SIHOO B300 Pro Ergonomic Chair with 4D Lumbar",
       "specs": [
-        "3D lumbar: up, down, forward, back, rotate",
-        "350 lb capacity",
-        "Fits 5'3\" to 6'2\"",
-        "3-position tilt lock",
-        "BIFMA and EN1335 compliant"
+        "4D lumbar, height and glide move apart",
+        "Backrest height adjusts on its own",
+        "Weight-sensing recline to 135 degrees",
+        "6D flip-up armrests, 3D wide headrest",
+        "3 year warranty"
       ],
       "specList": [
         {
           "label": "Lumbar adjustment",
-          "value": "Height, depth and rotation"
+          "value": "4D, height and forward glide, spring assisted"
         },
         {
-          "label": "Headrest",
-          "value": "2D, height and angle"
+          "label": "Backrest",
+          "value": "Height adjustable independently"
         },
         {
-          "label": "Armrests",
-          "value": "3D, height, depth, rotation"
+          "label": "Seat depth",
+          "value": "Adjustable"
         },
         {
           "label": "Recline",
-          "value": "3-position tilt lock"
+          "value": "Up to 135 degrees, weight-sensing"
         },
         {
-          "label": "Stated user height",
-          "value": "5'3\" to 6'2\""
+          "label": "Armrests",
+          "value": "6D with flip-up"
         },
         {
-          "label": "Weight capacity",
-          "value": "350 lb"
+          "label": "Headrest",
+          "value": "3D wide"
         },
         {
-          "label": "Assembly",
-          "value": "20 to 30 minutes"
+          "label": "Warranty",
+          "value": "3 years"
+        },
+        {
+          "label": "Overall height",
+          "value": "53.14 inches"
         }
       ],
-      "description": "Buy this if you have tried adjustable lumbar support before and it still never reached the right place. Nearly every pad in this category slides on two axes, up and down, in and out; this one also rotates, so you can angle it into the side of your lower back instead of pressing it flat against the middle. Almost nobody sits perfectly square, and that rotation is what stops a correctly positioned pad from creating a fresh sore spot an inch from the old one.\n\nIt is sized for 5'3\" to 6'2\", and take that literally rather than optimistically: below it the headrest meets the base of your skull, pushing your chin forward and trading a back problem for a neck one. The 350 lb rating sits above the 300 lb most chairs at this level stop at, and it carries both BIFMA and EN1335, the European standard for office chair dimensions and safety. Two named standards instead of a vague promise of durability is rare at any price.\n\nThe tilt is a genuine three position lock, not a spring you fight, which is the whole point when your lower back is already tired. Budget half an hour for assembly, since the V-back frame and headrest mount separately and the headrest fights you on the last bolt. The mesh pan is firmer than the foam seats further down, so if your complaint is a sore tailbone rather than a sore lower back, the CASASIO is the better buy. For the same lumbar concept plus a footrest, the ELABEST X100 below is the sibling, though it gives up 50 lb of capacity to get there.",
-      "bestFor": "Anyone whose lower back needs the pad angled, not just raised, between 5'3\" and 6'2\".",
+      "description": "The case for this chair is that it gives you two separate ways to put support under your lower back. The lumbar pad rises and falls and glides forward on its own spring assisted track, and the backrest itself also moves up and down independently of the seat. A shorter torso and a longer one can both land the pad at the waist, which a pad fixed to one track cannot promise.\n\nSeat depth adjusts as well, which keeps the front edge out from behind your knees, though the travel is not stated in inches. Recline reaches 135 degrees and the resistance follows your body weight, so there is no tension knob to set wrong. No lock stops are named, so it leans with you rather than holding a fixed 110 degrees, and the CAPOT is the chair for that job.\n\nThe maker lists BIFMA, SGS and TUV together without a standard number, so that line tells you less than the CAPOT's X5.1, and the three year warranty is the firmer promise. No fit range is published, which leaves you to check floor to knee crease yourself. It has no footrest, so anyone who wants the legs raised on breaks should look at the ELABEST X100 or the Vonesse instead.",
+      "bestFor": "A lower back whose curve sits somewhere no fixed pad ever reached, on a torso of almost any length.",
       "pros": [
-        "Lumbar support rotates as well as sliding up, down and forward",
-        "Names both BIFMA and EN1335, not a vague durability claim",
-        "Publishes a real user height range instead of one number",
-        "Tilt genuinely locks in three working positions rather than rocking",
-        "350 lb capacity sits above the 300 lb typical at this level"
+        "Lumbar height and glide move separately, so the pad can chase your curve",
+        "Backrest rises on its own, so short and long torsos both reach the pad",
+        "Weight-sensing recline needs no tension knob and opens to 135 degrees",
+        "6D flip-up armrests and a wide 3D headrest ease shoulders and neck too",
+        "Three year warranty plus 30 day returns backs a complex mechanism"
       ],
       "cons": [
-        "Assembly runs 20 to 30 minutes, the longest build time in this guide",
-        "Mesh seat offers less cushion than the foam seats below",
-        "Users under 5'3\" meet the headrest at the base of the skull, not the head"
+        "Recline names no stops, so it cannot be pinned at one set angle",
+        "No published user height range, so the fit is yours to check first",
+        "Sold without a footrest, so breaks mean getting out of the seat"
       ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0HN5317FT?tag=chairadviser-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41R6z2pqFLL._SL500_.jpg",
+      "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
     },
@@ -139,64 +144,69 @@
       "shortCtaLabel": "Check price"
     },
     {
-      "id": "casasio-long-hours",
-      "rank": 3,
-      "badge": "Best cushioned seat",
-      "name": "CASASIO Ergonomic Office Chair with 4-Way Lumbar",
-      "amazonUrl": "https://www.amazon.com/dp/B0HMQ5LHLG?tag=chairadviser-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/41U7fG4LIGL._SL500_.jpg",
-      "price": "",
+      "id": "vonesse-footrest",
+      "asin": "B0H258VKTM",
+      "badge": "Best for seat depth",
+      "name": "Vonesse Ergonomic Chair with Footrest and Dynamic Lumbar",
       "specs": [
-        "3.5 inch virgin foam seat",
-        "4-way adjustable lumbar cushion",
-        "330 lb capacity",
-        "3D headrest",
-        "Adjustable tilt tension"
+        "Lumbar: 3 height levels, 2 depth levels",
+        "60 mm adjustable seat depth",
+        "Footrest, locked 90 degree work mode",
+        "300 lb capacity",
+        "About 15 minutes to assemble"
       ],
       "specList": [
         {
-          "label": "Seat cushion",
-          "value": "3.5 inch virgin foam"
-        },
-        {
           "label": "Lumbar adjustment",
-          "value": "Dual-direction cushion"
+          "value": "3 height levels, 2 depth levels"
         },
         {
-          "label": "Headrest",
-          "value": "3D, height, depth and angle"
+          "label": "Seat depth",
+          "value": "60 mm of adjustment"
         },
         {
-          "label": "Armrests",
-          "value": "Flip-up"
+          "label": "Footrest",
+          "value": "Telescopic, forward and back"
         },
         {
           "label": "Recline",
-          "value": "Free rock with tension control"
+          "value": "Locked 90 degree work position, reclines with footrest"
+        },
+        {
+          "label": "Headrest",
+          "value": "3D, height, angle and depth"
+        },
+        {
+          "label": "Armrests",
+          "value": "3D, height, forward and back, angle"
         },
         {
           "label": "Weight capacity",
-          "value": "330 lb"
+          "value": "300 lb"
         },
         {
-          "label": "Warranty",
-          "value": "5 years"
+          "label": "Assembly",
+          "value": "About 15 minutes"
         }
       ],
-      "description": "Everything above this uses a mesh pan, while this one runs 3.5 inches of virgin foam, the thickest seat in the guide, and solves a different problem entirely. If your pain starts at the tailbone and sit bones rather than the lower back, you are sitting on a pan that is too hard and your pelvis is rolling backwards to escape it; once the pelvis tips, the lumbar curve flattens and no back support can hold a shape your hips have already abandoned.\n\nVirgin rather than rebonded foam is the detail worth knowing. Rebonded foam is offcuts glued back together and it compresses unevenly into a dish within a year, which leaves you tilted backwards again. The lumbar cushion moves in two directions and the headrest in three, height, depth and angle, which is more headrest freedom than the HOLLUDLE gives you, over 330 lb of capacity on a reinforced metal base.\n\nNow the thing that will decide this for you: the backrest rocks, it does not lock. You can dial the tension, but you cannot pin it at 110 degrees and leave it. Gentle motion genuinely suits anyone who stiffens when held still, and CASASIO built the chair around that on purpose, but if you want to set an angle and forget it the CAPOT above is right instead. Described as BIFMA tested without ever naming which test, so treat that as softer than the CAPOT's X5.1. Five year warranty and 90 day returns is real backing at this level.",
-      "bestFor": "Tailbone and sit bone pain, where a thick resilient pan matters more than a locking backrest.",
+      "description": "Seat depth is the adjustment most chairs skip, and this one gives you 60 millimetres of it, a little under two and a half inches. That range lets one pan suit a long thigh and a short one, and it is the first thing to set when the front edge presses behind your knee and you slide forward off the backrest. Pair it with a lumbar pad that moves through three height levels and two depth levels and the lower back is covered in steps rather than a continuous glide.\n\nThose steps are coarse next to the CAPOT's eight stops, and no inch figure is given for either direction. The footrest slides out under the seat and works with the reclining mechanism for breaks, while the backrest locks upright at 90 degrees for working. That makes it a close alternative to the ELABEST X100's break routine, minus that chair's lockable lumbar and 5D arms.\n\nCapacity is 300 lb on a nylon base, so heavier sitters should start with the CAPOT's steel base and 400 lb rating instead. No user height range is stated, which makes floor to knee crease your first measurement, since a depth slide cannot rescue a seat that sits too high. Assembly takes about 15 minutes with the tools in the box, and cover is a 30 day replacement window plus a 1 year repair service.",
+      "bestFor": "Shorter or longer thighs that need the front edge moved, with a footrest for breaks.",
       "pros": [
-        "Thickest seat cushion here at 3.5 inches of virgin foam",
-        "Headrest adjusts in all three of height, depth and angle",
-        "Flip-up armrests let the whole chair tuck fully under a desk",
-        "Tilt tension is adjustable, so you set how hard the back pushes",
-        "Five year warranty backed by 90 day returns and 24/7 support"
+        "60 mm of seat depth lets one pan fit both long and short thighs",
+        "Telescopic footrest and a locked 90 degree mode split work from rest",
+        "Lumbar adjusts in both height and depth, not just up and down",
+        "Headrest moves in height, angle and depth for neck support",
+        "Assembles in about 15 minutes with every tool in the box"
       ],
       "cons": [
-        "Rocking tilt only, so the backrest cannot be pinned at a set angle",
-        "BIFMA-tested claim never names which specific standard was applied",
-        "No published user height range to check your fit against"
+        "Lumbar moves in 3 height and 2 depth steps, too coarse for a tight curve",
+        "300 lb capacity on a nylon base rules out heavier sitters",
+        "Cover is one year of repairs, short next to the five year picks"
       ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H258VKTM?tag=chairadviser-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Tfn2Z4bkL._SL500_.jpg",
+      "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
     },
@@ -241,11 +251,11 @@
           "value": "330 lb"
         }
       ],
-      "description": "This is the most affordable chair here that still tells you how far its lumbar support travels: 1.18 inches forward and back, 2.16 inches up and down. Those are modest numbers next to the CAPOT, but 2.16 inches shifts the pad from a true lower back position up to the bottom of the ribs, which covers most bodies, and it beats the usual line about ergonomic lumbar support that could just as easily describe a bump in the plastic.\n\nWhat makes it the value pick is that it pairs that with a 3.14 inch high density foam pan, within a whisker of the CASASIO's cushion, plus arms that slide forward and back, swivel left and right, then flip up out of the way. Chairs in this bracket normally pick one, a decent seat or decent arms, and cut the other; getting both is the reason to look here before spending more.\n\nTwo honest limits. The recline is a 90 to 120 degree range with no stops named, which in practice means holding it rather than locking it, so do not buy this expecting to pin the back open. And there is no stated fit range, which leaves the sizing on you, and that matters here because the high back frame and headrest are built around an average to tall sitter. Anyone much under 5'5\" will find the headrest catching the base of the skull. Measure floor to the crease behind your knee first, and if it comes in under 18 inches our petite sizing guide is a better starting point than any chair on this page.",
+      "description": "This is the most affordable chair here that still tells you how far its lumbar support travels: 1.18 inches forward and back, 2.16 inches up and down. Those are modest numbers next to the CAPOT, but 2.16 inches shifts the pad from a true lower back position up to the bottom of the ribs, which covers most bodies, and it beats the usual line about ergonomic lumbar support that could just as easily describe a bump in the plastic.\n\nWhat makes it the value pick is that it pairs that with a 3.14 inch high density foam pan, the one foam seat here with a stated thickness, plus arms that slide forward and back, swivel left and right, then flip up out of the way. Chairs in this bracket normally pick one, a decent seat or decent arms, and cut the other; getting both is the reason to look here before spending more.\n\nTwo honest limits. The recline is a 90 to 120 degree range with no stops named, which in practice means holding it rather than locking it, so do not buy this expecting to pin the back open. And there is no stated fit range, which leaves the sizing on you, and that matters here because the high back frame and headrest are built around an average to tall sitter. Anyone much under 5'5\" will find the headrest catching the base of the skull. Measure floor to the crease behind your knee first, and if it comes in under 18 inches our petite sizing guide is a better starting point than any chair on this page.",
       "bestFor": "A tight budget that still needs real lumbar travel and a properly cushioned seat.",
       "pros": [
         "Publishes lumbar travel as two separate real measurements",
-        "3.14 inch high-density foam seat nearly matches the deepest cushion here",
+        "Only pick here that states its seat foam thickness, a full 3.14 inches",
         "3D armrests slide forward and back, swivel sideways, then flip up",
         "Recline opens to 120 degrees on a full high-back mesh frame",
         "Most affordable pick here that still publishes lumbar depth travel"
@@ -303,10 +313,10 @@
           "value": "5 years"
         }
       ],
-      "description": "If your back only settles when you leave a seated posture for a few minutes every hour, this is the chair that lets you do it without standing. The 18 inch steel footrest slides out and sets at two angles, and the three stage recline opens far enough that the two together genuinely unload your lumbar spine instead of just tipping your shoulders back. A deep recline without leg support is useless, because you slide down the pan and end up worse off, and nothing else here offers the combination.\n\nThe lumbar mechanism is the most interesting in the guide: spring loaded, tracking your movement automatically, with 1.6 inches of depth, 2 inches of height, 15 degrees of rotation, and critically it locks. Auto tracking support is excellent while you shift around and distracting when you need something firm to push against, so being able to switch it off is what makes it usable. Seat height runs 18.3 to 23 inches and the arms add a width adjustment the 3D and 4D arms above do not have.\n\nNow the claims, because there are many and most are noise. ELABEST cites certification by an American Ergonomics Partnership for 12 hour fatigue reduction, plus 38 percent better airflow and 31 percent less neck strain; that organisation has no standing in seating and there is no method behind the percentages. What stands up is a BIFMA certified structure and 300 lb of capacity, and that capacity is the lowest of the big frame chairs here despite the big and tall positioning. You also need about a foot and a half of clear floor ahead of the chair, so a desk jammed into an alcove rules it out.",
+      "description": "If your back only settles when you leave a seated posture for a few minutes every hour, this is the chair that lets you do it without standing. The 18 inch steel footrest slides out and sets at two angles, and the three stage recline opens far enough that the two together genuinely unload your lumbar spine instead of just tipping your shoulders back. A deep recline without leg support is useless, because you slide down the pan and end up worse off, and only the Vonesse also pairs a footrest with its recline.\n\nThe lumbar mechanism is the most interesting in the guide: spring loaded, tracking your movement automatically, with 1.6 inches of depth, 2 inches of height, 15 degrees of rotation, and critically it locks. Auto tracking support is excellent while you shift around and distracting when you need something firm to push against, so being able to switch it off is what makes it usable. Seat height runs 18.3 to 23 inches and the arms add a width adjustment that the CAPOT's 4D arms and the Vonesse's 3D arms do not have.\n\nNow the claims, because there are many and most are noise. ELABEST cites certification by an American Ergonomics Partnership for 12 hour fatigue reduction, plus 38 percent better airflow and 31 percent less neck strain; that organisation has no standing in seating and there is no method behind the percentages. What stands up is a BIFMA certified structure and 300 lb of capacity, and that capacity is the lowest of the big frame chairs here despite the big and tall positioning. You also need about a foot and a half of clear floor ahead of the chair, so a desk jammed into an alcove rules it out.",
       "bestFor": "Long days where the fix for a sore back is legs up and reclined, without leaving the desk.",
       "pros": [
-        "Only pick here with an 18 inch extendable steel footrest for breaks",
+        "Footrest extends a full 18 inches and sets at two angles for breaks",
         "Auto-tracking lumbar that can be locked when you want it still",
         "Seat height spans 18.3 to 23 inches, among the widest in this guide",
         "5D armrests add width adjustment on top of the usual four axes",
@@ -427,7 +437,7 @@
           "value": "1 year"
         }
       ],
-      "description": "The cheapest chair here that still publishes real lumbar numbers, and its 3.15 inches of height travel is the longest in the guide, beating the CAPOT's two inches outright. The depth travel is only one inch, so the pad never comes far forward, and that trade tells you exactly who should buy it: if your support sits at the wrong height this fixes it cheaply, but if it never quite touches your back one inch will not rescue you and the COLAMY's bladder is where to look.\n\nThe headrest moves 3.9 inches and tilts, and the fit runs 5'4\" to 6'3\", the tallest range in the guide. That last number matters, because over 6'2\" the HOLLUDLE and CAPOT both run out of chair and this becomes the sensible pick rather than the budget one. Capacity is 400 lb, matching the CAPOT, and assembly is the fastest here at around a quarter of an hour with everything in the box.\n\nHere is where the money went. The warranty is one year against five on the CASASIO, HOLLUDLE and ELABEST, and warranty length is the most honest durability signal any chair maker gives you, because it is the only claim that costs them money to get wrong. The 125 degree tilt is a function rather than a set of stops, so plan on holding it. Buy this as the chair that gets lumbar height right cheaply for a tall frame, knowing you will likely replace it before a five year chair would need replacing.",
+      "description": "The cheapest chair here that still publishes real lumbar numbers, and its 3.15 inches of height travel is the longest in the guide, beating the CAPOT's two inches outright. The depth travel is only one inch, so the pad never comes far forward, and that trade tells you exactly who should buy it: if your support sits at the wrong height this fixes it cheaply, but if it never quite touches your back one inch will not rescue you and the COLAMY's bladder is where to look.\n\nThe headrest moves 3.9 inches and tilts, and the fit runs 5'4\" to 6'3\", the tallest range in the guide. That last number matters, because over 6'2\" the CAPOT runs out of stated fit and this becomes the sensible pick rather than the budget one. Capacity is 400 lb, matching the CAPOT, and assembly is the fastest here at around a quarter of an hour with everything in the box.\n\nHere is where the money went. The warranty is one year against five on the CAPOT and ELABEST and three on the SIHOO, and warranty length is the most honest durability signal any chair maker gives you, because it is the only claim that costs them money to get wrong. The 125 degree tilt is a function rather than a set of stops, so plan on holding it. Buy this as the chair that gets lumbar height right cheaply for a tall frame, knowing you will likely replace it before a five year chair would need replacing.",
       "bestFor": "A tall frame on a tight budget, or anyone over 6'2\" who needs the pad set high.",
       "pros": [
         "Longest lumbar height travel in this guide at a full 3.15 inches",
@@ -456,25 +466,25 @@
     },
     {
       "criterion": "A recline that locks, or a rock you chose deliberately",
-      "explanation": "These are two different products and the word recline covers both, which is how people end up with the wrong one. The CAPOT holds 90, 110 and 125 degrees and the HOLLUDLE locks in three positions, so you set an angle and work in it. The CASASIO rocks: you control how hard it pushes back but you cannot pin it open. A free rock keeps you moving, which genuinely helps anyone who stiffens when held still, but bracing against a spring for eight hours is work your lower back will feel. Settle this before you compare anything else, because no amount of lumbar adjustment compensates for the wrong tilt. If you cannot decide, buy the lock. A lock can be left open; a rock can never be made to hold still."
+      "explanation": "These are two different products and the word recline covers both, which is how people end up with the wrong one. The CAPOT holds 90, 110 and 125 degrees and the COLAMY has an adjustable tilt lock, so you set an angle and work in it. The Marsail's 90 to 120 degree range names no stops, so it rocks: you can lean into it but you cannot pin it open. A free rock keeps you moving, which genuinely helps anyone who stiffens when held still, but bracing against a spring for eight hours is work your lower back will feel. Settle this before you compare anything else, because no amount of lumbar adjustment compensates for the wrong tilt. If you cannot decide, buy the lock. A lock can be left open; a rock can never be made to hold still."
     },
     {
       "criterion": "Seat pan depth and what it is made of",
-      "explanation": "Mesh spreads your weight across a stretched panel and cannot ever compress into a hollow. Thick foam holds your pelvis level and gives a softer front edge. The CASASIO runs 3.5 inches of virgin foam and the Marsail 3.14 inches of high density, the two deepest pans here. Virgin matters: rebonded foam is offcuts glued together and it dishes unevenly inside a year, which tips your pelvis back and flattens the lumbar curve you were trying to support. A mesh pan like the HOLLUDLE's sidesteps that failure entirely but gives you a firmer edge behind the knees, which is its own source of trouble on a long day."
+      "explanation": "Mesh spreads your weight across a stretched panel and cannot ever compress into a hollow. Thick foam holds your pelvis level and gives a softer front edge. The Marsail's 3.14 inch high density foam is the only pan here with a stated thickness. Virgin matters: rebonded foam is offcuts glued together and it dishes unevenly inside a year, which tips your pelvis back and flattens the lumbar curve you were trying to support, and the Marsail does not say which kind it is. Pan length matters as much as pan material. The CAPOT's pan runs 19.3 inches deep, which suits long thighs, while a shorter sitter needs the Vonesse's 60 mm of depth slide."
     },
     {
       "criterion": "A stated fit range you can hold the chair to",
-      "explanation": "Four chairs here tell you who they were built for and it is the single most useful line any of them offers. HOLLUDLE covers 5'3\" to 6'2\", CAPOT 5'5\" to 6'2\", Fizzin 5'4\" to 6'3\", and the GABRYLLY in our mesh guide starts lowest at 5'2\". A chair sized for 6'2\" is a different product from one sized for 5'2\", not a smaller version of it: the backrest curve lands at your ribs instead of your waist, the headrest catches the base of your skull and pushes your chin forward, and the lumbar pad runs out of downward travel before it reaches you. Outside the stated band, the adjustment specs stop meaning much."
+      "explanation": "Only two chairs here tell you who they were built for, and the other five leave it to you, which makes the stated band the single most useful line any of them offers. CAPOT covers 5'5\" to 6'2\" and Fizzin 5'4\" to 6'3\", while the GABRYLLY in our mesh guide starts lowest at 5'2\". A chair sized for 6'2\" is a different product from one sized for 5'2\", not a smaller version of it: the backrest curve lands at your ribs instead of your waist, the headrest catches the base of your skull and pushes your chin forward, and the lumbar pad runs out of downward travel before it reaches you. Outside the stated band, the adjustment specs stop meaning much."
     },
     {
       "criterion": "A named standard beats the word certified",
-      "explanation": "BIFMA X5.1 is the general purpose office chair test for strength, stability and durability. EN1335 is the European standard for office chair dimensions and safety. Naming one tells you something; the word certified on its own tells you nothing about what was actually assessed. CAPOT names X5.1. HOLLUDLE names both BIFMA and EN1335, plus a 1136 kg static load on the base. CASASIO says BIFMA tested without ever saying which test. And the ELABEST X100 cites an American Ergonomics Partnership, which is not a recognised seating body, so that one carries no weight at all. Where no standard is named, assume nothing was verified."
+      "explanation": "BIFMA X5.1 is the general purpose office chair test for strength, stability and durability. EN1335 is the European standard for office chair dimensions and safety. Naming one tells you something; the word certified on its own tells you nothing about what was actually assessed. CAPOT names X5.1, the one test here you can look up and hold the chair to. The SIHOO lists BIFMA, SGS and TUV together with no standard number, which reads as a badge strip rather than a result. The ELABEST X100 cites an American Ergonomics Partnership, which is not a recognised seating body, so that one carries no weight at all. Without a named test the term of the warranty is all you have, so compare the CAPOT's five years with the Fizzin's one."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "Mechanism before marketing",
-      "description": "Every chair was judged on what its lumbar support physically does: whether it slides, how far in each direction, whether it rotates or inflates. A moulded bulge in a backrest shell is not adjustable support whatever the title says, and chairs that could not demonstrate real movement were dropped. The HOLLUDLE's rotation and the COLAMY's air bladder both earned places because they address the shape of a curve, not just its height."
+      "description": "Every chair was judged on what its lumbar support physically does: whether it slides, how far in each direction, whether it rotates or inflates. A moulded bulge in a backrest shell is not adjustable support whatever the title says, and chairs that could not demonstrate real movement were dropped. The SIHOO's independently rising backrest and the COLAMY's air bladder both earned places because they change where support lands, not just how high it sits."
     },
     {
       "title": "Ranges, never single numbers",
@@ -482,15 +492,15 @@
     },
     {
       "title": "Locking recline separated from free rocking",
-      "description": "Each chair was sorted by tilt type, since the two suit opposite problems. A degree range with no stops named was treated as a rock. That is why the CASASIO is recommended for its cushion rather than its backrest, and why the CAPOT's 90, 110 and 125 degree stops count as a genuine feature rather than a restatement of its range."
+      "description": "Each chair was sorted by tilt type, since the two suit opposite problems. A degree range with no stops named was treated as a rock. That is why the Marsail's 90 to 120 degree range is read as a rock, and why the CAPOT's 90, 110 and 125 degree stops count as a genuine feature rather than a restatement of its range."
     },
     {
       "title": "Every claim checked against a real standard",
-      "description": "We verified that each cited standard exists and covers what it is being used to imply. BIFMA X5.1 and EN1335 passed. An American Ergonomics Partnership certification did not, and percentage claims about pressure and fatigue were set aside as marketing. We evaluated these chairs from specifications and owner reports rather than sitting in them, and the Comfort Scores here are editorial judgements, never measurements."
+      "description": "We verified that each cited standard exists and covers what it is being used to imply. BIFMA X5.1 passed because it names a test, while a bare list of BIFMA, SGS and TUV with no standard number was treated as a badge, not a result. An American Ergonomics Partnership certification did not, and percentage claims about pressure and fatigue were set aside as marketing. We evaluated these chairs from specifications and owner reports without sitting in them, so the Comfort Scores rank lumbar adjustment range, seat depth and recline as editorial judgements, and no laboratory figure stands behind them."
     },
     {
       "title": "Who each chair fails",
-      "description": "For every pick we worked out the sitter it excludes, using the stated fit band where one exists and the seat height range where it does not. A chair that will not drop below 18 inches is wrong for a shorter sitter regardless of how good its lumbar support is, and a headrest built for 6'2\" sits behind the neck of someone at 5'3\". Those limits are in the cons, not left for you to discover after delivery."
+      "description": "For every pick we worked out the sitter it excludes, using the stated fit band where one exists and the seat height range where it does not. A chair that will not drop below 18 inches is wrong for a shorter sitter regardless of how good its lumbar support is, and a headrest built for 6'2\" sits behind the neck of someone at 5'3\"."
     }
   ],
   "howToChoose": [
@@ -517,12 +527,17 @@
           [
             "Pain on one side only",
             "Flat pad pressed symmetrically on an asymmetric back",
-            "HOLLUDLE, whose lumbar rotates as well as slides"
+            "ELABEST X100, whose lumbar rotates 15 degrees as well as sliding"
           ],
           [
             "Sore tailbone and sliding forward",
             "Thin seat letting the pelvis tip back",
-            "CASASIO, with 3.5 inches of virgin foam"
+            "Marsail, with a 3.14 inch high density foam pan"
+          ],
+          [
+            "Front edge digs in behind your knees",
+            "A pan too deep for your thigh length",
+            "Vonesse, with 60 mm of seat depth adjustment"
           ],
           [
             "Stiffness that eases when you stand",
@@ -556,7 +571,7 @@
           [
             "19 to 21 inches",
             "Mid-range, almost everything qualifies",
-            "Marsail, CASASIO or HOLLUDLE"
+            "Marsail, Fizzin or COLAMY, once you confirm the figure"
           ],
           [
             "Over 22 inches",
@@ -573,19 +588,19 @@
       "cards": [
         {
           "label": "You want a fixed working angle",
-          "text": "Pick a chair with named lock positions. The CAPOT holds 90, 110 and 125 degrees and the HOLLUDLE has a 3-position tilt lock, so the backrest supports you instead of pushing back."
+          "text": "Pick a chair with named lock positions. The CAPOT holds 90, 110 and 125 degrees and the COLAMY has an adjustable tilt lock, so the backrest supports you instead of pushing back."
         },
         {
           "label": "You want to keep moving",
-          "text": "A tension-adjustable rock suits sitters who stiffen when held still. The CASASIO is built this way and lets you dial the resistance, but it cannot be pinned open."
+          "text": "A self-adjusting tilt suits sitters who stiffen when held still. The SIHOO opens to 135 degrees and sets its own resistance from your weight, but it names no stops and cannot be pinned open."
         },
         {
           "label": "You want to recline properly on breaks",
-          "text": "Look past the degree figure to whether the chair supports your legs at that angle. The ELABEST X100's footrest is what makes its recline restful rather than just tipped back."
+          "text": "Look past the degree figure to whether the chair supports your legs at that angle. The ELABEST X100's footrest is what makes its recline restful, and the Vonesse's telescopic footrest does the same job beside a locked 90 degree work mode."
         },
         {
           "label": "You are not sure",
-          "text": "Choose the lock. The CAPOT's stops at 90, 110 and 125 degrees can be left open at whatever angle suits you, but the CASASIO's rock can never be made to hold still."
+          "text": "Choose the lock. The CAPOT's stops at 90, 110 and 125 degrees can be left open at whatever angle suits you, but the SIHOO's weight-sensing tilt can never be made to hold still."
         }
       ]
     },
@@ -602,7 +617,12 @@
           [
             "5 years",
             "Confidence in the gas lift, base and mechanism",
-            "HOLLUDLE, CAPOT, CASASIO and ELABEST X100"
+            "CAPOT and ELABEST X100"
+          ],
+          [
+            "3 years",
+            "Solid cover on a mechanism with many moving parts",
+            "SIHOO"
           ],
           [
             "No term stated",
@@ -611,8 +631,8 @@
           ],
           [
             "1 year",
-            "Budget build, expect to replace it sooner",
-            "Fizzin"
+            "Short cover, so judge the base and mechanism harder",
+            "Fizzin and Vonesse, the latter on a 1 year repair service"
           ]
         ]
       },
@@ -624,11 +644,11 @@
       "cards": [
         {
           "label": "What survives",
-          "text": "Adjustable lumbar height, flip-up armrests and a 300 lb or better capacity are present across the whole lineup, including the Fizzin."
+          "text": "Adjustable lumbar is present across the whole lineup, including the Fizzin, which still moves its pad 3.15 inches."
         },
         {
           "label": "What goes first",
-          "text": "Named lock positions and a published user height range. The Marsail and CASASIO both give recline as a range without naming detents."
+          "text": "Named lock positions and a published user height range. The Marsail and the SIHOO both give recline as a range or a ceiling without naming detents."
         },
         {
           "label": "What goes next",
@@ -645,7 +665,7 @@
   "specDecoder": [
     {
       "spec": "3D or 4D lumbar support",
-      "meaning": "The number counts directions of movement, usually height, depth and rotation. The HOLLUDLE's 3D support moves up and down, forward and back, and rotates.",
+      "meaning": "The number counts directions of movement. The SIHOO's 4D label covers independent height and forward glide, with a spring assist that flexes as you shift.",
       "watchFor": "A count with no inches attached. Three directions of a quarter inch each is not useful travel."
     },
     {
@@ -656,7 +676,7 @@
     {
       "spec": "Tilt lock versus tilt tension",
       "meaning": "A lock holds the backrest at a set angle. Tension sets how hard a rocking backrest pushes against you.",
-      "watchFor": "A degree range quoted without lock positions, as on the CASASIO, which means a rock rather than a lock."
+      "watchFor": "A degree range quoted without lock positions, as on the Marsail's 90 to 120 degrees, which means a rock rather than a lock."
     },
     {
       "spec": "BIFMA X5.1",
@@ -664,13 +684,13 @@
       "watchFor": "The word BIFMA with no standard number, which does not tell you what was assessed."
     },
     {
-      "spec": "EN1335",
-      "meaning": "The European standard for office chair dimensions, safety and test methods. HOLLUDLE carries it alongside BIFMA.",
-      "watchFor": "A claim of European compliance with no standard named."
+      "spec": "Dynamic lumbar support",
+      "meaning": "On the Vonesse it means 3 height levels and 2 depth levels that you set by hand. That is a stepped adjustment, not a pad that moves on its own.",
+      "watchFor": "A label that says dynamic over figures that describe fixed steps."
     },
     {
       "spec": "Virgin foam",
-      "meaning": "Foam moulded new rather than glued together from offcuts, so it holds its height for years. The CASASIO's 3.5 inch pan uses it.",
+      "meaning": "Foam moulded new rather than glued together from offcuts, so it holds its height for years. The Marsail's 3.14 inch pan is called high density, which does not say whether it is virgin.",
       "watchFor": "High-density as a substitute term, which describes firmness rather than how the foam was made."
     },
     {
@@ -717,15 +737,15 @@
     },
     {
       "q": "Mesh seat or padded seat if my back hurts?",
-      "a": "Depends where it hurts. A thick foam pan like the CASASIO's 3.5 inches keeps your pelvis level, which is what you want if you tend to slump and slide forward. A mesh pan like the HOLLUDLE's can never compress into a hollow and runs far cooler, but the front edge is firmer. Rule of thumb: tailbone and sit bone soreness means go foam. Heat and sweating that make you shift all afternoon means go mesh."
+      "a": "Depends where it hurts. A thick foam pan like the Marsail's 3.14 inches keeps your pelvis level, which is what you want if you tend to slump and slide forward. A mesh pan like the SIHOO's can never compress into a hollow and runs far cooler, but the front edge is firmer. Rule of thumb: tailbone and sit bone soreness means go foam. Heat and sweating that make you shift all afternoon means go mesh."
     },
     {
       "q": "Is a locking recline better than one that rocks?",
-      "a": "For most people with existing back pain, yes, because bracing against a spring all day is work your lower back does not need. The CAPOT's stops at 90, 110 and 125 degrees let you pick an angle and stop thinking about it. A rocking tilt like the CASASIO's suits people who stiffen when held still, and at least its tension is adjustable so you can soften the push. If you are genuinely torn, buy the lock, since a lock can always be left open."
+      "a": "For most people with existing back pain, yes, because bracing against a spring all day is work your lower back does not need. The CAPOT's stops at 90, 110 and 125 degrees let you pick an angle and stop thinking about it. A rocking tilt like the SIHOO's, which sets its own resistance from your weight, suits people who stiffen when held still, and it spares you a tension knob. If you are genuinely torn, buy the lock, since a lock can always be left open."
     },
     {
       "q": "I am 5 feet 2 inches. Will any of these fit me?",
-      "a": "Honestly, not well. The HOLLUDLE starts at 5'3\", the Fizzin at 5'4\" and the CAPOT at 5'5\". Below those bands the headrest catches the base of your skull and pushes your chin forward, the backrest curve lands too high to do anything, and the lumbar pad runs out of travel before it gets down to you. The GABRYLLY in our mesh roundup reaches 5'2\", and our petite sizing guide covers what to look for properly. Start with the seat height, nothing else."
+      "a": "Honestly, not well. The Fizzin states 5'4\" and the CAPOT 5'5\" as the lowest fit, and the other five name no band at all. Below those the headrest catches the base of your skull and pushes your chin forward, the backrest curve lands too high to do anything, and the lumbar pad runs out of travel before it gets down to you. The GABRYLLY in our mesh roundup reaches 5'2\",. Start with the seat height, nothing else."
     },
     {
       "q": "How long before a new chair makes a difference?",
@@ -733,7 +753,7 @@
     },
     {
       "q": "Do any of these meet a real durability standard?",
-      "a": "Some do and some are bluffing. CAPOT names BIFMA X5.1, the general purpose office chair test. HOLLUDLE names both BIFMA and EN1335 plus a 1136 kg static load on the base, which is the strongest set of claims here. CASASIO says BIFMA tested without naming the test, so you learn nothing from it. The ELABEST X100 cites an American Ergonomics Partnership that has no standing in seating, and its percentages for fatigue and airflow have no method behind them. Judge that chair on its footrest and its lockable lumbar instead."
+      "a": "Some do and some are bluffing. CAPOT names BIFMA X5.1, the general purpose office chair test, which makes it the one chair here you can hold to a named test. The SIHOO lists BIFMA, SGS and TUV with no standard number, so you cannot tell what any of them assessed, and its three year warranty is the firmer promise. The ELABEST X100 cites an American Ergonomics Partnership that has no standing in seating,. Judge that chair on its footrest and its lockable lumbar instead."
     }
   ],
   "relatedGuides": [

@@ -192,10 +192,28 @@ site: `scripts/clone/junk.mjs` exists to keep exactly these products out of
 chair lineups, so restoring them would mean opening a category and loosening
 that filter. Owner ruled on 2026-12-02 to redirect instead.
 
-### Not yet addressed
-The archive also holds roughly 90 informational `how-to-*` and `what-*` pages,
-the WordPress hub pages (`/chairs/`, `/office-chairs/`, `/gaming-chairs/`,
-`/desks/`, `/reviews/`, `/learn/`, `/go-anywhere-chairs/`, `/home-chairs/`) and
-the legal and contact pages (`/contact/`, `/contact-us/`,
-`/terms-and-conditions/`, `/privacy-policy/`). The hub and legal URLs are cheap
-redirect wins to our existing equivalents and are worth a pass of their own.
+### The rest of the inventory, same day
+
+The remaining 100 URLs were resolved in the same pass: the WordPress hub and
+taxonomy pages, the renamed legal and contact pages, the two old buyer guides,
+the one brand review, and the informational `how-to-*` and `what-*` posts. Each
+points at the guide or page that answers the same question, and several old
+URLs collapse onto one guide, which is correct: four ways of asking how to
+change a caster are one answer.
+
+Coverage now stands at **119 of the 141 inventoried URLs**, with 0 dead targets
+and 0 redirect chains.
+
+The other **22 are left as 404 on purpose.** They are about computer mice,
+keyboards, mouse pads, monitor mounting and VESA, multi-monitor layout, laptop
+stands, cable management, building or programming a desk, and wiring a chair to
+a console. This site publishes nothing on any of them. A 404 tells Google the
+page is gone; a redirect to an unrelated chair page is a soft 404 and loses the
+signal without earning the traffic. If a desk-accessory category is ever opened,
+these are the URLs to revisit.
+
+### Still open
+Nothing from this inventory. Note that the archive is a floor, not a complete
+list: Google Search Console, Bing Webmaster Tools and a backlink index will each
+know URLs the Wayback crawler missed, so a pass against those is still worth
+doing before declaring the migration finished.

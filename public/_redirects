@@ -67,3 +67,106 @@
 /best-wall-mount-computer-monitor       /guide/how-to-match-office-chair-height-to-desk-height    301
 /best-under-desk-cable-management       /categories/office-chairs                                 301
 /best-under-desk-elliptical-for-weight-loss  /categories/office-chairs                            301
+
+# ---------------------------------------------------------------------------
+# The rest of the legacy inventory: WordPress hubs, legal pages and the old
+# informational posts. Each one points at the guide or page that answers the
+# same question. Where this site publishes nothing on the subject, there is
+# deliberately NO line below: a 404 tells Google the page is gone, while a
+# redirect to an unrelated chair page is a soft 404 that costs us the signal.
+# ---------------------------------------------------------------------------
+
+# WordPress hub and taxonomy pages.
+/chairs                 /categories                     301
+/office-chairs          /categories/office-chairs       301
+/gaming-chairs          /categories/gaming-chairs       301
+/gaming                 /categories/gaming-chairs       301
+/home-chairs            /categories/office-chairs       301
+/go-anywhere-chairs     /categories/outdoor-patio       301
+/desks                  /categories/office-chairs       301
+/desks-2                /categories/office-chairs       301
+/reviews                /guide/all                      301
+/learn                  /guide/all                      301
+/learn-about-chairs     /guide/all                      301
+/uncategorized          /                               301
+
+# Legal and contact pages that changed name.
+/contact-us             /contact                        301
+/terms-and-conditions   /terms-of-use                   301
+
+# Old buyer guides and the one brand review.
+/gaming-chair-buyers-guide        /guide/best-gaming-chair                  301
+/home-office-chair-buyers-guide   /guide/best-office-chair-for-long-hours   301
+/lumbar-support-office-chair      /guide/office-chair-lumbar-support-guide  301
+/herman-miller-aeron-chair-review /categories/office-chairs                 301
+
+# Adjustment, recline and height.
+/how-to-adjust-an-office-chair                   /guide/how-to-adjust-office-chair                     301
+/how-to-adjust-an-office-chair-to-lean-back      /guide/office-chair-recline-tilt-tension-guide        301
+/how-to-make-office-office-chairs-lean-back-more /guide/office-chair-recline-tilt-tension-guide        301
+/what-does-the-knob-on-the-bottom-of-an-office-chair-do /guide/office-chair-recline-tilt-tension-guide 301
+/raise-office-chair-without-lever                /guide/office-chair-seat-height-guide                 301
+/how-to-measure-chair-height                     /guide/office-chair-seat-height-guide                 301
+/fix-office-chair-wont-stay-up                   /guide/how-to-fix-sinking-office-chair                301
+/how-to-make-a-gaming-chair-more-comfortable     /guide/how-to-adjust-office-chair                     301
+/how-to-measure-desk-dimensions-a-comprehensive-guide /guide/how-to-match-office-chair-height-to-desk-height 301
+/how-to-make-your-desk-taller                    /guide/how-to-match-office-chair-height-to-desk-height 301
+
+# Posture, pain and sitting.
+/how-to-fix-gaming-posture                   /guide/how-to-sit-properly-office-chair               301
+/how-to-make-a-chair-more-ergonomic          /guide/how-to-sit-properly-office-chair               301
+/how-to-sit-with-anterior-pelvic-tilt        /guide/how-to-sit-properly-office-chair               301
+/how-to-sit-in-office-chair-during-pregnancy /guide/how-to-sit-properly-office-chair               301
+/how-to-sit-in-a-chair-with-scoliosis        /guide/best-ergonomic-office-chair-for-back-pain      301
+/how-to-sit-with-a-fractured-vertebrae       /guide/best-ergonomic-office-chair-for-back-pain      301
+/how-to-sit-with-piriformis-syndrome         /guide/best-office-chair-for-sciatica                301
+/how-to-sit-with-sciatica-pain               /guide/best-office-chair-for-sciatica                301
+/how-to-sit-in-a-kneeling-chair              /guide/kneeling-chair-vs-office-chair                301
+/how-to-use-a-wobble-board                   /guide/best-standing-desk-chairs                     301
+/how-to-elevate-feet-at-desk                 /guide/office-chair-footrest-guide                   301
+/how-to-prevent-feet-swelling-while-sitting-at-desk /guide/office-chair-footrest-guide            301
+
+# Cleaning, covers and upkeep.
+/how-to-clean-an-office-chair                /guide/how-to-clean-office-chair          301
+/how-to-clean-office-chair-smell             /guide/how-to-clean-office-chair          301
+/how-to-clean-gaming-chair                   /guide/how-to-clean-office-chair          301
+/how-to-cover-an-office-chair                /guide/office-chair-fabric-guide          301
+/how-to-make-a-slipcover-for-an-office-chair /guide/office-chair-fabric-guide          301
+/how-to-make-office-chair-arm-covers         /guide/office-chair-armrests-guide        301
+
+# Assembly, repair and parts.
+/how-to-fix-wobbly-office-chair              /guide/how-to-fix-wobbly-office-chair             301
+/how-to-fix-wobbly-gaming-chair              /guide/how-to-fix-wobbly-office-chair             301
+/how-to-replace-office-chair-gas-cylinder    /guide/how-to-replace-office-chair-gas-cylinder   301
+/how-to-disassemble-an-office-chair          /guide/how-to-assemble-office-chair               301
+/how-to-disassemble-a-gaming-chair           /guide/how-to-assemble-office-chair               301
+/how-to-replace-office-chair-base            /guide/office-chair-base-types-guide              301
+/how-to-stop-your-office-chair-from-squeaking /guide/why-office-chair-squeaks                  301
+/how-to-stop-your-office-chair-from-squeaking-7-steps /guide/why-office-chair-squeaks          301
+/how-much-does-an-office-chair-weigh         /guide/office-chair-weight-capacity-explained     301
+/how-much-does-a-gaming-chair-weigh          /guide/office-chair-weight-capacity-explained     301
+
+# Casters, rolling and floors.
+/how-to-replace-caster-wheels-on-office-chair /guide/how-to-replace-office-chair-casters   301
+/how-to-replace-office-chair-wheels           /guide/how-to-replace-office-chair-casters   301
+/how-to-replace-wheel-on-office-chair         /guide/how-to-replace-office-chair-casters   301
+/how-to-take-the-wheels-off-an-office-chair   /guide/how-to-replace-office-chair-casters   301
+/how-to-get-hair-out-of-office-chair-wheels   /guide/office-chair-casters-guide            301
+/how-to-stop-office-chair-from-spinning       /guide/swivel-vs-stationary-office-chair     301
+/how-to-stop-your-office-chair-from-rolling   /guide/best-office-chair-with-lockable-wheels 301
+/how-to-stop-caster-wheels-from-rolling       /guide/best-office-chair-with-lockable-wheels 301
+/how-to-stop-chair-from-sliding-on-wood-floor /guide/protect-hardwood-floors-office-chair  301
+/how-to-keep-an-office-chair-from-scratching-floors /guide/protect-hardwood-floors-office-chair 301
+/how-to-protect-hardwood-floors-from-office-chairs  /guide/protect-hardwood-floors-office-chair 301
+
+# Chair mats.
+/how-to-flatten-chair-mat                             /guide/chair-mat-materials-glass-vs-polycarbonate-vs-pvc 301
+/how-to-keep-chair-mat-from-sliding-on-carpet         /guide/chair-mat-materials-glass-vs-polycarbonate-vs-pvc 301
+/how-to-keep-chair-mat-from-sliding-on-hardwood-floors /guide/chair-mat-materials-glass-vs-polycarbonate-vs-pvc 301
+
+# Streamer gaming chair questions.
+/what-gaming-chair-does-nickmercs-use  /guide/best-gaming-chair  301
+/what-gaming-chair-does-ninja-use      /guide/best-gaming-chair  301
+/what-gaming-chair-does-pokimane-use   /guide/best-gaming-chair  301
+/what-gaming-chair-does-shroud-use     /guide/best-gaming-chair  301
+/what-gaming-chair-does-tfue-use       /guide/best-gaming-chair  301
