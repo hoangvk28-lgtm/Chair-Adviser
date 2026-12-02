@@ -33,6 +33,11 @@ for (const t of topics) {
   const file = `scripts/clone/work/${t.slug}.input.json`;
   writeFileSync(file, JSON.stringify({
     guideSlug: t.slug,
+    // Carried through so compact.mjs filters against the right category instead
+    // of defaulting every topic to office-chairs.
+    categorySlug: t.categorySlug || "office-chairs",
+    junkProfile: t.junkProfile || null,
+    cluster: t.cluster || null,
     mainKeyword: t.keywords[0],
     fetchedAt: new Date().toISOString().slice(0, 10),
     candidates: items,

@@ -78,7 +78,34 @@ const WRONG_CATEGORY = {
   ],
   // The accessory IS the product here, so nothing is filtered by phrase.
   "seating-accessories": [],
+  // A FILTER PROFILE, not a site category: an office chair guide whose topic is
+  // the standing desk the chair serves. Same rejects as office-chairs, minus
+  // "kneeling stool", because a leaning and perching stool is the product here.
+  // Set it as junkProfile and leave categorySlug on office-chairs.
+  "standing-desk-chairs": [
+    "dining chair", "bar stool", "folding chair", "camping chair", "beach chair",
+    "patio chair", "outdoor chair", "accent chair", "recliner sofa", "massage chair",
+    "kids chair", "toddler", "high chair", "wheelchair", "shower chair", "salon chair",
+    "car seat", "stadium seat",
+  ],
 };
+
+// Phrases from NOT_A_CHAIR that one profile must not apply, because there the
+// phrase names what the chair is for rather than naming an accessory. Verified
+// against the fetched corpus: "standing desk" matched 16 real drafting chairs
+// and perching stools in this topic's pool and zero accessories. The desk
+// itself still goes, through the desk-only phrases below.
+const ACCESSORY_EXEMPT = {
+  "standing-desk-chairs": ["standing desk"],
+};
+
+// Desks and desk hardware, rejected only in the profile that stops rejecting
+// "standing desk". No real chair title carries one of these.
+const A_DESK_NOT_A_CHAIR = [
+  "standing desk converter", "desk riser", "desk frame", "desktop workstation",
+  "electric standing desk", "adjustable height desk", "sit stand desk",
+  "l shaped desk", "desk with drawers", "desk top", "tabletop",
+];
 
 const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");
 
@@ -87,8 +114,15 @@ export function junkReason(item, categorySlug = "office-chairs") {
   const t = norm(item.title);
   if (!t) return "no title";
   const definitelyChair = DEFINITELY_A_CHAIR.some((p) => t.includes(p));
+  const exempt = ACCESSORY_EXEMPT[cat] || [];
   if (cat !== "seating-accessories" && !definitelyChair) {
-    for (const p of NOT_A_CHAIR) if (t.includes(p)) return `accessory: ${p}`;
+    for (const p of NOT_A_CHAIR) {
+      if (exempt.includes(p)) continue;
+      if (t.includes(p)) return `accessory: ${p}`;
+    }
+    if (exempt.includes("standing desk")) {
+      for (const p of A_DESK_NOT_A_CHAIR) if (t.includes(p)) return `desk, not a chair: ${p}`;
+    }
     if (item.productGroup && /pillow|cushion|home improvement/i.test(item.productGroup)) {
       return `product group: ${item.productGroup}`;
     }

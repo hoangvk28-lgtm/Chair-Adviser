@@ -6929,5 +6929,187 @@
   "status": "todo",
   "batch": 10,
   "writer": "A"
+ },
+ {
+  "slug": "best-office-chairs-under-100",
+  "category": "office-chairs",
+  "cluster": "budget-caps",
+  "mainKeyword": "office chair under 100",
+  "queries": [
+   "office chair under 100"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "A",
+  "wave": 1
+ },
+ {
+  "slug": "best-office-chairs-under-150",
+  "category": "office-chairs",
+  "cluster": "budget-caps",
+  "mainKeyword": "office chair under 150",
+  "queries": [
+   "office chair under 150"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "A",
+  "wave": 1
+ },
+ {
+  "slug": "best-office-chairs-under-200",
+  "category": "office-chairs",
+  "cluster": "budget-caps",
+  "mainKeyword": "office chair under 200",
+  "queries": [
+   "office chair under 200"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "A",
+  "wave": 1
+ },
+ {
+  "slug": "best-office-chairs-under-300",
+  "category": "office-chairs",
+  "cluster": "budget-caps",
+  "mainKeyword": "office chair under 300",
+  "queries": [
+   "office chair under 300"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "A",
+  "wave": 1
+ },
+ {
+  "slug": "best-office-chairs-under-500",
+  "category": "office-chairs",
+  "cluster": "budget-caps",
+  "mainKeyword": "office chair under 500",
+  "queries": [
+   "office chair under 500"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "A",
+  "wave": 1
+ },
+ {
+  "slug": "best-study-chairs-for-students",
+  "category": "office-chairs",
+  "cluster": "use-case",
+  "mainKeyword": "study chair for students",
+  "queries": [
+   "study chair for students"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "A",
+  "wave": 1
+ },
+ {
+  "slug": "best-standing-desk-chairs",
+  "category": "office-chairs",
+  "cluster": "alt-seating",
+  "mainKeyword": "standing desk chair",
+  "queries": [
+   "standing desk chair"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "A",
+  "wave": 1
+ },
+ {
+  "slug": "best-reclining-office-chairs-with-footrests",
+  "category": "office-chairs",
+  "cluster": "features",
+  "mainKeyword": "reclining office chair with footrest",
+  "queries": [
+   "reclining office chair with footrest"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "A",
+  "wave": 1
+ },
+ {
+  "slug": "best-recliners-for-back-pain",
+  "category": "recliners-lounge",
+  "cluster": "recliner-fit",
+  "mainKeyword": "recliner for back pain",
+  "queries": [
+   "recliner for back pain"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "B",
+  "wave": 1
+ },
+ {
+  "slug": "best-recliners-for-sleeping",
+  "category": "recliners-lounge",
+  "cluster": "recliner-fit",
+  "mainKeyword": "recliner for sleeping",
+  "queries": [
+   "recliner for sleeping"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "B",
+  "wave": 1
+ },
+ {
+  "slug": "best-black-accent-chairs-under-150",
+  "category": "recliners-lounge",
+  "cluster": "lounge-seating",
+  "mainKeyword": "black accent chair",
+  "queries": [
+   "black accent chair"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "B",
+  "wave": 1
+ },
+ {
+  "slug": "best-slipper-chairs",
+  "category": "recliners-lounge",
+  "cluster": "lounge-seating",
+  "mainKeyword": "slipper chair",
+  "queries": [
+   "slipper chair"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "B",
+  "wave": 1
+ },
+ {
+  "slug": "best-white-gaming-chairs",
+  "category": "gaming-chairs",
+  "cluster": "gaming-core",
+  "mainKeyword": "white gaming chair",
+  "queries": [
+   "white gaming chair"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "B",
+  "wave": 1
+ },
+ {
+  "slug": "best-vibrating-gaming-chair",
+  "category": "gaming-chairs",
+  "cluster": "gaming-core",
+  "mainKeyword": "vibrating gaming chair",
+  "queries": [
+   "vibrating gaming chair"
+  ],
+  "status": "done",
+  "batch": 11,
+  "writer": "B",
+  "wave": 1
  }
 ]

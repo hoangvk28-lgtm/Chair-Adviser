@@ -45,7 +45,13 @@ const capRe = /-under-(\d+)$/.exec(slug);
 if (/[—–]/.test(all)) F("em or en dash present, rewrite with a period, comma or colon");
 if (/【|】/.test(all)) F("Amazon bracket label 【 】 present, strip it");
 for (const m of all.matchAll(/"[^"]*\[[A-Za-z][^\]"]*\][^"]*"/g)) F(`bracket label in prose: ${m[0].slice(0, 60)}`);
-for (const m of all.matchAll(/\$\s?[\d,]+/g)) {
+// The price scan deliberately skips relatedGuides. Those titles belong to OTHER
+// guides, and a sibling's `-under-N` cap is part of its name, not a price quoted
+// in this guide's copy. The owner ruled the Related guides block may carry them.
+// Scanning them made every guide linked to a capped sibling fail on a cap it
+// does not itself name, which is how this exemption came to be recorded.
+const priceScan = JSON.stringify({ ...s, relatedGuides: undefined });
+for (const m of priceScan.matchAll(/\$\s?[\d,]+/g)) {
   if (!(capRe && m[0].replace(/[^\d]/g, "") === capRe[1])) F(`price figure ${m[0]} present, no prices anywhere`);
 }
 const BANNED = [

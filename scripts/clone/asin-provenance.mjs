@@ -27,10 +27,22 @@ const slugs = (!arg || arg === "--all")
 
 // Every record for every ASIN, from the whole fetched corpus: a chair's specs
 // are the same wherever it was fetched, so the widest evidence is the fairest.
+// Listings write seat heights as fractions as often as decimals: EXCEBET's
+// B0DLSXLXKB prints `18-7/8" to 22"`. Without this expansion the gate reads the
+// record as having no 18.875 and calls a real, correctly quoted figure
+// fabricated, which is worse than missing one: it pushes a writer into removing
+// a true spec and telling the reader the chair publishes none.
+const expandFractions = (s) => String(s || "")
+  .replace(/https?:\/\/\S+/g, " ")
+  .replace(/(\d+)[-\s](\d)\/(\d)\b/g, (_, w, n, d) => `${w} ${Number(w) + Number(n) / Number(d)}`)
+  .replace(/(?<![\d.\/])(\d)\/(\d)\b/g, (m, n, d) => `${m} ${Number(n) / Number(d)}`);
+
 const recs = new Map();
 for (const f of readdirSync("scripts/clone/work").filter((x) => x.endsWith(".input.json"))) {
   for (const c of JSON.parse(readFileSync(`scripts/clone/work/${f}`, "utf-8")).candidates || []) {
-    const blob = [c.title, (c.features || []).join(" "), JSON.stringify(c.dimensions || {})].join(" ");
+    const blob = expandFractions(
+      [c.title, (c.features || []).join(" "), JSON.stringify(c.dimensions || {})].join(" "),
+    );
     recs.set(c.asin, (recs.get(c.asin) || "") + " " + blob);
   }
 }

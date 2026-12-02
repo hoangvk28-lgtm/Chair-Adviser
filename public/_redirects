@@ -10,3 +10,60 @@
 
 # Add a line here for every renamed slug, so indexed URLs keep their value:
 # /guide/<old-slug>  /guide/<new-slug>  301
+
+# ---------------------------------------------------------------------------
+# Legacy WordPress URLs, 2017 to 2023. Inventory and provenance in
+# docs/legacy-urls.md. The old blog served roundups at the root; this site
+# serves them under /guide/, so every one of these needs a 301 even where the
+# topic itself is now covered.
+# ---------------------------------------------------------------------------
+
+# Restored in batch 11. The slug keeps the legacy plural spelling, because the
+# indexed URL is the asset being recovered, and the root path still needs the
+# 301 because guides are served under /guide/.
+/best-office-chairs-under-100                /guide/best-office-chairs-under-100                 301
+/best-office-chairs-under-150                /guide/best-office-chairs-under-150                 301
+/best-office-chairs-under-200                /guide/best-office-chairs-under-200                 301
+/best-office-chairs-under-300                /guide/best-office-chairs-under-300                 301
+/best-office-chairs-under-500                /guide/best-office-chairs-under-500                 301
+/best-study-chairs-for-students              /guide/best-study-chairs-for-students               301
+/best-standing-desk-chairs                   /guide/best-standing-desk-chairs                    301
+/top-9-best-standing-desk-chairs             /guide/best-standing-desk-chairs                    301
+/best-reclining-office-chairs-with-footrests /guide/best-reclining-office-chairs-with-footrests  301
+/best-recliners-for-back-pain                /guide/best-recliners-for-back-pain                 301
+/best-recliners-back-pain                    /guide/best-recliners-for-back-pain                 301
+/best-recliners-for-sleeping                 /guide/best-recliners-for-sleeping                  301
+/best-black-accent-chairs-under-150          /guide/best-black-accent-chairs-under-150           301
+/best-slipper-chairs                         /guide/best-slipper-chairs                          301
+/best-white-gaming-chairs                    /guide/best-white-gaming-chairs                     301
+/best-vibrating-gaming-chair                 /guide/best-vibrating-gaming-chair                  301
+/best-wobble-board-for-standing-desk         /guide/best-standing-desk-chairs                    301
+
+# Topic already covered by a published guide.
+/best-big-and-tall-office-chairs                    /guide/best-big-and-tall-office-chair                     301
+/best-computer-chairs-for-long-hours                /guide/best-office-chair-for-long-hours                   301
+/best-gaming-chairs-under-100                       /guide/best-gaming-chair-under-100                        301
+/best-gaming-chairs-under-200                       /guide/best-gaming-chair-under-200                        301
+/best-office-chairs-for-lower-back-pain             /guide/best-ergonomic-office-chair-for-lower-back-pain    301
+/best-office-chairs-for-neck-pain                   /guide/best-office-chair-for-neck-pain                    301
+/best-office-chairs-for-neck-pain-2                 /guide/best-office-chair-for-neck-pain                    301
+/best-office-chairs-for-sciatica                    /guide/best-office-chair-for-sciatica                     301
+/top-9-best-office-chairs-for-sciatica-2021-review  /guide/best-office-chair-for-sciatica                     301
+/best-reclining-office-chairs                       /guide/best-reclining-office-chair                        301
+/best-white-office-chairs                           /guide/best-white-office-chair                            301
+/best-wide-office-chair                             /guide/best-wide-seat-office-chair                        301
+
+# Desk accessories and standing desks: off this site's chair scope, so each one
+# points at the closest guide we do publish rather than coming back as a 404.
+/best-office-chair-mats                 /guide/chair-mat-materials-glass-vs-polycarbonate-vs-pvc  301
+/best-office-mats-for-carpets           /guide/chair-mat-materials-glass-vs-polycarbonate-vs-pvc  301
+/best-office-chair-wheel-replacements   /guide/how-to-replace-office-chair-casters                301
+/best-under-desk-footrests              /guide/office-chair-footrest-guide                        301
+/best-standing-desk-for-multiple-monitors  /guide/office-chair-for-standing-desk-guide            301
+/best-standing-desk-for-short-person       /guide/best-office-chair-for-short-people              301
+/best-standing-desk-for-tall-people        /guide/best-office-chair-for-tall-people               301
+/best-standing-desk-with-storage           /guide/office-chair-for-standing-desk-guide            301
+/best-triple-monitor-mounts             /guide/how-to-match-office-chair-height-to-desk-height    301
+/best-wall-mount-computer-monitor       /guide/how-to-match-office-chair-height-to-desk-height    301
+/best-under-desk-cable-management       /categories/office-chairs                                 301
+/best-under-desk-elliptical-for-weight-loss  /categories/office-chairs                            301

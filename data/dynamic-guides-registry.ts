@@ -298,6 +298,20 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-gaming-chair-that-reclines-flat": () => import("./guides/best-gaming-chair-that-reclines-flat"),
   "best-gaming-chair-with-4d-armrests": () => import("./guides/best-gaming-chair-with-4d-armrests"),
   "best-gaming-chair-with-adjustable-lumbar": () => import("./guides/best-gaming-chair-with-adjustable-lumbar"),
+  "best-office-chairs-under-100": () => import("./guides/best-office-chairs-under-100"),
+  "best-office-chairs-under-150": () => import("./guides/best-office-chairs-under-150"),
+  "best-office-chairs-under-200": () => import("./guides/best-office-chairs-under-200"),
+  "best-office-chairs-under-300": () => import("./guides/best-office-chairs-under-300"),
+  "best-office-chairs-under-500": () => import("./guides/best-office-chairs-under-500"),
+  "best-study-chairs-for-students": () => import("./guides/best-study-chairs-for-students"),
+  "best-standing-desk-chairs": () => import("./guides/best-standing-desk-chairs"),
+  "best-reclining-office-chairs-with-footrests": () => import("./guides/best-reclining-office-chairs-with-footrests"),
+  "best-recliners-for-back-pain": () => import("./guides/best-recliners-for-back-pain"),
+  "best-recliners-for-sleeping": () => import("./guides/best-recliners-for-sleeping"),
+  "best-black-accent-chairs-under-150": () => import("./guides/best-black-accent-chairs-under-150"),
+  "best-slipper-chairs": () => import("./guides/best-slipper-chairs"),
+  "best-white-gaming-chairs": () => import("./guides/best-white-gaming-chairs"),
+  "best-vibrating-gaming-chair": () => import("./guides/best-vibrating-gaming-chair"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);
