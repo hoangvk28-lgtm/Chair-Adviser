@@ -1,0 +1,133 @@
+sentences compared: 7867 | near-duplicate pairs at >=0.9: 22
+
+0.93
+  best-armless-dining-chairs
+    PU on the CangLong cracks sooner under harsh sprays, and a damp cloth keeps the front edge supple.
+  best-dining-chairs-under-100
+    PU on the CangLong and OLIXIS cracks sooner under harsh sprays, so a damp cloth keeps the front edge supple.
+
+0.92
+  best-armless-dining-chairs
+    PU cracks at the seat front edge and along the top of the back, and kitchen heat speeds that up.
+  best-black-dining-chairs
+    PU cracks at the seat front edge and along the top of the back, and kitchen heat speeds it up.
+
+0.92
+  best-cross-back-dining-chairs
+    Natural rattan is a cane, and a cane dries, splits and should stay out of direct sun and damp.
+  best-mid-century-dining-chairs
+    Natural rattan is a cane that dries, splits and should stay out of direct sun and damp.
+
+0.92
+  best-dining-chairs
+    PU cracks at the seat front edge and along the top of the back, and a warm, humid kitchen speeds it up.
+  best-dining-chairs-under-200
+    PU cracks at the seat front edge and along the top of the back, and a warm kitchen speeds it up.
+
+0.92
+  best-dining-chairs-under-500
+    The Feonase seat swells at an unsealed edge if a wet cloth stays on it, so dry it straight away.
+  best-dining-chairs-set-of-6-under-300
+    The Feonase seat swells at an unsealed edge if a wet cloth stays on it, so dry the surface straight away.
+
+0.92
+  best-beige-dining-chairs
+    Rubberwood is a plantation hardwood that is sound and takes dents more readily than oak.
+  best-black-dining-chairs
+    Rubberwood is a plantation hardwood that is sound and dents more readily than oak.
+
+0.92
+  best-black-dining-chairs
+    PU cracks at the seat front edge and along the top of the back, and kitchen heat speeds it up.
+  best-dining-chairs-set-of-4
+    PU cracks at the seat front edge and along the top of the back, and a kitchen speeds it up.
+
+0.92
+  best-dining-chairs-under-100
+    The CangLong has no seat to back joint and cannot be repaired when it cracks.
+  best-dining-chairs-set-of-4
+    The CangLong has no seat to back joint and cannot be repaired when the shell cracks.
+
+0.92
+  best-dining-chairs-under-200
+    An apron can eat 2 to 3 inches of the gap, so measure to the underside of the apron and not the tabletop.
+  best-dining-chairs-set-of-6-under-500
+    Measure to the underside of the apron and not the tabletop, since an apron can eat 2 to 3 inches of the gap.
+
+0.92
+  best-dining-chairs-under-200
+    PU cracks at the seat front edge and along the top of the back, and a warm kitchen speeds it up.
+  best-dining-chairs-set-of-4
+    PU cracks at the seat front edge and along the top of the back, and a kitchen speeds it up.
+
+0.91
+  best-dining-chairs-under-150
+    A pair is a good number for a table end or a two-seat kitchen, and a later pair rarely matches the first because boucle shades and loop sizes drift between runs.
+  best-dining-chairs-under-500
+    A pair is a good number for a table end or a two-seat kitchen, and a later pair rarely matches the first because boucle shades drift between runs.
+
+0.91
+  best-black-dining-chairs
+    Printed seat heights were read against the 29 to 30 inch table convention.
+  best-cross-back-dining-chairs
+    The five printed seat heights were read against the 29 to 30 inch table convention.
+
+0.91
+  best-dining-chairs-under-300
+    Keep the leg bolts loose until every chair is built and then tighten them together, because a chair tightened out of square will wobble for good.
+  best-dining-chairs-under-500
+    Keep the bolts loose until a chair is built and then tighten them together, because a chair tightened out of square will wobble for good.
+
+0.91
+  best-dining-chairs-under-300
+    No seat height is published, so measure, and a thick foam seat compresses over a month.
+  best-dining-chairs-for-round-table
+    No seat height is published, so measure first, and a thick foam seat compresses over a month.
+
+0.91
+  best-dining-chairs-for-kids
+    PU cracks at the front edge and along the top of the back, and a kitchen speeds it up.
+  best-dining-chairs-set-of-4
+    PU cracks at the seat front edge and along the top of the back, and a kitchen speeds it up.
+
+0.90
+  best-dining-chairs-under-100
+    PU leather cracks at the seat front edge and along the top of the back, and a warm kitchen speeds it up, so it is right for wipe clean years and wrong for a decade.
+  best-dining-chairs-under-400
+    PU leather is right for wipe clean years and wrong for a decade, because it cracks at the seat front edge and along the top of the back in a warm kitchen.
+
+0.90
+  best-dining-chairs-under-100
+    PU leather cracks at the seat front edge and along the top of the back, and a warm kitchen speeds it up, so it is right for wipe clean years and wrong for a decade.
+  best-dining-chairs-set-of-6-under-300
+    PU leather is right for wipe clean years and wrong for a decade, since it cracks at the seat front edge and along the top of the back in a warm kitchen.
+
+0.90
+  best-dining-chairs-under-150
+    The frame is metal with a thicker inner wall, rated to 275 pounds, and the swivel foot pads level the chair on an uneven floor without a shim.
+  best-dining-chairs-under-500
+    The metal frame has a thicker inner wall and is rated to 275 pounds, and swivel foot pads level the chair on an uneven floor without a shim.
+
+0.90
+  best-dining-chairs-under-400
+    PU leather is right for wipe clean years and wrong for a decade, because it cracks at the seat front edge and along the top of the back in a warm kitchen.
+  best-dining-chairs-set-of-6-under-300
+    PU leather is right for wipe clean years and wrong for a decade, since it cracks at the seat front edge and along the top of the back in a warm kitchen.
+
+0.90
+  best-armless-dining-chairs
+    No seat height is published for it, so measure against your table before ordering.
+  best-boucle-dining-chairs
+    No seat height is published, so measure against your table before ordering.
+
+0.90
+  best-black-dining-chairs
+    It is not for a tall sitter who wants a back above the shoulders.
+  best-boucle-dining-chairs
+    It is not for a tall sitter who wants a back to the shoulders.
+
+0.90
+  best-dining-chairs-set-of-4
+    None of these six prints one, so measure a chair you own.
+  best-dining-chairs-set-of-6
+    None of these six sets prints one, so measure a chair you own.

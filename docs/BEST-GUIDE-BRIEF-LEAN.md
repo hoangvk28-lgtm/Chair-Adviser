@@ -241,6 +241,27 @@ Every sentence in a methodology or note field must carry something only this
 guide can say: its own topic, a named pick from its own lineup, or a number from
 its own data. That is also what makes the guide worth reading.
 
+**A category rule must reach the reader through this guide's own numbers.** This
+is where wave 3 lost a whole round. Told that every dining guide must give the
+seat height against the table, the writer put the rule itself on ten pages as
+one portable sentence: "A seat 17 to 19 inches off the floor suits a 29 to 30
+inch table, which leaves 10 to 12 inches below the apron." True, useful, and
+duplicate content. Do the arithmetic for the picks in front of you instead: "The
+IRONCK sits at 18.5 inches, so under a 30 inch table it leaves 11.5 inches of
+thigh room, and the Furmax at 17.1 inches leaves nearly 13." That version cannot
+be copied to another guide, and it is the more useful sentence. Deriving a figure
+this way, by subtracting a published number from a stated convention, is honest
+work and the provenance gates allow it.
+
+**Never write a sentence that puts us in contact with a chair, in any voice.**
+The banned list catches "we tested" and "we measured". It now also catches the
+passive form, because wave 3 shipped "Every chair was set against a 29 to 30 inch
+table with a standard apron" to sixteen guides. Nobody set anything against
+anything. A methodology entry says what we compared, not what we did to a chair:
+"Published seat heights were read against the 29 to 30 inch convention, and the
+picks that print no seat are named." Comparisons against an abstraction, such as
+"set against torso length" or "against the 29 to 30 inch convention", are fine.
+
 ## Final report per slug
 Picks kept out of the candidates, word count, metaTitle and metaDescription
 lengths, the `finish.mjs` result. Then skipped slugs with reasons.

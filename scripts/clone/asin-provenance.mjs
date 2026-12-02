@@ -34,13 +34,13 @@ for (const f of readdirSync("scripts/clone/work").filter((x) => x.endsWith(".inp
     recs.set(c.asin, (recs.get(c.asin) || "") + " " + blob);
   }
 }
-const numsOf = (s) => [...new Set([...s.matchAll(/\d+(?:\.\d+)?/g)].map((m) => Number(m[0])))];
+const numsOf = (s) => [...new Set([...s.matchAll(/(?:\d+(?:\.\d+)?|\.\d+)/g)].map((m) => Number(m[0])))];
 const supported = (v, pool) => pool.some((p) =>
   p === v || Math.abs(p - v) <= 0.051 || Math.round(p) === v || Math.round(p * 10) / 10 === v ||
   Math.abs(p * 2.54 - v) <= 0.2 || Math.abs(p / 2.54 - v) <= 0.2); // tolerate cm/inch conversion
 
 const UNIT = String.raw`(?:inch|inches|in\b|lb|lbs|pound|pounds|degree|degrees|cm)`;
-const RE = new RegExp(String.raw`(\d+(?:\.\d+)?)(?:\s*(?:-|to|–)\s*\d+(?:\.\d+)?)?\s*${UNIT}`, "gi");
+const RE = new RegExp(String.raw`((?:\d+(?:\.\d+)?|\.\d+))(?:\s*(?:-|to|–)\s*(?:\d+(?:\.\d+)?|\.\d+))?\s*${UNIT}`, "gi");
 const ALLOW = new Set([1,2,3,4,5,6,7,8,9,10,11,12,2025,2026]);
 
 let bad = 0, checked = 0, prods = 0;

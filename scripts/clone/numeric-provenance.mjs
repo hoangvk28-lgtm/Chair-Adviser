@@ -31,7 +31,7 @@ const slugs = (!arg || arg === "--all")
   : readFileSync(arg, "utf-8").split(/\s+/).filter(Boolean);
 
 const UNIT = String.raw`(?:inch|inches|in\b|lb|lbs|pound|pounds|degree|degrees|cm)`;
-const NUM = String.raw`\d+(?:\.\d+)?`;
+const NUM = String.raw`(?:\d+(?:\.\d+)?|\.\d+)`;
 const RE = new RegExp(`(${NUM})(?:\\s*(?:-|to|–)\\s*${NUM})?\\s*${UNIT}`, "gi");
 // Small integers are stop counts, layers and adjustment axes, never measurements.
 const ALLOW = new Set(["1","2","3","4","5","6","7","8","9","10","11","12","2025","2026"]);
@@ -54,7 +54,7 @@ for (const slug of slugs) {
   // Numeric, not textual. "About 28.9 pounds" against a published 28.88 pounds
   // is honest rounding, and a substring gate calls it fabricated: that false
   // positive nearly sent two writers to rewrite 20 sound guides.
-  const poolNums = [...new Set([...pool.matchAll(/\d+(?:\.\d+)?/g)].map((m) => Number(m[0])))];
+  const poolNums = [...new Set([...pool.matchAll(/(?:\d+(?:\.\d+)?|\.\d+)/g)].map((m) => Number(m[0])))];
   const supported = (n) => {
     const v = Number(n);
     return poolNums.some((p) =>
@@ -74,7 +74,18 @@ for (const slug of slugs) {
     }
     return out;
   };
-  const h = find(prod), j = find(prose);
+  // HARD is only the three fields where a figure can mean nothing but this
+  // chair's specification. Everything else in the product block is JUDGE, for
+  // the same reason asin-provenance.mjs narrowed: a `description`, `cons` or
+  // `bestFor` legitimately carries derived arithmetic ("18.25 inches leaves
+  // 10.75 under a 29 inch table"), a category convention (a 29 to 30 inch
+  // table, a 36 inch counter) and reader thresholds. Subtracting a published
+  // seat height from a standard table height is honest work, not invention.
+  const specFields = [...prod.matchAll(/name:\s*"([^"]*)"/g)].map((m) => m[1])
+    .concat([...prod.matchAll(/specs:\s*\[([^\]]*)\]/gs)].map((m) => m[1]))
+    .concat([...prod.matchAll(/specList:\s*\[([\s\S]*?)\]/g)].map((m) => m[1]))
+    .join(" ");
+  const h = find(specFields), j = find(prose + prod.replace(specFields, ""));
   if (h.size) {
     hard++;
     console.log(`\nHARD  ${slug}`);

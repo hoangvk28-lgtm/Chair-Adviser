@@ -12,6 +12,80 @@ explicitly: the base guide is already published, so give the cap guide a
 different lineup order and a different lead criterion, and reuse at most 2 picks
 from it. Every other family group sits with exactly one writer.
 
+## 2026-12-02 Wave 3 (done, 49 guides, first dining category)
+- The whole `dining-kitchen` category's first guides: dining-core, dining-budget,
+  dining-practical and stools, 22 and 27 topics across two writers. Zero topics
+  skipped, because the prefilter and a category-aware `junk.mjs` meant the
+  thinnest pool in the wave still held 7 real chairs.
+- **`junk.mjs` had to be fixed before a single writer could start.** It rejected
+  "dining chair", "bar stool" and "patio chair" outright, so all 49 topics would
+  have compacted to zero items. Fixing it was the difference between this wave
+  existing and two writers burning ~40k tokens each discovering empty pools.
+- **The coordinator's own instruction caused a whole rework round.** Told that
+  every dining guide must give the seat height against the table, writer A put
+  the rule itself on ten pages as one portable sentence. The instruction was
+  right and the execution could not have been anything else: a rule stated as a
+  rule is the same sentence everywhere. It now reads as arithmetic from each
+  guide's own picks ("the IRONCK at 18.5 inches leaves 11.5 under a 30 inch
+  table"), which cannot be copied and is the better sentence. The brief says this
+  explicitly now.
+- **A hands-on claim got through the voice gate in the passive voice.** "Every
+  chair was set against a 29 to 30 inch table with a standard apron" shipped to
+  16 guides. Nobody set anything against anything. `selfcheck.mjs` only banned
+  the active first person. The new pattern requires a physical noun, so
+  comparisons such as "set against torso length" and "set against the 29 to 30
+  inch convention" still pass; it was tested against all 120 guides then on
+  record before being added, and all 43 wave 2 guides still pass.
+- **Boilerplate moved up a level.** With `cross-dupe` at zero, one sentence family
+  survived as verb-shuffled variants: "PU cracks at the seat front edge and along
+  the top of the back, and kitchen heat speeds it up / speeds that up / a warm
+  kitchen speeds it up". That is the noun-swap failure one rung higher. The fix
+  given was to fuse the mechanism to the chair's own construction so the sentence
+  cannot travel, with an explicit instruction NOT to manufacture specificity to
+  beat the gate: if a sentence can only be made unique by inventing a number,
+  leave it and say so. Both writers complied and reported nothing left standing.
+- **Both writers made honesty catches no gate could make.** Writer B found the
+  Boss captain's chair had picked up "no-sag spring seat" and "nailhead trim"
+  from its sibling ASIN, omitted SoarFlash's capacity because the listing states
+  both 280 and 287 pounds, and re-read a 17.5 as a weight rather than a seat
+  width after first publishing it as a spec row.
+- **One genuine fabrication, and the fix is the model for the rest.** A tufted
+  pick carried "300 lb capacity" where the listing says only "strong weight
+  capacity" with no number. Rather than deleting it silently, the chip became "No
+  stated capacity" and the guide now names which four picks DO state one and
+  treats the silence of the other two as the tell. A data gap turned into
+  information for the reader.
+- **The gates over-reported twice more, and were calibrated before any writer was
+  told.** `numeric-provenance` flagged 16 guides for the seat-height arithmetic
+  the coordinator had itself requested, because its HARD scope still covered
+  `description`, `cons` and `bestFor`; its scope now matches
+  `asin-provenance`, namely `name`, `specs` and `specList` only. It also called
+  ".625 inch plywood seat" fabricated when the listing says exactly `.625"`:
+  the number regex required a leading digit. Four calibration bugs over two
+  waves, all caught by checking real context first. **That check is now the
+  rule, not a courtesy.**
+- **A parallel workstream committed to this tree mid-wave.** `39e6c3c` added 60
+  informational guides between the wave 2 and wave 3 commits. Verified before
+  continuing: zero slug overlap with wave 3, no pipeline file touched, and the
+  only cross-link it introduced into the dining set is
+  `backless-vs-backed-bar-stool`, which is a genuinely relevant explainer.
+- **Open question for the owner, not a defect found in prose.** 13 of the cap
+  guides' built pages display a `$` figure that is not their own cap, and every
+  one of them comes from the "Related guides" block rendering a sibling guide's
+  TITLE, such as "Best Dining Chairs Under $500". No product price appears
+  anywhere. Section 4's literal wording allows a page to name only its own cap,
+  so either the rule means prose (in which case this is fine) or the related
+  links to cap guides need their figures stripped.
+- Writer cost: ~670k and ~655k subagent tokens, 103 and 132 tool uses for 22 and
+  27 guides including three correction rounds each. 3.6 to 5 tool calls per
+  article, the best ratio so far, because the research files were written before
+  the writers started and the per-slug competitor scan was dropped.
+- Gate at commit: `cross-dupe` 0 across all 49 together, `near-dupe` 1 accepted
+  pair in 7,868 sentences, per-ASIN and numeric provenance 0, lineup overlap 0
+  pairs at 4 of 6, all 49 pass `selfcheck`, voice gate 0 site wide. Typecheck,
+  lint and build clean, 236 guide pages, 251 sitemap entries, and 0 dashes and 0
+  star ratings in the built HTML.
+
 ## 2026-12-02 Wave 2 (done, 43 guides)
 - Clusters features, materials, floors-mobility plus one use-case topic. Two
   writers, 24 and 22 topics. Stage A data was already on disk from batch 1's

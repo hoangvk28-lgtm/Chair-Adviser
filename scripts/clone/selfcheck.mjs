@@ -53,6 +53,12 @@ const BANNED = [
   /\bI sat in\b/i, /on our test rig/i, /after a week in this chair/i,
   /the listing/i, /according to the listing/i, /per the listing/i,
   /published spec/i, /the manufacturer claims/i, /the spec sheet/i, /based on buyer feedback/i,
+  // Passive hands-on claims. Wave 3 put "Every chair was set against a 29 to 30
+  // inch table with a standard apron" into 16 guides: nobody set anything
+  // against anything. The physical-noun requirement is deliberate, so that
+  // "were set against torso length" and "set against the 29 to 30 inch
+  // convention", which are comparisons and perfectly fine, still pass.
+  /\b(?:was|were)\s+(?:set|placed|put|positioned|sat|stood|rolled|pushed)\s+(?:against|at|on|under|beside)\s+(?:a|an|the|about|roughly)?\s*[^."]{0,45}?\b(?:table|desk|counter|bar|wall|floor|apron|rug|mat)\b/i,
 ];
 for (const re of BANNED) if (re.test(all)) F(`banned phrase ${re.source}: see CLAUDE.md section 4 Voice`);
 const evals = (all.match(/we evaluated|we researched/gi) || []).length;
