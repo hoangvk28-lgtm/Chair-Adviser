@@ -34,6 +34,6 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "Best Dining Benches", href: "/guide/best-dining-bench" },
   { title: "Best Dining Chairs for Hardwood Floors", href: "/guide/best-dining-chairs-for-hardwood-floors" },
   { title: "Best Dining Chairs for Heavy People", href: "/guide/best-dining-chairs-for-heavy-people" },
-  { title: "Backless vs Backed Bar Stool: Comfort, Space, Posture, and Use Cases", href: "/guide/backless-vs-backed-bar-stool" },
-  { title: "Best Acrylic Dining Chairs", href: "/guide/best-acrylic-dining-chairs" }
+  { title: "Best Dining Chairs for Small Spaces", href: "/guide/best-dining-chairs-for-small-spaces" },
+  { title: "Best Dining Chairs With Casters", href: "/guide/best-dining-chairs-with-casters" }
 ];

@@ -21,6 +21,65 @@ explicitly: the base guide is already published, so give the cap guide a
 different lineup order and a different lead criterion, and reuse at most 2 picks
 from it. Every other family group sits with exactly one writer.
 
+## 2026-12-02 Wave 4 (done, 50 guides, stools and the first gaming category)
+- 16 stool topics plus dining-practical and dining-budget leftovers with writer
+  A, and 18 gaming topics plus 6 stool and cap topics with writer B. One topic
+  dropped, so 50 of 51 shipped.
+- **First wave where writers checked themselves against PUBLISHED work.** Both
+  were given `list-w4-<X>-plus-published.txt`, their own slugs plus the 49 dining
+  guides that went live the day before, and told the published ones are frozen so
+  every collision is theirs to resolve. Writer A's first run found 31 shared
+  sentences, 25 of them the same Comfort Scores disclosure; writer B's found 68,
+  all internal. Both reached zero. Every earlier wave only ever checked a writer
+  against itself, which is how one sentence reached fourteen pages in batch 1.
+- **A topic dropped for promising a product its lineup does not contain.**
+  `best-counter-stools-for-kids`: all 10 pool items are toddler standing towers
+  and step stools, not one is a counter stool. The guide was written honestly
+  around towers and passed every gate, and it still ended up arguing against its
+  own headline by noting that a seated stool leaves a child's feet hanging.
+  Writing honestly inside a guide does not fix a title that misleads. The writer
+  raised it rather than shipping it.
+- **New error class: a figure WE calculated placed where the maker appears to
+  have published it.** Writer A put 18 derived rows into `specList`, such as
+  `"Back": "About 12.5 inches above the seat"`, from overall height minus seat
+  height. The arithmetic was sound and both inputs were published, so this was
+  not fabrication. The position was the error: `specList` reads as the chair's own
+  specification, and the derivation smuggles in an assumption the maker never
+  made, that overall height and seat height are measured to comparable points. On
+  a stool with a scrolled or curved back top they are not, so the derived figure
+  can be wrong while both inputs are right. All 18 moved into prose, where the
+  working is visible: "the seat sits at 24.13 inches and the stool stands 37.25
+  overall, so the back rises about 13.1 inches above it".
+  **Rule going forward: a number we calculated goes where the calculation is
+  visible, never into a field that implies the maker published it.** Same class as
+  wave 2's seat HEIGHT range answering a seat DEPTH question: real figures, wrong
+  label.
+- **Writer B audited its own work beyond the brief and found seven errors of
+  omission.** It ran a per-ASIN capacity check and caught seven places where it
+  had written "no rating printed" for chairs that do publish one, then corrected
+  all seven. It also resolved three conflicting listings conservatively: VENTUVIBE
+  headlines 450 lb and details 320, so it used 320; Dowinx only claims its spring
+  support eases above about 220 lb, so it used that as the limit. Omission is the
+  failure gates cannot see, since a missing figure breaks no rule.
+- Both writers excluded parts the filter had already learned to reject in wave 3
+  (a 180 degree recliner mechanism, a replacement armrest pair), confirming
+  `junk.mjs`'s `replacement part` term works on pools compacted after it was
+  added.
+- 9 near-duplicate pairs at 0.9 accepted across the 99 guides compared: 7 are the
+  same arithmetic with different numbers, where the numbers are the point of the
+  sentence, and 2 sit between two already-published guides.
+- Writer cost: ~727k and ~633k subagent tokens, 138 and 168 tool uses for 26 and
+  24 guides including two correction rounds each. 4 to 9 tool calls per article.
+  First drafts ran 3,360 to 4,900 words, mostly 3,700 to 4,100, so padding to the
+  4,200 floor is still the main per-article tax and the brief's budgets are still
+  not landing.
+- Gate at commit: `cross-dupe` 0 across all 99 compared, per-ASIN and numeric
+  provenance 0, lineup overlap 0 new pairs (the 2 that remain are batch 1's,
+  pre-existing and committed), all 50 pass `selfcheck`, voice gate 0 site wide,
+  1,134 related links resolve with 0 broken and 0 self-links. Typecheck, lint and
+  build clean, 286 guide pages, 301 sitemap entries, and `page-compliance.mjs`
+  reports 0 issues across all 286 built pages.
+
 ## 2026-12-02 Wave 3 (done, 49 guides, first dining category)
 - The whole `dining-kitchen` category's first guides: dining-core, dining-budget,
   dining-practical and stools, 22 and 27 topics across two writers. Zero topics

@@ -6765,11 +6765,12 @@
    "counter stools for kids",
    "kids kitchen counter stool"
   ],
-  "status": "inprogress",
+  "status": "skipped",
   "batch": 6,
   "writer": "A",
   "wave": 4,
-  "w": "A"
+  "w": "A",
+  "skipReason": "all 10 items in the pool are toddler standing towers and step stools; not one is a counter stool, so the title would promise a product the lineup does not contain"
  },
  {
   "slug": "best-saddle-seat-bar-stools",
