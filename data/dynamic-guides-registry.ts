@@ -498,6 +498,7 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-fire-pit-chairs": () => import("./guides/best-fire-pit-chairs"),
   "best-sunroom-chairs": () => import("./guides/best-sunroom-chairs"),
   "best-tanning-chairs": () => import("./guides/best-tanning-chairs"),
+  "how-to-mount-a-computer-monitor-with-or-without-holes": () => import("./guides/how-to-mount-a-computer-monitor-with-or-without-holes"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);

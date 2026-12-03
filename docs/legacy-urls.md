@@ -114,7 +114,7 @@ roundups with our dining-chair pages).
 | /how-to-measure-chair-height/ | no | 1, 202208 to 202208 |
 | /how-to-measure-desk-dimensions-a-comprehensive-guide/ | no | 1, 202208 to 202208 |
 | /how-to-mount-a-computer-monitor-with-or-without-holes/ | RESTORED /guide/how-to-mount-a-computer-monitor-with-or-without-holes | 1, 202208 to 202208 |
-| /how-to-position-dual-monitors-ergonomics/ | no | 1, 202208 to 202208 |
+| /how-to-position-dual-monitors-ergonomics/ | 301 to /guide/how-to-mount-a-computer-monitor-with-or-without-holes | 1, 202208 to 202208 |
 | /how-to-prevent-feet-swelling-while-sitting-at-desk/ | no | 1, 202208 to 202208 |
 | /how-to-program-autonomous-desk/ | no | 1, 202208 to 202208 |
 | /how-to-protect-hardwood-floors-from-office-chairs/ | no | 1, 202208 to 202208 |
