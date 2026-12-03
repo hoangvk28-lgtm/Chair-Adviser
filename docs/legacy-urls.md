@@ -113,7 +113,7 @@ roundups with our dining-chair pages).
 | /how-to-make-your-desk-taller/ | no | 1, 202208 to 202208 |
 | /how-to-measure-chair-height/ | no | 1, 202208 to 202208 |
 | /how-to-measure-desk-dimensions-a-comprehensive-guide/ | no | 1, 202208 to 202208 |
-| /how-to-mount-a-computer-monitor-with-or-without-holes/ | no | 1, 202208 to 202208 |
+| /how-to-mount-a-computer-monitor-with-or-without-holes/ | RESTORED /guide/how-to-mount-a-computer-monitor-with-or-without-holes | 1, 202208 to 202208 |
 | /how-to-position-dual-monitors-ergonomics/ | no | 1, 202208 to 202208 |
 | /how-to-prevent-feet-swelling-while-sitting-at-desk/ | no | 1, 202208 to 202208 |
 | /how-to-program-autonomous-desk/ | no | 1, 202208 to 202208 |
@@ -123,7 +123,7 @@ roundups with our dining-chair pages).
 | /how-to-replace-office-chair-gas-cylinder/ | HAVE /guide/how-to-replace-office-chair-gas-cylinder | 1, 202208 to 202208 |
 | /how-to-replace-office-chair-wheels/ | no | 1, 202208 to 202208 |
 | /how-to-replace-wheel-on-office-chair/ | no | 1, 202208 to 202208 |
-| /how-to-secure-monitor-to-desk/ | no | 1, 202208 to 202208 |
+| /how-to-secure-monitor-to-desk/ | 301 to /guide/how-to-mount-a-computer-monitor-with-or-without-holes | 1, 202208 to 202208 |
 | /how-to-set-autonomous-desk-height/ | no | 1, 202208 to 202208 |
 | /how-to-sit-in-a-chair-with-scoliosis/ | no | 1, 202208 to 202208 |
 | /how-to-sit-in-a-kneeling-chair/ | no | 1, 202109 to 202109 |

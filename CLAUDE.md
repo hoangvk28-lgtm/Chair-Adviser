@@ -446,7 +446,17 @@ the largest avoidable cost of wave 5.
   naive words to land safely inside 4,200 to 6,000.
 - **Never trim by dropping the shortest sentences.** That pass deleted the "who
   this chair does not fit" sentence from several picks, and a `cons` bullet does
-  not discharge that requirement. Trim by replacing the least specific sentence,
+  not discharge that requirement. Wave 8 proved the cost twice over: the writer
+  that admitted using a script to drop sentences left **35 of its 155 products**
+  with no excluded-sitter sentence, against **1 of 144** for the writer that
+  trimmed by hand. That ratio is how you detect a script after the fact, and no
+  gate reports it. **Audit it yourself before registering.** Match on a broad set
+  of shapes, not one: "does not suit", "wrong chair for", "should choose the",
+  "a poor choice for", "sitters over about six foot two will find", "hard to
+  leave for stiff hips". A narrow pattern first reported 120 of 299 products
+  missing the sentence, and reading the flagged descriptions showed almost all of
+  them had it in words the pattern did not cover. Acting on that first number
+  would have ordered 120 sound sentences rewritten. Trim by replacing the least specific sentence,
   the one that would read fine in any guide.
 - A guide that lands within about 30 words of either limit is brittle: the next
   edit breaks its own gate. Flag it rather than leave it at the edge.
@@ -467,6 +477,15 @@ digit in it is invisible to both, so a standard, a certification, a material or
 a mechanism can be lifted from a sibling chair's record and ship unflagged. One
 wave attributed "BIFMA certified" to a chair whose record says no such thing,
 carried in alongside a capacity figure the gate did catch.
+
+`asin-provenance` also scans only `name`, the `specs` chips and `specList`, and
+deliberately not the `description`. That carve-out is correct, because a
+description legitimately names other chairs, but it leaves a real blind spot: **a
+figure attributed to a named sibling inside a description is checked by nothing.**
+Wave 8 shipped "the MAXYOYO's 350 pound rating" where that MAXYOYO prints no
+capacity at all, and the writer found it by hand after being sent back for an
+unrelated fix. When a writer compares two chairs by number in prose, the
+comparison chair's figure needs the same check as the subject's.
 
 So when a gate flags one figure on a product, treat the whole product entry as
 suspect and have the writer re-read that chair's record end to end. And when

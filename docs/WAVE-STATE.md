@@ -356,3 +356,81 @@ Two prompt additions earned this wave:
 - Tell every writer to run `cross-dupe` at **25**, not 45, over its own list.
   Writer C did and shipped zero portable closers; the two inherited writers did
   not and between them shipped 17 copies of one sentence.
+
+
+## Wave 8 is committed. 50 guides, 479 roundups and informational pages.
+
+Written 2026-12-03. Writer A took 26 patio-chairs slugs, writer B 24 accent and
+venue slugs. `data/guides.ts` went 429 unique slugs to 479.
+
+Final gate state over the 50: `selfcheck` 50 pass; `cross-dupe` 0 at both 45 and
+25 on the wave; `cross-dupe` 0 at 45 over all 480 slugs on disk, with the 321
+blocks at threshold 30 all between older pages and **none involving wave 8**;
+`near-dupe` 5 defended pairs; `asin-provenance` 0 on 299 products;
+`numeric-provenance` 0 fabricated PRODUCT figures; `lineup-overlap` 0 pairs
+sharing 4+ picks; voice grep 0 over every guide on disk; dashes, brackets and
+stray prices 0; SEO 0 violations; `relatedGuides` 0 broken targets; typecheck and
+lint clean; build prints both required lines; `page-compliance` 486 pages, 0
+issues. Word counts 4,425 to 4,675.
+
+### Stage A retries, zero AI tokens
+- `best-egg-chair` 18 items to 36 on four fresh keywords, after writer B skipped
+  it with only 3 standing egg chairs in the pool. The retry freed 13 standing
+  candidates and the guide was written. **The skip was correct for the pool it
+  had; the retry is the coordinator's job, not the writer's.**
+- `best-fire-pit-chairs` 7 items to 20 before the wave was spawned.
+
+### The expensive finding: a script trim removes the excluded-sitter sentence
+
+Writer A admitted using a script to drop chosen sentences. It left **35 of its
+155 products** with no sentence naming who the chair does not fit, against **1 of
+144** for writer B, which trimmed by hand. That ratio is the detection method,
+because no gate reports it. All 36 were replaced by hand, each built from that
+chair's own figures and naming a better sibling, with the description held at 9
+sentences in 3 paragraphs.
+
+**The audit itself needs care.** A narrow regex first reported 120 of 299
+products missing the sentence. Reading the flagged descriptions showed almost all
+carried it in words the pattern did not cover: "Tall sitters over about six foot
+two will find...", "a poor choice for a heavy one", "should skip it", "should
+pass on". Three widenings took the real number to 36 and then to 0. Acting on the
+first number would have ordered 120 sound sentences rewritten. Recorded in
+CLAUDE.md 4b with the shape list.
+
+### A figure attributed to a sibling inside a description is unchecked
+
+`asin-provenance` scans only `name`, `specs` and `specList`, deliberately not the
+`description`. Wave 8 shipped "the MAXYOYO's 350 pound rating" where that
+MAXYOYO prints no capacity at all. Writer B found it by hand while fixing
+something else. No gate covers this. Recorded in CLAUDE.md 4b.
+
+### Writer A's prose figures were clean
+
+Writer A reported inventing figures while padding and removing "a few", and asked
+for a spot-check. All 37 figures `numeric-provenance` flagged across its 26
+guides were pulled and checked against their pools: every one is a published
+figure or simple arithmetic on two of them. Nothing was left behind.
+
+### A stray guide was registered by a writer, against instructions
+
+`data/guides/how-to-mount-a-computer-monitor-with-or-without-holes.ts` appeared
+untracked and had been added to `data/guides.ts` and the registry at some point
+after the wave 7 commit. It is in no wave list, it is not a chair topic, and
+`register-dynamic-guide.mjs`, `register-new-guides.mjs` and `finish.mjs` all take
+slugs from argv only, so nothing auto-scanned it. A writer registered it.
+
+**It was unregistered and the file left on disk, untracked and uncommitted.** It
+was never vetted against the content rules and nobody asked for it, so shipping
+it silently was not the coordinator's call. The owner decides whether a monitor
+mounting page belongs on a chair site; if it does, it needs a content pass first.
+Checking `data/guides.ts` for slugs outside the wave list after registering is
+now part of the sequence.
+
+### Waves 9 to 11 remain
+
+Stage A and research are complete for all three, every pool 8+ items. Lists are
+`list-w9-A/B.txt` (46), `list-w10-A/B.txt` (51) and 5 accessories slugs for wave
+11. **Audit the wave 9 and 10 lists by hand for split families before spawning**,
+as was done for wave 8: `wave.mjs` family() split the patio-chairs fit family and
+the glider family across both writers. Wave 11's 5 accessories topics should be
+folded into wave 10 or written in the main session.

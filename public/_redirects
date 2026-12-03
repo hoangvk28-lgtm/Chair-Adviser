@@ -73,8 +73,8 @@
 /best-standing-desk-for-short-person       /guide/best-office-chair-for-short-people              301
 /best-standing-desk-for-tall-people        /guide/best-office-chair-for-tall-people               301
 /best-standing-desk-with-storage           /guide/office-chair-for-standing-desk-guide            301
-/best-triple-monitor-mounts             /guide/how-to-match-office-chair-height-to-desk-height    301
-/best-wall-mount-computer-monitor       /guide/how-to-match-office-chair-height-to-desk-height    301
+/best-triple-monitor-mounts             /guide/how-to-mount-a-computer-monitor-with-or-without-holes  301
+/best-wall-mount-computer-monitor       /guide/how-to-mount-a-computer-monitor-with-or-without-holes  301
 /best-under-desk-cable-management       /categories/office-chairs                                 301
 /best-under-desk-elliptical-for-weight-loss  /categories/office-chairs                            301
 
@@ -120,6 +120,12 @@
 /fix-office-chair-wont-stay-up                   /guide/how-to-fix-sinking-office-chair                301
 /how-to-make-a-gaming-chair-more-comfortable     /guide/how-to-adjust-office-chair                     301
 /how-to-measure-desk-dimensions-a-comprehensive-guide /guide/how-to-match-office-chair-height-to-desk-height 301
+
+# Monitor mounting. Restored as a guide rather than redirected away: the root
+# URL carries an editorial inbound link, so the page it points at has to answer
+# the question the link was given for.
+/how-to-mount-a-computer-monitor-with-or-without-holes /guide/how-to-mount-a-computer-monitor-with-or-without-holes 301
+/how-to-secure-monitor-to-desk                         /guide/how-to-mount-a-computer-monitor-with-or-without-holes 301
 /how-to-make-your-desk-taller                    /guide/how-to-match-office-chair-height-to-desk-height 301
 
 # Posture, pain and sitting.
