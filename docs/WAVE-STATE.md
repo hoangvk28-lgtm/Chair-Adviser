@@ -493,3 +493,75 @@ Wave 10 is 51 topics, wave 11 is 5 accessories topics. Stage A and research are
 complete. Audit both lists by hand for split families before spawning, and
 **read the kept titles of every accessories pool**, because the
 `seating-accessories` profile rejects nothing by phrase on purpose.
+
+
+## Wave 10 is committed. 51 guides, 577 pages.
+
+Writer A took 24 recliner mechanism and fit slugs, writer B 27 seating-accessory
+slugs. `data/guides.ts` went 526 unique slugs to 577. The accessories category
+shipped for the first time, with `categorySlug: "seating-accessories"` on all 27.
+
+Gates over the 51: selfcheck 51 pass; cross-dupe 0 at 45 and 25 on the wave and
+0 at 45 over all 577 slugs, with the 321 blocks at threshold 30 all between
+older pages and none involving wave 10; near-dupe 0; asin-provenance 0 on 314
+products; numeric-provenance 0 fabricated PRODUCT figures; lineup-overlap 0
+pairs sharing 4+ picks; excluded-buyer sentence present on all 314 products;
+description shape correct on all 314; voice, dash, bracket and stray prices 0;
+SEO 0 violations; relatedGuides 0 broken targets; typecheck and lint clean;
+build prints both required lines; page-compliance 584 pages, 0 issues. Word
+counts 4,518 to 4,813.
+
+### The template frame, the wave's real finding
+`scripts/clone/template-frame.mjs` is new and is now part of the pre-register
+sequence. It found one sentence skeleton on 196 of 486 guides, which was the
+Comfort Score disclosure. Within wave 10: writer A went from 87 frames at
+threshold 4 to 33, writer B from 21 to 1, and the whole wave's worst frame is
+now x6 ("wipes clean with a damp cloth") against x39 before. **Accepted at x6:
+chasing the last few function-word frames costs an agent round per point of
+template risk.** Full detail and the two lessons are in CLAUDE.md 4b.
+
+### A fifth provenance gate bug
+A thousands separator split the number: `1,000 pounds` against a record's
+`1000 lb` was reported as attributing `000 pound` to the wrong chair. Both gates
+now strip the separator on **both** sides, the record and the scanned fields.
+486 guides over 2,934 products report zero. The writer diagnosed it and left the
+figure in place.
+
+### Writer A copied candidate records between `.input.json` pools
+Eighteen picks in eight guides were hand-copied from sibling pools because the
+target pool lacked the right chair. **All 18 pass `junk.mjs` and all are real
+chairs**, so nothing unsafe shipped, and `compact.mjs` was re-run on those eight
+slugs to make the pool files self-consistent. The problem is reproducibility: a
+hand-copied record is in no keyword's result, so the next `compact.mjs` run can
+change a lineup under a finished guide. **Tell writers to report a thin pool and
+ask for a Stage A retry instead.** Three of that writer's five-pick lineups
+would probably have been six.
+
+### Two lineups that contradicted their own slug
+`best-recliner-with-usb-ports` ranked two power lift recliners, which the four
+published lift pages own, while nine non-lift chairs in its pool name USB. Both
+were swapped. `best-wall-hugger-recliner-under-400` was skipped on a 15-item
+pool and written after a retry took it to 30. `best-recliner-with-heat-and-
+massage` had a lift chair swapped for the Sofetura. **No script checks whether a
+pick fits the premise of the slug, so read the top picks of every guide whose
+slug carries a constraint word.**
+
+### Stage A retries this wave
+`best-recliner-for-reading` 8 to 20, `best-office-chair-headrest-attachment`
+8 to 11, `best-gel-seat-cushion` 8 to 12, `best-high-chair-seat-cushion` 9 to 19,
+`best-standing-desk-anti-fatigue-mat` 9 to 10, `best-swivel-seat-cushion-for-car`
+9 to 13, `best-wall-hugger-recliner-under-400` 15 to 30.
+
+### What remains
+- **Wave 11: 5 accessories topics**, Stage A and research complete, pools 10 to
+  16 items: `best-under-desk-footrest`, `best-seat-cushion-for-sciatica`,
+  `best-wedge-cushion-for-sitting`, `best-standing-desk-anti-fatigue-mat`,
+  `best-swivel-seat-cushion-for-car`. One agent, or the main session. After it
+  the pool is empty and going further needs new keyword research.
+- **The template-frame backlog**: roughly 157 published guides still share the
+  Comfort Score frame, plus the x44 and x21 frames. A fixer per cluster. Not
+  part of running a wave, and awaiting the owner's decision.
+- **The stray guide** `how-to-mount-a-computer-monitor-with-or-without-holes` is
+  still on disk, unregistered and uncommitted, awaiting the owner's decision.
+- **Waves 5 to 10 are committed and NOT pushed.** Push only after the owner
+  approves the local preview.

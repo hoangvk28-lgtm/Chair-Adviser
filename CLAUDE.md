@@ -276,6 +276,14 @@ remembering as a class:
 - `numeric-provenance` had never learned the mixed fractions that
   `asin-provenance` has expanded since the EXCEBET incident. **Keep the two
   gates in step.** When one gains a parsing rule, the other needs it.
+- A bullet that runs two sentences together puts a period against the next
+  figure: `...swiveling features.360 degree swivel`. The gate read `.360` as the
+  decimal 0.36. Fixed by splitting a period that sits between a letter and a
+  digit.
+- A thousands separator splits the number: a guide writing `1,000 pounds`
+  against a record's `1000 lb` was reported as attributing `000 pound` to the
+  wrong chair. Fixed by stripping the separator on **both** sides, the record and
+  the scanned fields. Fixing only one side does nothing.
 
 Every gate bug so far is one shape: **the record states the figure in a form the
 gate cannot parse.** Fractions, pack weights, spaced decimals. Wave 7 raised
@@ -417,6 +425,48 @@ the cap is a ceiling and not a quote" and "Assembly takes about 15 minutes with
 no extra tools". They appear in `howWeEvaluated`, `howToChoose` notes,
 `maintenance`, FAQ answers and closing lines. The published-set `cross-dupe` run
 is the only thing that catches them, which is why that run is not optional.
+
+### The template frame, the failure the dupe gates are blind to
+
+`cross-dupe` needs two sentences identical. `near-dupe` needs them about 90
+percent similar. A writer told never to reuse a sentence satisfies both by
+swapping one or two nouns per page. What survives is one sentence **skeleton**
+across dozens of pages, every instance unique as a string, and both gates
+silent. This is the portable closer's older and larger sibling: the closer is a
+sentence that fits any guide, and the frame is a sentence *shape* that does.
+
+`scripts/clone/template-frame.mjs` measures it. It reads the spec JSON rather
+than the built `.ts` so field names cannot pollute the count, drops the fields
+that hold names and labels, blanks every number and every capitalised word over
+two letters, and counts how many guides share each remaining 6-word skeleton.
+
+Wave 10 ran it over the whole published set for the first time and found:
+
+| guides | skeleton |
+| --- | --- |
+| 196 of 486 | "they are editorial rankings with no laboratory number under them" |
+| 68 | "it does not suit a sitter who wants ..." |
+| 44 | "cracks at the seat front edge" |
+| 44 | "wipes clean with a damp cloth" |
+| 21 | "... save money in specific places" |
+
+**The first line is the Comfort Score disclosure**, the one piece of wording this
+file calls absolutely non-negotiable and never boilerplate. Two fifths of the
+site shared a single frame for it. The second is the excluded-sitter sentence,
+which this file requires in every description: the requirement was met and then
+satisfied with one shape.
+
+Two lessons, both costly to relearn:
+- **A rule that mandates a sentence invites a template for it.** Every time this
+  file adds a required sentence, write the variation requirement next to it, or
+  the next wave satisfies the rule with one skeleton.
+- **Run `template-frame.mjs` before registering, at threshold 4 over the wave's
+  own list.** Nothing should exceed 3. Then run it over the whole set to watch
+  the backlog, which `cross-dupe` at any threshold will never show you.
+
+**Outstanding backlog**: after wave 10 is fixed, roughly 157 published guides
+still share the Comfort Score frame and the other frames above. Clearing that is
+its own job, needs a fixer per cluster, and is not part of running a wave.
 
 ### Four gates no writer can run on itself
 

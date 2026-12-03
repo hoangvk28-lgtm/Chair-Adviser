@@ -45,13 +45,19 @@ const slugs = (!arg || arg === "--all")
 // 0.36, the pool holds no 360, and a correctly quoted 360 degree swivel is
 // reported as fabricated. Narrow on purpose: only a period BETWEEN A LETTER AND
 // A DIGIT is split, so a real decimal such as "20.5 inch" is untouched.
+// A thousands separator splits the number for the regex: a guide writing
+// "1,000 pounds" against a record's "1000 lb" was reported as attributing
+// "000 pound" to the wrong chair. Strip the separator on BOTH sides, the record
+// and the scanned fields, or the fix only works one way.
+const stripThousands = (s) => String(s || "").replace(/(\d),(\d{3})(?!\d)/g, "$1$2");
+
 const splitRunOnSentences = (s) => String(s || "").replace(/([A-Za-z])\.(\d)/g, "$1. $2");
 
 const joinSpacedDecimals = (s) => String(s || "")
   .replace(/(\d+)\.\s+(\d+)(\s*)(?=(?:in|inch|inches|lb|lbs|pound|pounds|cm|degree|degrees)\b)/gi,
     (_, a, b, sp) => `${a}.${b}${sp}`);
 
-const expandFractions = (s) => joinSpacedDecimals(splitRunOnSentences(s))
+const expandFractions = (s) => joinSpacedDecimals(splitRunOnSentences(stripThousands(s)))
   .replace(/https?:\/\/\S+/g, " ")
   .replace(/(\d+)[-\s](\d)\/(\d)\b/g, (_, w, n, d) => `${w} ${Number(w) + Number(n) / Number(d)}`)
   .replace(/(?<![\d.\/])(\d)\/(\d)\b/g, (m, n, d) => `${m} ${Number(n) / Number(d)}`);
@@ -112,7 +118,7 @@ for (const slug of slugs) {
       p.match(/specs:\s*\[([^\]]*)\]/s)?.[1] || "",
       p.match(/specList:\s*\[([\s\S]*?)\]/)?.[1] || "",
     ].join(" ");
-    for (const m of specOnly.replace(/https?:\/\/\S+/g, "").matchAll(RE)) {
+    for (const m of stripThousands(specOnly.replace(/https?:\/\/\S+/g, "")).matchAll(RE)) {
       const v = Number(m[1]);
       if (ALLOW.has(v) || supported(v, pool) || seen.has(m[0])) continue;
       seen.add(m[0]);

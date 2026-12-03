@@ -41,6 +41,12 @@ const expandFractions = (s) => String(s || "")
   .replace(/(\d+)[-\s](\d)\/(\d)\b/g, (_, w, n, d) => `${w} ${Number(w) + Number(n) / Number(d)}`)
   .replace(/(?<![\d.\/])(\d)\/(\d)\b/g, (m, n, d) => `${m} ${Number(n) / Number(d)}`);
 
+// A thousands separator splits the number for the regex: a guide writing
+// "1,000 pounds" against a record's "1000 lb" was reported as attributing
+// "000 pound" to the wrong chair. Strip the separator on BOTH sides, the record
+// and the scanned fields, or the fix only works one way.
+const stripThousands = (s) => String(s || "").replace(/(\d),(\d{3})(?!\d)/g, "$1$2");
+
 const joinSpacedDecimals = (s) => String(s || "")
   .replace(/(\d+)\.\s+(\d+)(\s*)(?=(?:in|inch|inches|lb|lbs|pound|pounds|cm|degree|degrees)\b)/gi,
     (_, a, b, sp) => `${a}.${b}${sp}`);
@@ -69,7 +75,7 @@ for (const slug of slugs) {
   }
   if (!pool) continue;
   checked++;
-  const src = readFileSync(g, "utf-8").replace(/https?:\/\/\S+/g, "").replace(/\/images\/\S+/g, "");
+  const src = stripThousands(readFileSync(g, "utf-8")).replace(/https?:\/\/\S+/g, "").replace(/\/images\/\S+/g, "");
   const prod = src.match(/export const products[\s\S]*?\n\];/)?.[0] || "";
   const prose = src.replace(/export const products[\s\S]*?\n\];/, "");
 
@@ -82,7 +88,7 @@ for (const slug of slugs) {
   // 29.76 lb for two), with the published pack figure in specList and the
   // division spelled out in the prose. The same fix is in asin-provenance.mjs.
   // Only weight divides: a set of two is not half as tall as one chair.
-  pool = expandFractions(joinSpacedDecimals(pool));
+  pool = expandFractions(joinSpacedDecimals(stripThousands(pool)));
   const perUnit = [];
   for (const m of pool.matchAll(/"weight"\s*:\s*"([^"]*)"[\s\S]{0,200}?"unitCount"\s*:\s*"?(\d+)/g)) {
     const w = Number(String(m[1]).match(/\d+(?:\.\d+)?/)?.[0] || 0);
