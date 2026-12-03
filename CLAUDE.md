@@ -341,6 +341,45 @@ unusual in either direction.
    `3,682 candidates, 0 verdicts changed` is what a safe category change looks
    like.
 
+Wave 9 added four phrases this way: `cup holder replacement`, `cushion only`,
+`without chair` and `replacement frame`. A home theater pool had kept five Raffel
+Systems cup holder modules, whose titles open "Power Recliner ... Theater Cup
+Holder", and a papasan pool had kept four cushions and a bare frame sold without
+a chair. Note which phrases were rejected as too wide: `with cup holder` is a
+real recliner feature and a wave 9 slug is `best-recliner-with-cup-holder`, and
+`cushion` alone is a real chair's upholstery. Result: **8,800 candidates, 23
+verdicts changed, every one an accessory or a spare part, zero real chairs.**
+
+These two pools are the warning that a junk profile tuned on office and patio
+chairs does not cover a new category. Recliners bring powered sub-assemblies,
+and a module whose title names the chair it fits reads exactly like the chair.
+**When a wave opens a category the filter has not seen, read the kept titles of
+every pool in it before spawning, not just the thin ones.** Both of these pools
+passed the item-count check comfortably.
+
+A second wave 9 pass added `5 pin`, `5-pin`, `hand control`, `remote
+replacement`, `remote only`, `handset`, `reading pillow`, `tv tray` and `pull out
+bed`, after a writer reported six replacement remotes, a linear actuator, a bed
+pillow and a TV tray surviving in its pools. 8,824 candidates, 17 verdicts
+changed, all accessories. Note that **both hyphenations are needed**: `norm()`
+collapses whitespace and leaves hyphens alone, so `5 pin` misses `5-Pin`.
+
+**The rejected candidates are the more useful half of that pass.** Each of these
+was tested and thrown out because it matched real chairs:
+- `tray table` matched **5 real home theater seats**, which all advertise one.
+- `sleeper chair` matched a GIANTEX oversized accent chair and a Winzoo chaise
+  lounge.
+- `chair bed` matched a VINGLI chaise lounge sold as a "Cloud Couch Sleeper Sofa
+  Chair Bed".
+- `pillow for bed` matched a VINGLI accent armchair and LSSPAID accent chairs,
+  whose bullets mention a pillow.
+- `with cup holder` is a real recliner feature, and `cushion` alone is a real
+  chair's upholstery.
+
+The pattern: **a phrase naming a thing the chair HAS, or a thing it converts
+into, always matches real chairs. A phrase naming a connector spec, a pin count,
+or "only" and "without" never does.** Reach for the second kind.
+
 ### A thin pool usually deserves one retry before a skip
 
 Fresh keywords rescued `best-gaming-chair-with-neck-pillow` from 2 items to 17

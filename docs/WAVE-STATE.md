@@ -434,3 +434,62 @@ Stage A and research are complete for all three, every pool 8+ items. Lists are
 as was done for wave 8: `wave.mjs` family() split the patio-chairs fit family and
 the glider family across both writers. Wave 11's 5 accessories topics should be
 folded into wave 10 or written in the main session.
+
+
+## Wave 9 is committed. 46 guides, 526 pages.
+
+Writer A took 21 lounge and lift-chair slugs, writer B 25 recliner slugs.
+`data/guides.ts` went 480 unique slugs to 526.
+
+Gates over the 46: selfcheck 46 pass; cross-dupe 0 at 45 and 25 on the wave and
+0 at 45 over all 526 slugs, with the 321 blocks at threshold 30 all between
+older pages and none involving wave 9; near-dupe 3 defended pairs;
+asin-provenance 0 on 280 products; numeric-provenance 0 fabricated PRODUCT
+figures; lineup-overlap 0 pairs sharing 4+ picks; excluded-sitter sentence
+present on all 280 products; description shape 9 sentences in 3 paragraphs on
+all 280; voice, dash, bracket and stray prices 0; SEO 0 violations;
+relatedGuides 0 broken targets; typecheck and lint clean; build prints both
+required lines; page-compliance 533 pages, 0 issues. Word counts 4,458 to 5,101.
+
+### A fourth provenance gate bug, same shape as the first three
+A bullet that runs two sentences together puts a period straight against the
+next figure: the Ketaiyou rocker's record reads "...heated and swiveling
+features.360 degree swivel". The gate read ".360" as the decimal 0.36, found no
+360, and called a correctly quoted figure fabricated. `asin-provenance` now
+splits a period that sits between a letter and a digit. 433 guides and 2,607
+products report zero. **The writer diagnosed this itself and left the figure in
+place, which is the behaviour the brief asks for.**
+
+### Eleven Stage A retries, zero AI tokens
+`best-lift-chair-under-800` 8 to 15, `-under-1000` 8 to 14,
+`best-lift-chair-recliner` 10 to 18, `best-home-theater-seating` 10 to 17,
+`best-budget-power-recliner` 10 to 19, `best-papasan-chair` 7 to 19 (then 19
+after the filter change), `best-power-recliner-under-500` to 32 and `-under-800`
+to 27 after writer B skipped both.
+
+**Writer B's skip of the two power caps was correct and the retry still needed a
+second check.** The item count came back fine, but the pools were dominated by
+power LIFT recliners, which are writer A's product. Count the on-topic subset,
+not the pool. After the count: 17 and 18 single non-lift power recliners.
+
+### The recliner category needed fifteen new junk phrases
+Three passes: `cup holder replacement`, `cushion only`, `without chair`,
+`replacement frame`; then `5 pin`, `5-pin`, `hand control`, `remote
+replacement`, `remote only`, `handset`, `reading pillow`, `tv tray`, `pull out
+bed`; then `power supply`, `power cord`. Totals changed: 23, 17 and 10 verdicts
+over about 8,800 candidates, every one an accessory or a spare part, zero real
+chairs. Rejected candidates and the rule they produced are in CLAUDE.md 4b.
+
+### A lineup that contradicted its own title, which no gate reports
+`best-compact-recliner-for-rv` ranked a 55.1 inch and a 60.6 inch loveseat at
+ranks 1 and 2. The pool held seven genuine single compact recliners at 27.5 to
+35 inches. The writer replaced both and rewrote every section that mentioned
+them. **No script checks whether a pick fits the premise of the slug. Read the
+top two picks of every guide whose slug carries a constraint word such as
+compact, small, narrow, tall or heavy.**
+
+### Waves 10 and 11 remain
+Wave 10 is 51 topics, wave 11 is 5 accessories topics. Stage A and research are
+complete. Audit both lists by hand for split families before spawning, and
+**read the kept titles of every accessories pool**, because the
+`seating-accessories` profile rejects nothing by phrase on purpose.

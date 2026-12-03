@@ -39,11 +39,19 @@ const slugs = (!arg || arg === "--all")
 // Narrow on purpose: only a spaced decimal that is followed by a unit collapses,
 // so a sentence boundary such as "weighs 34. 5 lb of frame" is the only shape
 // this can touch, and that shape is already a spaced decimal.
+// A bullet that runs two sentences together puts a period straight against the
+// next figure: the Ketaiyou rocker's record reads "...heated and swiveling
+// features.360 degree swivel". The number regex then reads ".360" as the decimal
+// 0.36, the pool holds no 360, and a correctly quoted 360 degree swivel is
+// reported as fabricated. Narrow on purpose: only a period BETWEEN A LETTER AND
+// A DIGIT is split, so a real decimal such as "20.5 inch" is untouched.
+const splitRunOnSentences = (s) => String(s || "").replace(/([A-Za-z])\.(\d)/g, "$1. $2");
+
 const joinSpacedDecimals = (s) => String(s || "")
   .replace(/(\d+)\.\s+(\d+)(\s*)(?=(?:in|inch|inches|lb|lbs|pound|pounds|cm|degree|degrees)\b)/gi,
     (_, a, b, sp) => `${a}.${b}${sp}`);
 
-const expandFractions = (s) => joinSpacedDecimals(s)
+const expandFractions = (s) => joinSpacedDecimals(splitRunOnSentences(s))
   .replace(/https?:\/\/\S+/g, " ")
   .replace(/(\d+)[-\s](\d)\/(\d)\b/g, (_, w, n, d) => `${w} ${Number(w) + Number(n) / Number(d)}`)
   .replace(/(?<![\d.\/])(\d)\/(\d)\b/g, (m, n, d) => `${m} ${Number(n) / Number(d)}`);

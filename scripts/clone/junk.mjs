@@ -53,6 +53,28 @@ const NOT_A_CHAIR = [
   // every kept title in the corpus: these two matched all 4 hardware listings
   // and zero of the 3,073 real chairs.
   "folding bed", "gas strut",
+
+  // Wave 9. A home theater pool kept five Raffel Systems cup holder modules,
+  // whose titles open "Power Recliner ... Theater Cup Holder", and a papasan
+  // pool kept four cushions and a bare frame sold without a chair. Narrowest
+  // phrases that do the job: "with cup holder" is a real recliner feature and
+  // "cushion" alone is a real chair's upholstery, so neither is usable.
+  // Verified over 8,800 fetched candidates: these four match 23 candidates and
+  // 12 kept items, every one an accessory or a spare part, and zero real chairs.
+  "cup holder replacement", "cushion only", "without chair", "replacement frame",
+
+  // Wave 9, second pass. The recliner category ships a whole trade in spare
+  // control modules, and a lift chair pool kept six replacement remotes plus a
+  // linear actuator. The connector spec is the giveaway: no real chair title
+  // names its pin count. Both hyphenations are needed, because norm() collapses
+  // whitespace and leaves hyphens alone.
+  "5 pin", "5-pin", "hand control", "remote replacement", "remote only", "handset",
+  // A reading-chair pool kept a bed pillow and a TV tray.
+  "reading pillow", "tv tray", "pull out bed",
+  // Wave 9, third pass. Power recliner pools carry the mains side of the
+  // product: 29V transformers, replacement AC cords and wireless battery packs.
+  // "power supply" alone catches all six in the corpus, battery packs included.
+  "power supply", "power cord",
 ];
 
 // A chair, but from a different category than the guide. One list per category,
