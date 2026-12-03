@@ -11,8 +11,15 @@ export const SITE_DESCRIPTION =
 export const CONTACT_EMAIL = "hello@chairadviser.com";
 export const SOCIAL_LINKS: { platform: string; url: string }[] = [];
 
-// TODO: replace once the chairadviser.com Associates account is approved.
-export const AMAZON_ASSOCIATE_TAG = "chairadviser-20";
+// The tag written into every published affiliate link. The previous tag,
+// chairadviser-20, had its history bound to a different Associates account and
+// could no longer be used. Every other place that needs the tag imports this
+// constant: lib/amazon-links.ts, lib/affiliate.ts, lib/public-settings.ts, the
+// privacy policy, the affiliate disclosure and RichGuidePage. The build scripts
+// read SITE_AMAZON_TAG from .env.local and fall back to this same string.
+// AMAZON_PARTNER_TAG is a different tag on purpose: it belongs to the account
+// that issued the Creators API credentials and must not be changed here.
+export const AMAZON_ASSOCIATE_TAG = "chairadviser-amz-20";
 
 export const AUDIENCE_DESCRIPTION =
   "People who sit for a living, families furnishing a home, and anyone who wants to understand what a chair actually does for their back before buying it.";

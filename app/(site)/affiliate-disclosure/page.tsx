@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { buildMetadata } from "@/lib/seo";
+import { AMAZON_ASSOCIATE_TAG } from "@/lib/brand";
 
 export const metadata: Metadata = buildMetadata({
   title: "Affiliate Disclosure - ChairAdviser",
@@ -37,7 +38,7 @@ export default function AffiliateDisclosurePage() {
             When you click a product link on ChairAdviser and complete a purchase on Amazon, Amazon pays us a small referral fee - typically 1-8% of the sale price depending on the product category. This fee is paid by Amazon, not added to your purchase price. You pay exactly the same amount whether you use our link or navigate to Amazon directly.
           </p>
           <p>
-            Our links include an affiliate tag (<code className="font-mono text-xs bg-bg px-1.5 py-0.5 rounded border border-border text-ink">chairadviser-20</code>) that allows Amazon to attribute the referral to our account. This tag is the only information passed; we do not receive your name, address, or payment details.
+            Our links include an affiliate tag (<code className="font-mono text-xs bg-bg px-1.5 py-0.5 rounded border border-border text-ink">{AMAZON_ASSOCIATE_TAG}</code>) that allows Amazon to attribute the referral to our account. This tag is the only information passed; we do not receive your name, address, or payment details.
           </p>
         </section>
 

@@ -195,7 +195,7 @@ submission from a new key.
 
 - [ ] Replace `AMAZON_ASSOCIATE_TAG` in `lib/brand.ts` once the chairadviser.com
       Associates account is approved. It is currently the placeholder
-      `chairadviser-20` and every Amazon link on the site reads from it.
+      `chairadviser-amz-20` and every Amazon link on the site reads from it.
 - [ ] Confirm or remove the `@chairadviser` Twitter handle in `lib/seo.ts`.
 - [ ] Set a real contact address if `hello@chairadviser.com` is not live
       (`lib/brand.ts`, and the contact page).

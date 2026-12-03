@@ -123,7 +123,7 @@ to the raw total, not just "tokens per article".
 - **Data source is the Amazon Creators API**, not PA-API. Credentials live in
   `.env.local` as `AMAZON_CREATORS_CREDENTIAL_ID`, `AMAZON_CREATORS_SECRET`,
   `AMAZON_CREATORS_VERSION=3.1`, `AMAZON_PARTNER_TAG` (the tag of the Associates
-  account that issued the credentials) and `SITE_AMAZON_TAG=chairadviser-20`
+  account that issued the credentials) and `SITE_AMAZON_TAG=chairadviser-amz-20`
   (the tag written into published links). The two tags differ on purpose.
 - **Accessories are the main junk problem.** A search for "lumbar support office
   chair" returns lumbar pillows and seat cushions. `scripts/clone/junk.mjs` is
