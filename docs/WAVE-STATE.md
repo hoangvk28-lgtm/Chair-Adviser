@@ -8,9 +8,9 @@ To resume, say: **"đọc docs/WAVE-STATE.md và tiếp tục"**.
 
 | | |
 | --- | --- |
-| Published and committed | 246 `best-` roundups, 90 informational, 336 guides total |
-| Last commit | `3814b97` wave 5, pushed state is `64f723a` so wave 5 is committed locally but NOT pushed |
-| In flight | wave 6, 46 guides written, both writers now fixing duplicate reports |
+| Published and committed | 292 `best-` roundups, 90 informational, 382 guides total |
+| Last commit | `73f779c` wave 6. Pushed state is `64f723a`, so waves 5 and 6 are committed locally but NOT pushed |
+| In flight | wave 7, 47 guides, both writers spawned 6:00 PM |
 | Stage A | running in background for waves 7 to 11, 199 topics |
 | Pool | 0 unassigned topics left. Waves 7 to 11 are the last ones. |
 
@@ -195,3 +195,164 @@ report did not name them.
   B has patio-budget and patio-core. All research files exist, so wave 7 can be
   spawned the moment wave 6 is committed.
 - Stage A for wave 10 was at 43/51 at 5:45 PM, then wave 11's 5 topics remain.
+
+## Updates, 6:00 PM
+
+- **Wave 6 committed as `73f779c`.** 46 guides, site now 292 best roundups and
+  382 guides. Waves 5 and 6 are both committed locally and NOT pushed.
+- **Wave 7 writers spawned**, lists `list-w7-A.txt` (20) and `-B.txt` (27).
+  A covers use-case, patio-budget and two budget-caps; B covers patio-core and
+  patio-budget. Outdoor is a new category for the site.
+- **New failure mode recorded in CLAUDE.md 4b and the brief: the portable
+  closer.** A sentence that is true, useful, and names no chair and no number
+  fits any guide and belongs to none. It passes the writer's own cross-dupe run
+  and collides with a page from another wave. Wave 6 shipped four, two of them
+  against committed wave 5 guides; the writers then found eleven more at lower
+  thresholds. **Only the published-set cross-dupe run catches these, so that run
+  is mandatory before every commit.**
+- Both wave 6 writers, when told to scan for the pattern themselves, ran the
+  site-wide check at 22 to 30 characters and cleared it. Worth asking wave 7 to
+  do the same unprompted; the prompts now include the instruction.
+
+## Remaining sequence after wave 7
+
+For each of waves 8, 9, 10:
+
+1. Spawn two writers from `list-w<N>-A.txt` and `-B.txt`, using the prompt
+   pattern above and the cluster to research-file mapping.
+2. When both report: selfcheck, cross-dupe on the wave list, near-dupe,
+   asin-provenance, numeric-provenance.
+3. Register, then `relink.mjs` with ONLY that wave's list, then
+   `lineup-overlap.mjs`, which needs registration to be meaningful.
+4. `cross-dupe` over every slug on disk. Expect portable closers here.
+5. typecheck, lint, build, page-compliance, then commit.
+
+Wave 11 is 5 topics in `accessories`. Write them in the main session or fold
+them into wave 10.
+
+When wave 11 lands the pool is empty and the site has 494 best roundups. Going
+further needs new keyword research to refill `source-index.json`, which is a
+different job from running a wave.
+
+
+## Updates, 2026-12-03 (session chairadviser-5d)
+
+Wave 7 was found half written: both writers of the previous session died mid
+list. Writer A finished 18 of 20, writer B 17 of 27. 35 guide files on disk,
+unregistered and uncommitted, 12 slugs missing.
+
+- All 35 pass `selfcheck` with zero fails.
+- `cross-dupe` 8 shared sentences, `near-dupe` 204 pairs at 0.9, and the tail is
+  entirely writer A's ten price-cap guides: each capped pair wrote itself twice.
+  The portable closer "Prices move, so the cap is a reference line and not a
+  quote" is on six pages, with a wave 6 variant already published.
+- `asin-provenance` flagged 3 guides. **All three were gate bugs, not writer
+  errors**: a multi-pack prints one weight for the pack, so "About 14.9 lb each"
+  against a record of 29.76 lb for two is correct arithmetic, and the prose
+  already stated it as arithmetic with the pack figure in `specList`. The gate
+  now divides by `unitCount` for weight only. Recorded in CLAUDE.md 4b.
+  Regression: 327 guides, 1,969 products, exactly 3 verdicts changed.
+- Two agents are running: one writing the 12 remaining slugs, one rewriting the
+  dupe tail across 15 guides. Lists are `scratchpad/w7-todo.txt` and
+  `scratchpad/w7-fix.txt` in this session's scratchpad.
+
+### Stage A retries done this session, zero AI tokens
+- `best-folding-adirondack-chairs` 6 items to 18, two fresh keywords. It was
+  below the five-pick floor once near-identical KINGYES entries are discounted.
+- `best-fire-pit-chairs` 7 items to 20, two fresh keywords.
+- Every topic in waves 8 to 11 now holds 8 or more real items.
+
+### Wave 8 lists rebalanced by hand
+`wave.mjs` family() split two families it cannot see, exactly as CLAUDE.md
+warns. Originals kept as `list-w8-A.orig.txt` and `-B.orig.txt`.
+- The `best-patio-chairs-for-X` fit family was spread across both writers:
+  tall-people and with-ottoman with A, small-balcony, heavy-people,
+  windy-areas, with-cushions, weather-resistant and outdoor-chairs-for-seniors
+  with B. The whole patio-chairs family now sits with A.
+- The glider family was split: `best-patio-glider-chairs` with A and
+  `best-glider-chair` with B. Both now with B.
+- Compensating moves to B: porch, sunroom, tanning, which are venue topics
+  closer to B's portable outdoor set than to the patio-chairs family.
+- New split is A 26 (patio-chairs mega family, patio-dining, materials, caps,
+  fit, zero-gravity) and B 24 (accent and indoor lounge family with its five
+  caps, plus beach, camping, deck, porch, bistro, poolside, fire pit, sunroom,
+  tanning). Same 50 topics, verified set-identical to the originals.
+
+### Cross-wave briefs wave 8 writers will need
+Wave 7 publishes the capped or outdoor sibling of four wave 8 parents, and
+writers cannot see the published set:
+- `best-camping-chairs` and `best-beach-chairs` (w8 B) against wave 7's
+  `-under-50` and `-under-100` pages.
+- `best-egg-chair` (w8 B) against wave 7's `best-hanging-egg-chair-outdoor`,
+  `-under-300` and `-under-500`.
+- `best-chaise-lounge-chair` (w8 B) against wave 7's `best-chaise-lounge-outdoor`
+  and `best-outdoor-chaise-lounge-with-wheels`.
+- `best-zero-gravity-chairs` and `-under-100` (w8 A) against wave 7's
+  `best-zero-gravity-chair-under-150`, `-under-200` and
+  `best-oversized-zero-gravity-chair`.
+State what each published sibling already argues, or the new page repeats it.
+
+
+## Wave 7 is committed. 47 guides, 429 best roundups.
+
+Written 2026-12-03. Wave 7 was resumed from a half-written state and closed in
+this session: 18 + 17 guides inherited from two dead writers, 12 written fresh,
+and the cross-guide tail cleared by two fixer agents.
+
+Final gate state over the 47:
+
+| Gate | Result |
+| --- | --- |
+| `selfcheck` | 47 pass |
+| `cross-dupe` 45 and 25, wave list | 0 and 0 |
+| `cross-dupe` 45, all 429 slugs | 0 |
+| `cross-dupe` 30, all 429 slugs | 321 blocks, **0 involving wave 7** |
+| `near-dupe` 0.9 | 2 pairs, both defended |
+| `asin-provenance` | 0 on 279 products |
+| `numeric-provenance` | 0 fabricated PRODUCT figures |
+| `lineup-overlap` | 0 pairs sharing 4+ picks, 339 guides |
+| voice grep, all guides | 0 |
+| dashes, brackets | 0 |
+| SEO budgets | 0 violations, tightest metaTitle 57 of 60 |
+| `relatedGuides` targets | 0 broken, 0 self-links |
+| typecheck, lint | clean |
+| build | "Compiled successfully" and "Finished TypeScript" both present |
+| `page-compliance` | 436 pages, 0 issues |
+
+`data/guides.ts` went 383 to 430 and `relink.mjs` was run on the wave list only,
+which modified zero tracked guide files. Word counts run 4,281 to 5,051.
+
+**The 321 `cross-dupe` blocks at threshold 30 are a real backlog among pages
+published in earlier waves.** None involves wave 7. Clearing it is its own job
+and needs the writers who hold those guides, or a fixer per cluster.
+
+### All five provenance hits this wave were the gate, none the writer
+
+Three gate bugs were found and fixed, all the same shape: the record states the
+figure in a form the gate cannot parse.
+- Multi-pack weight divided by `unitCount` (both gates).
+- Decimal broken by a space, as Amazon bullets print it (both gates).
+- Mixed fractions in `numeric-provenance`, which `asin-provenance` had expanded
+  since the EXCEBET incident and this gate had never learned.
+
+The last one is recorded in CLAUDE.md 4b as a coordinator failure, not a writer
+one. The coordinator read the `dimensions` field, found 40/19/24 where the guide
+said 42.5/26.4, and told the writer three figures had been swapped between two
+Timber Ridge siblings. The bullets print `back height is 26 3/8", chair height
+is 42 1/2"`. The writer had quoted them correctly and rounded up as required. It
+pushed back with the record and was right. **A chair's `dimensions` field is the
+packaging, not the chair.**
+
+### Wave 8 is ready to spawn
+
+Lists are rebalanced by hand (see the previous section), A 26 and B 24, every
+topic 8+ real items, every research file written. The cross-wave briefs wave 8
+writers need are listed in the previous section and must go into the prompts,
+since wave 7 publishes the capped or outdoor sibling of four wave 8 parents.
+
+Two prompt additions earned this wave:
+- Tell a fixer agent to **edit the spec JSON and run `finish.mjs`**, never the
+  generated `.ts`.
+- Tell every writer to run `cross-dupe` at **25**, not 45, over its own list.
+  Writer C did and shipped zero portable closers; the two inherited writers did
+  not and between them shipped 17 copies of one sentence.

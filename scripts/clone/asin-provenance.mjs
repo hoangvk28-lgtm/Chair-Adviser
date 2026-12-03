@@ -32,7 +32,18 @@ const slugs = (!arg || arg === "--all")
 // record as having no 18.875 and calls a real, correctly quoted figure
 // fabricated, which is worse than missing one: it pushes a writer into removing
 // a true spec and telling the reader the chair publishes none.
-const expandFractions = (s) => String(s || "")
+// Amazon feature bullets break a decimal with a space: the Keter Solana prints
+// `Interior: 50. 4 in. L x 19. 7 in. W`. Without this the gate reads 50 and 4 as
+// separate numbers, finds no 50.4, and calls a figure copied straight off the
+// record fabricated. Same class as the fraction bug, same cost if acted on.
+// Narrow on purpose: only a spaced decimal that is followed by a unit collapses,
+// so a sentence boundary such as "weighs 34. 5 lb of frame" is the only shape
+// this can touch, and that shape is already a spaced decimal.
+const joinSpacedDecimals = (s) => String(s || "")
+  .replace(/(\d+)\.\s+(\d+)(\s*)(?=(?:in|inch|inches|lb|lbs|pound|pounds|cm|degree|degrees)\b)/gi,
+    (_, a, b, sp) => `${a}.${b}${sp}`);
+
+const expandFractions = (s) => joinSpacedDecimals(s)
   .replace(/https?:\/\/\S+/g, " ")
   .replace(/(\d+)[-\s](\d)\/(\d)\b/g, (_, w, n, d) => `${w} ${Number(w) + Number(n) / Number(d)}`)
   .replace(/(?<![\d.\/])(\d)\/(\d)\b/g, (m, n, d) => `${m} ${Number(n) / Number(d)}`);
@@ -40,9 +51,23 @@ const expandFractions = (s) => String(s || "")
 const recs = new Map();
 for (const f of readdirSync("scripts/clone/work").filter((x) => x.endsWith(".input.json"))) {
   for (const c of JSON.parse(readFileSync(`scripts/clone/work/${f}`, "utf-8")).candidates || []) {
+    // A multi-pack prints ONE weight for the whole pack, so the weight of a
+    // single chair is pack weight divided by `unitCount`. Wave 7 flagged three
+    // guides for "About 14.9 lb each" on a set of two whose record says 29.76
+    // lb: correct arithmetic on a published figure, stated as such in the
+    // prose, with the pack figure in specList. Deleting those would have been
+    // the EXCEBET mistake again, so the derived per-unit weight is admitted as
+    // evidence here instead. Only weight divides: a set of two is not half as
+    // tall as one chair.
+    const d = c.dimensions || {};
+    const n = Number(String(d.unitCount || "").match(/\d+/)?.[0] || 0);
+    const w = Number(String(d.weight || "").match(/\d+(?:\.\d+)?/)?.[0] || 0);
+    const perUnit = n > 1 && w > 0
+      ? ` ${w / n} ${Math.round((w / n) * 10) / 10} ${Math.round(w / n)} `
+      : "";
     const blob = expandFractions(
-      [c.title, (c.features || []).join(" "), JSON.stringify(c.dimensions || {})].join(" "),
-    );
+      [c.title, (c.features || []).join(" "), JSON.stringify(d)].join(" "),
+    ) + perUnit;
     recs.set(c.asin, (recs.get(c.asin) || "") + " " + blob);
   }
 }

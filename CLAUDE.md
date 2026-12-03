@@ -254,6 +254,62 @@ remembering as a class:
   A subtraction such as "2.3 inches lower than the BestOffice" is the comparison
   the reader came for. Only a figure with no record behind it is a real hit, and
   `0 with a fabricated PRODUCT figure` is the line that matters.
+- `asin-provenance` could not divide a multi-pack weight. A set of two prints
+  ONE weight for the pack, so a single chair is that figure over `unitCount`.
+  Wave 7 flagged three guides for "About 14.9 lb each" against a record of
+  29.76 lb for two: correct arithmetic, stated as arithmetic in the prose, with
+  the published pack figure sitting in `specList` exactly as it should. Three
+  true specs would have been deleted. The gate now admits the per-unit weight as
+  evidence, and only weight divides: a set of two is not half as tall as one
+  chair. Regression over 327 guides and 1,969 products changed exactly those
+  three verdicts. `numeric-provenance` raised the same three as `HARD` and
+  carries the same fix; after it, 330 guides report 0 fabricated PRODUCT
+  figures. **When one provenance gate is wrong about a figure, check whether
+  the other one is wrong about it in the same way.**
+- Neither provenance gate could read a decimal broken by a space. Amazon
+  bullets print them: the Keter Solana's reads `Interior: 50. 4 in. L x 19. 7
+  in. W`, so the gate saw 50 and 4 as separate numbers, found no 50.4, and
+  called a figure copied straight off the record fabricated. Both gates now join
+  a spaced decimal when a unit follows it. Same class as the fraction bug, and
+  the same cost had it been acted on.
+
+- `numeric-provenance` had never learned the mixed fractions that
+  `asin-provenance` has expanded since the EXCEBET incident. **Keep the two
+  gates in step.** When one gains a parsing rule, the other needs it.
+
+Every gate bug so far is one shape: **the record states the figure in a form the
+gate cannot parse.** Fractions, pack weights, spaced decimals. Wave 7 raised
+five provenance hits across 47 guides and **all five were the gate, none the
+writer.**
+
+The last one is the cautionary half. `best-lawn-chairs-for-heavy-people` was
+flagged on three heights, and the coordinator checked the two Timber Ridge
+records, found 40/19/24 and 37.4/21.5/32 in the `dimensions` field, and told the
+writer the figures had been swapped between siblings. They had not. The bullets
+print `back height is 26 3/8", chair height is 42 1/2"` and `36 3/5 "H`, and the
+writer had quoted them correctly, rounding 26.375 up to 26.4 exactly as required.
+The coordinator's own grep had been written to find `24 in`, so it could not see
+a fraction either.
+
+Two rules come out of it:
+- **A chair's `dimensions` field is the packaging, not the chair.** It routinely
+  disagrees with the bullets, and the bullets are the specification. Finding a
+  different number there is not evidence of fabrication.
+- **Read the record, do not grep it for the shape you expect.** The writer was
+  ordered to delete four true figures and only avoided it because it was told to
+  re-read the record first and pushed back. Order the re-read, never the
+  deletion, and treat a writer's pushback with a record citation as the likelier
+  truth.
+
+### A fixer edits the spec JSON, never the generated guide
+
+`scripts/clone/specs/<slug>.json` is the source of truth, and `finish.mjs`
+regenerates `data/guides/<slug>.ts` from it. `selfcheck`, `cross-dupe` and
+`near-dupe` all read the spec JSON. A wave 7 editor hand-edited the `.ts` files
+first, discovered this after 76 edits, and had to transport them back into the
+specs with a one-off script, mangling several on the first attempt and restoring
+from backups. Any agent sent to fix a dupe or provenance report must be told, in
+the prompt, to edit the spec JSON and then run `finish.mjs`.
 
 ### Check the pool's drop reasons, never just the count
 

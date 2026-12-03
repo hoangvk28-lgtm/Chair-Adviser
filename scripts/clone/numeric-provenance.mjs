@@ -23,6 +23,28 @@
 // Usage: node scripts/clone/numeric-provenance.mjs <listfile>|--all [--hard]
 import { readFileSync, existsSync, readdirSync } from "fs";
 
+// Amazon feature bullets break a decimal with a space: the Keter Solana prints
+// `Interior: 50. 4 in. L x 19. 7 in. W`. Without this the gate reads 50 and 4 as
+// separate numbers, finds no 50.4, and calls a figure copied straight off the
+// record fabricated. Same class as the fraction bug, same cost if acted on.
+// Narrow on purpose: only a spaced decimal that is followed by a unit collapses,
+// so a sentence boundary such as "weighs 34. 5 lb of frame" is the only shape
+// this can touch, and that shape is already a spaced decimal.
+// Listings print a dimension as a mixed fraction as readily as a decimal: the
+// Timber Ridge high-back's bullet reads `back height is 26 3/8", chair height
+// is 42 1/2"`, and the XXL's reads `36 3/5 "H`. `asin-provenance.mjs` has
+// expanded these since the EXCEBET incident; this gate did not, so wave 7
+// reported four correctly quoted figures on two chairs as fabricated and the
+// coordinator told the writer they were swapped between siblings. The writer
+// read the record, pushed back, and was right. Keep the two gates in step.
+const expandFractions = (s) => String(s || "")
+  .replace(/(\d+)[-\s](\d)\/(\d)\b/g, (_, w, n, d) => `${w} ${Number(w) + Number(n) / Number(d)}`)
+  .replace(/(?<![\d.\/])(\d)\/(\d)\b/g, (m, n, d) => `${m} ${Number(n) / Number(d)}`);
+
+const joinSpacedDecimals = (s) => String(s || "")
+  .replace(/(\d+)\.\s+(\d+)(\s*)(?=(?:in|inch|inches|lb|lbs|pound|pounds|cm|degree|degrees)\b)/gi,
+    (_, a, b, sp) => `${a}.${b}${sp}`);
+
 const args = process.argv.slice(2);
 const hardOnly = args.includes("--hard");
 const arg = args.find((a) => !a.startsWith("--"));
@@ -54,7 +76,25 @@ for (const slug of slugs) {
   // Numeric, not textual. "About 28.9 pounds" against a published 28.88 pounds
   // is honest rounding, and a substring gate calls it fabricated: that false
   // positive nearly sent two writers to rewrite 20 sound guides.
-  const poolNums = [...new Set([...pool.matchAll(/(?:\d+(?:\.\d+)?|\.\d+)/g)].map((m) => Number(m[0])))];
+  // A multi-pack prints ONE weight for the whole pack, so a single chair weighs
+  // that figure over `unitCount`. Wave 7 raised three HARD hits on correct
+  // arithmetic of exactly this kind ("About 14.9 lb each" against a recorded
+  // 29.76 lb for two), with the published pack figure in specList and the
+  // division spelled out in the prose. The same fix is in asin-provenance.mjs.
+  // Only weight divides: a set of two is not half as tall as one chair.
+  pool = expandFractions(joinSpacedDecimals(pool));
+  const perUnit = [];
+  for (const m of pool.matchAll(/"weight"\s*:\s*"([^"]*)"[\s\S]{0,200}?"unitCount"\s*:\s*"?(\d+)/g)) {
+    const w = Number(String(m[1]).match(/\d+(?:\.\d+)?/)?.[0] || 0);
+    const n = Number(m[2]);
+    if (w > 0 && n > 1) perUnit.push(w / n, Math.round((w / n) * 10) / 10, Math.round(w / n));
+  }
+  for (const m of pool.matchAll(/"unitCount"\s*:\s*"?(\d+)"?[\s\S]{0,200}?"weight"\s*:\s*"([^"]*)"/g)) {
+    const n = Number(m[1]);
+    const w = Number(String(m[2]).match(/\d+(?:\.\d+)?/)?.[0] || 0);
+    if (w > 0 && n > 1) perUnit.push(w / n, Math.round((w / n) * 10) / 10, Math.round(w / n));
+  }
+  const poolNums = [...new Set([...[...pool.matchAll(/(?:\d+(?:\.\d+)?|\.\d+)/g)].map((m) => Number(m[0])), ...perUnit])];
   const supported = (n) => {
     const v = Number(n);
     return poolNums.some((p) =>
