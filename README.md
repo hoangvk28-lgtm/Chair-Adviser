@@ -160,6 +160,35 @@ wrangler never picks up `.env.local` and uploads local keys.
 - `public/_redirects` is where every renamed slug gets its 301. Never rename a
   published slug without adding one.
 
+### IndexNow, for Bing
+
+Bing, Yandex, Seznam and Naver all read the one shared IndexNow endpoint, so a
+submission reaches all four. Google does not participate: IndexNow does nothing
+for Google and does not replace the sitemap.
+
+The key is the filename of the single `<key>.txt` file in `public/`, and that
+file's body must be exactly its own key. `scripts/indexnow.mjs` derives both
+from the file, so the key is never duplicated in code and rotating it means
+renaming one file.
+
+```bash
+npm run indexnow -- --changed            # the guides touched in HEAD
+npm run indexnow -- /guide/some-slug     # named paths
+npm run indexnow -- --all                # every URL in out/sitemap.xml
+npm run indexnow -- --changed --dry-run  # print the list, send nothing
+```
+
+Order matters. IndexNow fetches `https://www.chairadviser.com/<key>.txt` to
+confirm ownership, so the key file has to be deployed before the first
+submission or every URL in it is rejected. The script checks this and refuses
+to send if the key is not live, which is why a ping comes after the Cloudflare
+deploy rather than after the commit.
+
+Submit what changed. `--all` is for a first registration or a site-wide move;
+resubmitting the whole site every deploy is how a host gets throttled. HTTP 202
+means accepted with key validation still pending, which is normal on the first
+submission from a new key.
+
 ---
 
 ## 5. Before launch, open items

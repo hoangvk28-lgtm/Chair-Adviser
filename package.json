@@ -12,7 +12,8 @@
     "guide:build": "node scripts/build-guide.mjs",
     "guide:register": "node scripts/register-dynamic-guide.mjs",
     "guide:index": "node scripts/register-new-guides.mjs",
-    "audit": "node scripts/audit-guides.mjs"
+    "audit": "node scripts/audit-guides.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.19",
