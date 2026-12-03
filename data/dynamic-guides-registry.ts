@@ -596,6 +596,11 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-chair-leg-protectors": () => import("./guides/best-chair-leg-protectors"),
   "best-office-chair-replacement-seat-cushion": () => import("./guides/best-office-chair-replacement-seat-cushion"),
   "best-high-chair-seat-cushion": () => import("./guides/best-high-chair-seat-cushion"),
+  "best-under-desk-footrest": () => import("./guides/best-under-desk-footrest"),
+  "best-seat-cushion-for-sciatica": () => import("./guides/best-seat-cushion-for-sciatica"),
+  "best-wedge-cushion-for-sitting": () => import("./guides/best-wedge-cushion-for-sitting"),
+  "best-standing-desk-anti-fatigue-mat": () => import("./guides/best-standing-desk-anti-fatigue-mat"),
+  "best-swivel-seat-cushion-for-car": () => import("./guides/best-swivel-seat-cushion-for-car"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);
