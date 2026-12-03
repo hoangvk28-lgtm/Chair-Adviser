@@ -634,5 +634,16 @@ issued the Creators API credentials, which still work.
   job, same decision pending.
 - **The stray guide** `how-to-mount-a-computer-monitor-with-or-without-holes` is
   still on disk, unregistered and uncommitted, awaiting the owner's decision.
-- **Waves 5 to 11 and the tag change are committed and NOT pushed.** Push only
-  after the owner approves the local preview.
+- **Push state, checked rather than assumed.** `origin/main` is at `462d50f`
+  ("Fix every legacy redirect, which 404d in the trailing-slash form"), a commit
+  this session did not make, which sits between wave 8 and wave 9. So waves 5 to
+  8 are already pushed, by another session. **Four commits are unpushed and the
+  push is a fast-forward**: wave 9 `b1ea9b2`, wave 10 `61d9495`, the tag change
+  `ac2453e`, wave 11 `4dde0d0`. Earlier notes in this file said waves 5 to 10
+  were unpushed; that was stale. Re-check with
+  `git log --oneline @{u}..HEAD` rather than trusting this file.
+- **Another session is committing to this repo.** Three peer sessions were live
+  during wave 7. `git pull` before starting a wave, as Stage A already says.
+- **The live site still carries the old affiliate tag** until `ac2453e` is
+  pushed and Cloudflare rebuilds. That is the one unpushed change with revenue
+  attached. Push only after the owner approves the local preview.
