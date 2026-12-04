@@ -1,0 +1,109 @@
+# Writer D: cross-writer template-frame worklist
+
+Each line is a 6-word skeleton that appears on 4 or more guides once all
+four writers' work is put together. Within your own list you are already
+clean; these only show up across the wave.
+
+## ELIMINATE (41 frames). Rewrite your instances so the skeleton is gone.
+
+- "and no chair was sat in"
+      your guides: best-cane-accent-chair, best-oversized-accent-chair
+- "is the one most likely to"
+      your guides: best-accent-chairs-set-of-2
+- "it is the heaviest of the"
+      your guides: best-floor-chair-with-back, best-seat-riser-cushion-for-elderly
+- "pounds it is lighter than the"
+      your guides: best-futon-chair, best-small-lift-recliner
+- "wipes clean with a damp cloth"
+      your guides: best-mid-century-accent-chair
+- "a larger sitter who wants a"
+      your guides: best-recliner-for-knee-replacement, best-recliner-for-swollen-legs, best-recliner-with-power-headrest
+- "a damp cloth after a spill"
+      your guides: best-mid-century-accent-chair
+- "a seat that is too high"
+      your guides: best-recliner-for-copd
+- "and a buyer who wants a"
+      your guides: best-recliner-for-swollen-legs, best-small-lift-recliner
+- "and a household that wants a"
+      your guides: best-futon-chair, best-mid-century-accent-chair
+- "and there is no test behind"
+      your guides: best-white-accent-chair
+- "and wipes with a damp cloth"
+      your guides: best-recliners-set-of-2
+- "back ends at the shoulder blades"
+      your guides: best-green-accent-chair, best-mid-century-accent-chair
+- "for a sitter who wants a"
+      your guides: best-small-lift-recliner, best-white-accent-chair
+- "pound rating is the lowest here"
+      your guides: best-accent-chair-for-bedroom, best-cane-accent-chair
+- "pounds it is heavier than the"
+      your guides: best-futon-chair, best-small-lift-recliner
+- "the chair on an uneven floor"
+      your guides: best-accent-chairs-for-elderly, best-small-accent-chair
+- "the front edge of the seat"
+      your guides: best-accent-chair-with-ottoman
+- "the lightest chair in the lineup"
+      your guides: best-accent-chair-for-bedroom, best-mid-century-accent-chair
+- "a heavier sitter who wants a"
+      your guides: best-cane-accent-chair, best-oversized-accent-chair
+- "a lighter sitter who wants a"
+      your guides: best-accent-chair-for-bedroom, best-mid-century-accent-chair
+- "a seat that is too low"
+      your guides: best-reclining-loveseat
+- "a sitter who needs a stated"
+      your guides: best-recliner-for-knee-replacement
+- "a sitter who wants a back"
+      your guides: best-bean-bag-chair-for-adults, best-floor-chair-with-back
+- "a sitter with stiff knees should"
+      your guides: best-accent-chair-for-bedroom, best-small-accent-chair
+- "and are the only two that"
+      your guides: best-green-accent-chair
+- "is a ceiling and not a"
+      your guides: best-blue-accent-chair, best-seat-riser-cushion-for-elderly
+- "is a different job from a"
+      your guides: best-small-lift-recliner
+- "is the highest in the lineup"
+      your guides: best-recliner-with-power-headrest, best-seat-riser-cushion-for-elderly
+- "is the lowest of the six"
+      your guides: best-accent-chair-with-ottoman
+- "is the nearest thing to a"
+      your guides: best-recliner-with-power-headrest, best-small-lift-recliner
+- "is the only chair here that"
+      your guides: best-accent-chairs-for-elderly
+- "is the only pick with a"
+      your guides: best-accent-chair-for-bedroom
+- "is the widest in the lineup"
+      your guides: best-oversized-accent-chair, best-recliner-with-power-headrest
+- "pocket springs under high density foam"
+      your guides: best-recliner-for-knee-replacement
+- "pound capacity is the highest in"
+      your guides: best-recliner-with-power-headrest
+- "so a heavier sitter has no"
+      your guides: best-floor-chair-with-back
+- "so it is a chair for"
+      your guides: best-accent-chair-with-ottoman, best-blue-accent-chair
+- "solid wood frame is rated to"
+      your guides: best-green-accent-chair, best-mid-century-accent-chair
+- "that print no seat height were"
+      your guides: best-futon-chair
+- "which is the cost of the"
+      your guides: best-accent-chairs-set-of-2, best-recliners-set-of-2
+
+## KEEP (16 frames). You own these; leave them, they are at or under 3.
+
+- "and a sitter who wants to"  keep on: best-accent-chairs-set-of-2, best-oversized-accent-chair, best-small-accent-chair
+- "inches wide it is the narrowest"  keep on: best-recliner-for-copd, best-small-accent-chair, best-small-lift-recliner
+- "leaves a shorter sitter s feet"  keep on: best-recliner-for-copd, best-recliner-for-knee-replacement, best-recliner-with-power-headrest
+- "leaves a tall sitter s shoulders"  keep on: best-cane-accent-chair, best-floor-chair-with-back, best-green-accent-chair
+- "pounds it is easy to move"  keep on: best-accent-chair-for-bedroom, best-bean-bag-chair-for-adults, best-floor-chair-with-back
+- "pounds it is the heaviest chair"  keep on: best-blue-accent-chair, best-futon-chair, best-recliner-with-power-headrest
+- "a heavy sitter has nothing to"  keep on: best-blue-accent-chair, best-gray-accent-chair, best-recliner-for-knee-replacement
+- "a sitter under about five foot"  keep on: best-accent-chairs-set-of-2, best-green-accent-chair, best-oversized-accent-chair
+- "about five foot ten will find"  keep on: best-accent-chair-with-ottoman, best-small-accent-chair, best-white-accent-chair
+- "firm in a cold room and"  keep on: best-futon-chair, best-reclining-loveseat
+- "for a sitter who needs a"  keep on: best-accent-chair-for-bedroom, best-accent-chairs-for-elderly, best-small-accent-chair
+- "is no test behind that claim"  keep on: best-gray-accent-chair, best-white-accent-chair
+- "no seat height is printed so"  keep on: best-accent-chairs-set-of-2, best-futon-chair, best-mid-century-accent-chair
+- "that may arrive on different days"  keep on: best-accent-chair-with-ottoman, best-mid-century-accent-chair
+- "the lowest in the lineup and"  keep on: best-recliners-set-of-2, best-small-accent-chair, best-small-lift-recliner
+- "with the tools in the box"  keep on: best-accent-chair-with-ottoman, best-white-accent-chair

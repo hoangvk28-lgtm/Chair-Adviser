@@ -23,7 +23,12 @@ rule is condensed here.
    budget-caps, dining-budget, dining-core, dining-practical, features,
    floors-mobility, gaming-budget, gaming-core, gaming-fit, gaming-platform,
    lounge-seating, materials, pain-relief, patio-budget, patio-core, patio-use,
-   recliner-budget, recliner-core, recliner-fit, sizing-fit, stools, use-case.
+   recliner-budget, recliner-core, recliner-fit, sizing-fit, stools, use-case,
+   and the wave 12 clusters: accent-seating, cushions-support, dining-style,
+   gaming-extra, office-niche, outdoor-portable, patio-sets, recliner-extra,
+   stools-sizing. **Each wave 12 file names an older file to read first** (for
+   example `stools-sizing.md` says read `stools.md`): read both, once, in the
+   same call as your cluster's compact files.
    If the file exists, use it and do NOT web search. If not, run 2
    WebSearch queries (how to choose, misleading listing specs, buying mistakes,
    year-three ownership), then write that file: 15 to 25 terse bullet facts, no
@@ -300,10 +305,32 @@ and yours joins them. Keep the substance exactly, which is that no chair was sat
 in and the scores are editorial rather than measurements, and build the wording
 on this guide's own axes:
 
-> "Comfort Scores weigh stated backrest, seat depth and user limit for a long
-> body, and they are editorial rankings with no laboratory number under them."
-> "Comfort Scores here rank the massage unit's type, coverage and power
-> arrangements, and they are editorial opinions that no testing stands behind."
+**Do not copy either wording below, and do not copy the shape of either.** The
+two examples that used to sit here were copied so faithfully that 157 published
+guides now share the clause "and they are editorial rankings with" and 132 share
+"editorial rankings with no laboratory number". Every one of those is a unique
+string, and every one came off one skeleton. Yours must not be the next.
+
+Three disclosures that differ in SHAPE, not only in nouns. Notice that the
+subject, the clause order and the sentence count are different in each:
+
+> "No chair here was sat in. The score is a judgement about the stated seat
+> depth, the backrest travel and the user limit, weighted for a long body."
+> "Treat the number as an argument rather than a measurement: it ranks the
+> massage unit's type, its coverage and the power arrangement behind it, and a
+> test bench produced none of it."
+> "Scoring is editorial. What moved a chair up the order was a footring a foot
+> can reach and a base wide enough not to tip, both read off what the stool
+> publishes."
+
+Rules for your own version, which is what stops the next skeleton:
+1. **Vary the structure.** Decide independently whether yours is one sentence or
+   two, whether the disclaimer opens or closes, and whether the grammatical
+   subject is the score, the chair, the reader or us.
+2. **The axes in it must be this guide's own axes**, named concretely enough that
+   the sentence cannot be moved to a sibling guide.
+3. Do not end on the phrase "editorial" plus a negation of testing. That shape
+   is spent. Say the same thing some other way.
 
 The same applies to a standard's scope. BIFMA X5.1 covers the same thing in
 every guide, which is fine, but anchor the statement to the chair in YOUR guide
@@ -315,6 +342,53 @@ chair in front of you.
 If one chair appears in several of your guides, each guide ranks it on a
 different axis, so it needs a different reason for being there. Repeating its
 pros bullets verbatim is the commonest source of near-duplicates.
+
+### The template frame, the duplicate that survives BOTH gates
+
+A portable closer is a SENTENCE that fits any guide. A **template frame** is a
+sentence SHAPE that does, and it is the larger failure. Told never to reuse a
+sentence, a writer keeps the skeleton and swaps one or two nouns per page. Every
+instance is then a unique string, `cross-dupe` is silent because nothing is
+identical, `near-dupe` is silent because the nouns carry enough of the
+similarity score, and the site ends up with one sentence on forty pages.
+
+This is measured. `template-frame.mjs` blanks every number and every proper name
+and counts how many guides share each remaining six-word skeleton. Over the
+published set it found:
+
+| guides | skeleton |
+| --- | --- |
+| 157 | "and they are editorial rankings with" |
+| 68 | "pounds it is the heaviest chair" |
+| 55 | "and it does not suit a" |
+| 44 | "cracks at the seat front edge" |
+| 44 | "wipes clean with a damp cloth" |
+
+Read that list carefully, because it is a list of the things this brief REQUIRES
+you to write: the Comfort Score disclosure, the weight comparison, the
+excluded-sitter sentence, the wear point, the upkeep line. **A rule that mandates
+a sentence invites a template for it**, and satisfying the rule with one shape
+across your whole list is the single most expensive mistake available to you.
+
+So for each of those five required elements, across your own list:
+- Write the excluded sitter as a different KIND of sentence from guide to guide.
+  "A six-footer's thighs will hang off the front" is a body doing something.
+  "Anyone past about 5 foot 10 should buy the X instead" is advice. "There is no
+  version of this chair that fits a 280 pound frame" is a flat refusal. Rotate
+  the kind, not the adjective.
+- The wear point and the upkeep line are about a specific material on a specific
+  chair. "Cracks at the seat front edge" on nine chairs means you wrote the
+  category, not the chair. Say what cracks, where, after what, on THAT one.
+- A weight or dimension comparison should sometimes lead with the body it
+  affects and sometimes with the figure, and sometimes it should be a clause
+  inside a longer sentence rather than its own sentence.
+
+**The self-check you can actually run:** pick any required sentence, line up all
+of your guides' versions of it in your head, and ask whether you could turn one
+into another by substituting words. If you could, they are one sentence. Rewrite
+until the grammar differs, not just the vocabulary. The coordinator runs
+`template-frame.mjs` over your list at threshold 4 before anything is registered,
+and nothing may exceed 3.
 
 ### The portable closer, the duplicate that survives your own gate
 

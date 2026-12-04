@@ -1,0 +1,64 @@
+# Writer A: cross-writer template-frame worklist
+
+Each line is a 6-word skeleton that appears on 4 or more guides once all
+four writers' work is put together. Within your own list you are already
+clean; these only show up across the wave.
+
+## ELIMINATE (14 frames). Rewrite your instances so the skeleton is gone.
+
+- "and no chair was sat in"
+      your guides: best-classroom-chairs, best-easy-to-clean-dining-chairs
+- "a heavier sitter should choose the"
+      your guides: best-brown-dining-chairs
+- "a seat that is too high"
+      your guides: best-gold-dining-chairs
+- "and a buyer who wants a"
+      your guides: best-velvet-bar-stools
+- "inches wide it is the narrowest"
+      your guides: best-dining-chairs-set-of-8
+- "is the reason to choose it"
+      your guides: best-classroom-chairs
+- "leaves a shorter sitter s feet"
+      your guides: best-navy-dining-chairs
+- "a sitter under about five foot"
+      your guides: best-swivel-dining-chairs
+- "about five foot ten will find"
+      your guides: best-brown-dining-chairs
+- "firm in a cold room and"
+      your guides: best-anti-slip-chair-pads
+- "is no test behind that claim"
+      your guides: best-gold-dining-chairs
+- "is not on offer and a"
+      your guides: best-bar-stools-with-arms
+- "that may arrive on different days"
+      your guides: best-velvet-bar-stools
+- "the back of the thigh and"
+      your guides: best-gold-dining-chairs
+
+## KEEP (25 frames). You own these; leave them, they are at or under 3.
+
+- "is the one most likely to"  keep on: best-dining-chairs-set-of-8, best-gold-dining-chairs, best-navy-dining-chairs
+- "wipes clean with a damp cloth"  keep on: best-34-inch-bar-stools, best-black-bar-stools, best-counter-stools-set-of-2
+- "a damp cloth after a spill"  keep on: best-bar-stools-for-seniors, best-bar-stools-set-of-2, best-counter-stools-set-of-2
+- "and a household that wants a"  keep on: best-bench-cushion, best-velvet-bar-stools, best-white-bar-stools
+- "and wipes with a damp cloth"  keep on: best-bar-stools-for-seniors, best-bar-stools-set-of-4, best-brown-dining-chairs
+- "back ends at the shoulder blades"  keep on: best-dining-chairs-set-of-8, best-gold-dining-chairs
+- "between the seat and the underside"  keep on: best-brown-dining-chairs, best-counter-stools-set-of-2, best-swivel-dining-chairs
+- "for a sitter who wants a"  keep on: best-26-inch-counter-stools, best-bar-stools-for-seniors, best-bench-cushion
+- "the chair on an uneven floor"  keep on: best-classroom-chairs, best-coastal-dining-chairs
+- "the front edge of the seat"  keep on: best-gold-dining-chairs, best-velvet-bar-stools
+- "a seat that is too low"  keep on: best-bar-stools-for-seniors, best-classroom-chairs
+- "a short and a tall sitter"  keep on: best-bar-stools-under-50, best-counter-stools-set-of-2, best-white-bar-stools
+- "a sitter who wants a back"  keep on: best-26-inch-counter-stools, best-34-inch-bar-stools
+- "from the floor to the underside"  keep on: best-bar-stools-with-arms, best-swivel-dining-chairs
+- "inches wide so four take about"  keep on: best-34-inch-bar-stools, best-bar-stools-set-of-4, best-black-bar-stools
+- "is the only pick that gives"  keep on: best-black-bar-stools, best-church-chairs
+- "is the only pick with a"  keep on: best-coastal-dining-chairs, best-dining-chairs-set-of-8, best-navy-dining-chairs
+- "is the pick for anyone who"  keep on: best-bar-stools-under-50, best-dining-chairs-set-of-8
+- "metal seat is cold and hard"  keep on: best-26-inch-counter-stools, best-black-bar-stools, best-white-bar-stools
+- "range is not printed so the"  keep on: best-bar-stools-for-seniors, best-bar-stools-set-of-2
+- "so it is a chair for"  keep on: best-dining-chairs-set-of-8, best-navy-dining-chairs
+- "solid wood frame is rated to"  keep on: best-coastal-dining-chairs, best-navy-dining-chairs
+- "that print no seat height were"  keep on: best-bar-stools-set-of-4, best-gold-dining-chairs, best-white-bar-stools
+- "the highest stated capacity of the"  keep on: best-bar-stools-set-of-2, best-coastal-dining-chairs, best-counter-stools-set-of-2
+- "the lowest rating of the six"  keep on: best-bar-stools-for-seniors, best-black-bar-stools, best-velvet-bar-stools

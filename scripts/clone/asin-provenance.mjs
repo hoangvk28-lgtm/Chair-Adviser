@@ -90,8 +90,25 @@ const supported = (v, pool) => pool.some((p) =>
   p === v || Math.abs(p - v) <= 0.051 || Math.round(p) === v || Math.round(p * 10) / 10 === v ||
   Math.abs(p * 2.54 - v) <= 0.2 || Math.abs(p / 2.54 - v) <= 0.2); // tolerate cm/inch conversion
 
-const UNIT = String.raw`(?:inch|inches|in\b|lb|lbs|pound|pounds|degree|degrees|cm)`;
-const RE = new RegExp(String.raw`((?:\d+(?:\.\d+)?|\.\d+))(?:\s*(?:-|to|–)\s*(?:\d+(?:\.\d+)?|\.\d+))?\s*${UNIT}`, "gi");
+// Wave 12. A figure whose unit is an inch MARK rather than the word, written
+// `18.5"` in a spec chip, was invisible to the scan side of both gates: 65
+// product spec blocks across 562 published guides carry one and not one of those
+// figures had ever been checked. The record side was never affected, because it
+// takes every number regardless of unit, which is why this was a silent false
+// NEGATIVE and not a false positive. Only the escaped form is matched: inside a
+// double-quoted field an inch mark must be written \" , while an unescaped "
+// is the field's own delimiter, so this cannot fire on a closing quote.
+// Adding a unit only ever adds checks, so this direction cannot push a writer
+// into deleting a true spec, which is the EXCEBET failure.
+const UNIT = String.raw`(?:inch|inches|in\b|lb|lbs|pound|pounds|degree|degrees|cm|\\"|''|\u2033|\u2032)`;
+// The inch MARK also appears as the inches half of a feet-and-inches pair:
+// `Fits 5'3" to 6'0"`. Without the lookbehind the gate reads the `0` of `6'0"`
+// as a standalone "0 inch" claim and reports two published guides for a figure
+// nobody wrote. A number carrying a feet mark immediately before it is part of
+// that pair, so it is skipped. Feet-and-inches sizing claims therefore remain
+// unchecked by this gate, which is what they were before the inch mark was
+// added and is a miss rather than a false accusation.
+const RE = new RegExp(String.raw`(?<![\d.'′])((?:\d+(?:\.\d+)?|\.\d+))(?:\s*(?:-|to|–)\s*(?:\d+(?:\.\d+)?|\.\d+))?\s*${UNIT}`, "gi");
 const ALLOW = new Set([1,2,3,4,5,6,7,8,9,10,11,12,2025,2026]);
 
 let bad = 0, checked = 0, prods = 0;

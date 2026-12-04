@@ -14,6 +14,30 @@
 // "Stretch Slipcovers for Dining Room Chairs" is not, and the two share a word.
 const DEFINITELY_A_CHAIR = ["slipcovered", "with slipcover", "removable cover"];
 
+// Wave 12. Same class of bug as the drafting chairs rejected for saying
+// "standing desk": a chair that names its own footrest was read as a footrest.
+// "OS MOTOR Gaming Chair with Headrest and Footrest for Home Office" matched the
+// accessory phrase "footrest for" and was dropped out of a gaming pool. Order is
+// what separates the two: a chair names the chair FIRST and its footrest after,
+// while an accessory listing opens with the footrest ("Under Desk Footrest for
+// Office Chair"). So the guard requires a chair word before the footrest word,
+// and it is deliberately not a bare "footrest" exemption.
+// First draft of this guard also kept two ComfiLife foot stools, whose titles
+// read "Foot Rest for Under Desk ... Under Desk Chair": the chair word was
+// there, just after the accessory's own name. So the footrest word must not
+// appear BEFORE the chair word. Verified over the whole fetched corpus: the
+// pair below recovers 77 real chairs and keeps zero accessories.
+const CHAIR_THEN_FOOTREST =
+  /\b(gaming|office|desk|computer|task|executive|ergonomic|recliner|reclining|accent|dining|camping|beach|patio|lounge|massage)\s+chairs?\b[^.]{0,80}\bfoot\s?rest\b/;
+const FOOTREST_WORD = /\bfoot\s?rest\b/;
+
+function chairNamingItsOwnFootrest(t) {
+  const m = CHAIR_THEN_FOOTREST.exec(t);
+  if (!m) return false;
+  const before = t.slice(0, m.index);
+  return !FOOTREST_WORD.test(before);
+}
+
 // Not a chair, however the title is worded. Applied to every seating category
 // and deliberately NOT to seating-accessories, where these are the product.
 const NOT_A_CHAIR = [
@@ -53,6 +77,15 @@ const NOT_A_CHAIR = [
   // every kept title in the corpus: these two matched all 4 hardware listings
   // and zero of the 3,073 real chairs.
   "folding bed", "gas strut",
+
+  // Wave 12. A coordinator Stage A retry on "patio chair with rubber feet" and
+  // "outdoor chair wide flat base no tube feet" pulled in foot caps, tube leg
+  // protector caps and a stack chair dolly, because the keyword was about feet.
+  // The existing "leg caps" and "silicone caps" did not catch "Feet Caps for
+  // 1.23\" Chair Leg" or "Tube Leg Protector Caps". A dolly carries chairs and
+  // has no seat. All three name a part or a trolley, never a thing to sit on,
+  // which is the shape of phrase this file says to reach for.
+  "feet caps", "leg protector", "chair dolly",
 
   // Wave 9. A home theater pool kept five Raffel Systems cup holder modules,
   // whose titles open "Power Recliner ... Theater Cup Holder", and a papasan
@@ -152,7 +185,8 @@ export function junkReason(item, categorySlug = "office-chairs") {
   const cat = WRONG_CATEGORY[categorySlug] ? categorySlug : "office-chairs";
   const t = norm(item.title);
   if (!t) return "no title";
-  const definitelyChair = DEFINITELY_A_CHAIR.some((p) => t.includes(p));
+  const definitelyChair = DEFINITELY_A_CHAIR.some((p) => t.includes(p))
+    || chairNamingItsOwnFootrest(t);
   const exempt = ACCESSORY_EXEMPT[cat] || [];
   if (cat !== "seating-accessories" && !definitelyChair) {
     for (const p of NOT_A_CHAIR) {

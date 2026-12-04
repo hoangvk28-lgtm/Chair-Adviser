@@ -1,0 +1,72 @@
+# Writer B: cross-writer template-frame worklist
+
+Each line is a 6-word skeleton that appears on 4 or more guides once all
+four writers' work is put together. Within your own list you are already
+clean; these only show up across the wave.
+
+## ELIMINATE (22 frames). Rewrite your instances so the skeleton is gone.
+
+- "is the one most likely to"
+      your guides: best-mesh-gaming-chair-under-150, best-vanity-stool
+- "pounds it is lighter than the"
+      your guides: best-gaming-chair-for-two-monitors, best-mesh-gaming-chair-under-150
+- "wipes clean with a damp cloth"
+      your guides: best-blue-gaming-chair
+- "and a sitter who wants to"
+      your guides: best-gaming-chair-for-neck-pain
+- "and wipes with a damp cloth"
+      your guides: best-vanity-stool
+- "between the seat and the underside"
+      your guides: best-leaning-stool, best-vanity-stool
+- "it makes no claim about any"
+      your guides: best-donut-cushion, best-lab-stool
+- "leaves a shorter sitter s feet"
+      your guides: best-gaming-chair-for-posture
+- "leaves a tall sitter s shoulders"
+      your guides: best-gaming-chair-for-sciatica
+- "pounds it is easy to move"
+      your guides: best-office-chair-for-dentists, best-office-chair-for-nurses
+- "pounds it is the heaviest chair"
+      your guides: best-gaming-chair-for-posture
+- "the front edge of the seat"
+      your guides: best-office-chair-for-nurses
+- "a seat that is too low"
+      your guides: best-vanity-stool
+- "a short and a tall sitter"
+      your guides: best-lab-stool
+- "a sitter who needs a stated"
+      your guides: best-blue-gaming-chair
+- "firm in a cold room and"
+      your guides: best-donut-cushion
+- "from the floor to the underside"
+      your guides: best-leaning-stool, best-vanity-stool
+- "is not on offer and a"
+      your guides: best-ergonomic-gaming-chair-under-300
+- "is the lowest of the six"
+      your guides: best-leaning-stool
+- "is the pick for anyone who"
+      your guides: best-gaming-chair-with-cup-holder
+- "range is not printed so the"
+      your guides: best-black-gaming-chair, best-purple-gaming-chair
+- "with the tools in the box"
+      your guides: best-red-gaming-chair
+
+## KEEP (17 frames). You own these; leave them, they are at or under 3.
+
+- "and no chair was sat in"  keep on: best-black-gaming-chair, best-gaming-chair-for-two-monitors, best-green-gaming-chair
+- "it is the heaviest of the"  keep on: best-blue-office-chair, best-leaning-stool, best-purple-gaming-chair
+- "a heavier sitter should choose the"  keep on: best-blue-office-chair, best-red-office-chair
+- "a seat that is too high"  keep on: best-blue-office-chair, best-gaming-chair-with-cup-holder
+- "and there is no test behind"  keep on: best-ergonomic-gaming-chair-under-300, best-mesh-gaming-chair-under-150, best-purple-gaming-chair
+- "is the reason to choose it"  keep on: best-gaming-chair-with-cup-holder, best-leaning-stool
+- "pound rating is the lowest here"  keep on: best-black-gaming-chair, best-gaming-chair-with-cup-holder, best-red-office-chair
+- "the lightest chair in the lineup"  keep on: best-gaming-chair-for-posture, best-mesh-gaming-chair-under-150
+- "a taller sitter will find the"  keep on: best-gaming-chair-for-sciatica, best-purple-gaming-chair
+- "is a different job from a"  keep on: best-donut-cushion, best-leaning-stool
+- "is the nearest thing to a"  keep on: best-lab-stool, best-leaning-stool
+- "is the one pick here that"  keep on: best-ergonomic-gaming-chair-under-300, best-office-chair-for-nurses
+- "is the only chair here that"  keep on: best-gaming-chair-with-cup-holder, best-mesh-gaming-chair-under-150
+- "pocket springs under high density foam"  keep on: best-black-gaming-chair, best-green-gaming-chair, best-office-chair-for-adhd
+- "pound capacity is the highest in"  keep on: best-gaming-chair-for-posture, best-gaming-chair-for-wide-hips
+- "the back of the thigh and"  keep on: best-gaming-chair-for-sciatica, best-mesh-gaming-chair-under-150, best-office-chair-for-nurses
+- "which is the cost of the"  keep on: best-ergonomic-gaming-chair-under-300, best-gaming-chair-for-two-monitors

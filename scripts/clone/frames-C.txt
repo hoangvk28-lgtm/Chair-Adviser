@@ -1,0 +1,95 @@
+# Writer C: cross-writer template-frame worklist
+
+Each line is a 6-word skeleton that appears on 4 or more guides once all
+four writers' work is put together. Within your own list you are already
+clean; these only show up across the wave.
+
+## ELIMINATE (34 frames). Rewrite your instances so the skeleton is gone.
+
+- "is the one most likely to"
+      your guides: best-patio-chairs-for-shade
+- "it is the heaviest of the"
+      your guides: best-backpack-beach-chair, best-rocking-camping-chair
+- "wipes clean with a damp cloth"
+      your guides: best-folding-stool, best-patio-chairs-set-of-4
+- "a damp cloth after a spill"
+      your guides: best-folding-stool
+- "a heavier sitter should choose the"
+      your guides: best-acacia-wood-patio-chairs, best-patio-chairs-set-of-4
+- "a seat that is too high"
+      your guides: best-patio-chairs-set-of-4
+- "and a sitter who wants to"
+      your guides: best-backpack-beach-chair
+- "and there is no test behind"
+      your guides: best-seat-cushion-for-truck-drivers
+- "back ends at the shoulder blades"
+      your guides: best-beach-chair-for-seniors
+- "inches wide it is the narrowest"
+      your guides: best-seat-cushion-for-truck-drivers
+- "is the reason to choose it"
+      your guides: best-beach-chair-for-seniors, best-tailgate-chairs
+- "leaves a tall sitter s shoulders"
+      your guides: best-patio-chairs-set-of-2
+- "pounds it is the heaviest chair"
+      your guides: best-rocking-camping-chair
+- "the chair on an uneven floor"
+      your guides: best-aluminum-patio-chairs
+- "the front edge of the seat"
+      your guides: best-beach-chair-for-seniors
+- "the lightest chair in the lineup"
+      your guides: best-beach-chair-for-seniors
+- "a heavy sitter has nothing to"
+      your guides: best-rollerblade-caster-wheels
+- "a taller sitter will find the"
+      your guides: best-backpack-beach-chair, best-low-profile-camping-chair
+- "for a sitter who needs a"
+      your guides: best-folding-stool
+- "inches wide so four take about"
+      your guides: best-outdoor-dining-chairs-set-of-4
+- "is a different job from a"
+      your guides: best-seat-cushion-for-truck-drivers
+- "is no test behind that claim"
+      your guides: best-seat-cushion-for-truck-drivers
+- "is the one pick here that"
+      your guides: best-aluminum-patio-chairs, best-patio-chairs-for-concrete-patio
+- "is the only chair here that"
+      your guides: best-double-camping-chair
+- "is the only pick that gives"
+      your guides: best-oversized-beach-chair, best-tailgate-chairs
+- "is the pick for anyone who"
+      your guides: best-camping-chair-with-canopy
+- "metal seat is cold and hard"
+      your guides: best-patio-chairs-set-of-2
+- "no seat height is printed so"
+      your guides: best-camping-chair-with-canopy
+- "pound capacity is the highest in"
+      your guides: best-stadium-seats-with-backs
+- "that may arrive on different days"
+      your guides: best-acacia-wood-patio-chairs
+- "the highest stated capacity of the"
+      your guides: best-stadium-seats-with-backs
+- "the lowest in the lineup and"
+      your guides: best-acacia-wood-patio-chairs
+- "the lowest rating of the six"
+      your guides: best-backpack-beach-chair
+- "with the tools in the box"
+      your guides: best-acacia-wood-patio-chairs
+
+## KEEP (16 frames). You own these; leave them, they are at or under 3.
+
+- "pounds it is lighter than the"  keep on: best-camping-chair-with-canopy, best-heavy-duty-camping-chair, best-kids-camping-chair
+- "a larger sitter who wants a"  keep on: best-folding-stool, best-oversized-beach-chair, best-rocking-camping-chair
+- "and a buyer who wants a"  keep on: best-fishing-chair, best-rollerblade-caster-wheels
+- "it makes no claim about any"  keep on: best-beach-chair-for-seniors, best-kids-camping-chair, best-seat-cushion-for-truck-drivers
+- "pounds it is heavier than the"  keep on: best-beach-chair-for-seniors, best-folding-stool, best-low-profile-camping-chair
+- "a heavier sitter who wants a"  keep on: best-backpack-beach-chair, best-stadium-seats-with-backs
+- "a lighter sitter who wants a"  keep on: best-backpack-beach-chair, best-rollerblade-caster-wheels
+- "a sitter who needs a stated"  keep on: best-aluminum-patio-chairs, best-fishing-chair
+- "a sitter with stiff knees should"  keep on: best-camping-chair-with-footrest, best-heavy-duty-camping-chair
+- "and are the only two that"  keep on: best-fishing-chair, best-office-chair-armrest-extender, best-patio-chairs-for-concrete-patio
+- "is a ceiling and not a"  keep on: best-heavy-duty-camping-chair, best-rollerblade-caster-wheels
+- "is not on offer and a"  keep on: best-lumbar-support-for-car-seat, best-patio-chairs-set-of-4
+- "is the highest in the lineup"  keep on: best-acacia-wood-patio-chairs, best-oversized-beach-chair
+- "is the lowest of the six"  keep on: best-acacia-wood-patio-chairs, best-outdoor-dining-chairs-set-of-4
+- "is the widest in the lineup"  keep on: best-heavy-duty-camping-chair, best-patio-chairs-set-of-4
+- "so a heavier sitter has no"  keep on: best-outdoor-rocking-chairs-set-of-2, best-patio-chairs-for-shade, best-patio-chairs-set-of-4

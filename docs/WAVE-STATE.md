@@ -4,15 +4,39 @@ Written 2026-12-02, 5:27 PM Asia/Bangkok. Read this first when resuming.
 
 To resume, say: **"đọc docs/WAVE-STATE.md và tiếp tục"**.
 
+> **Never quote this file's push state back to anybody.** It has been wrong
+> twice, and on 2026-12-04 a session repeated it to the owner instead of
+> checking. The push state lives in git and nowhere else:
+>
+> ```bash
+> git fetch origin && git log --oneline @{u}..HEAD   # empty means nothing to push
+> ```
+>
+> Everything below is a record of what happened, not a statement about what is
+> live now. Treat every line as stale until git says otherwise.
+
 ## Where things stand
+
+Last verified 2026-12-04 by `git fetch` plus `git log @{u}..HEAD`.
 
 | | |
 | --- | --- |
-| Published and committed | 292 `best-` roundups, 90 informational, 382 guides total |
-| Last commit | `73f779c` wave 6. Pushed state is `64f723a`, so waves 5 and 6 are committed locally but NOT pushed |
-| In flight | wave 7, 47 guides, both writers spawned 6:00 PM |
-| Stage A | running in background for waves 7 to 11, 199 topics |
-| Pool | 0 unassigned topics left. Waves 7 to 11 are the last ones. |
+| Published and committed | 491 `best-` roundups, 91 informational, 582 guides total |
+| Push state | `HEAD` and `origin/main` both at `eaba924`. **Nothing is unpushed.** Waves 5 to 11 and the affiliate-tag change are all live. |
+| Affiliate tag | `chairadviser-amz-20` is live, in all 3,023 link occurrences. The only `chairadviser-20` left in the tree is a comment in `lib/brand.ts` explaining the change. |
+| Wave 12 | **committed locally, not pushed.** 100 guides, 682 total. Awaiting the owner's preview. |
+| Pool | refilled on 2026-12-04 by `scripts/clone/plan-w12.mjs`. |
+
+### The history of this table being wrong, because the pattern repeats
+1. It claimed waves 5 and 6 were unpushed when they were not.
+2. It then claimed waves 5 to 10 were unpushed, corrected to four commits.
+3. On 2026-12-04 all four of those were already pushed by a peer session, and a
+   session read this file, told the owner that revenue-affecting work was still
+   sitting unpushed, and was corrected by the owner.
+
+Each time the file was written truthfully and then the world moved. A peer
+session commits to this repo, so **any claim here about what is pushed has a
+shelf life of hours.** That is why the command above sits before the table.
 
 Final site size when waves 6 to 11 land: **494 `best-` roundups**.
 
@@ -199,7 +223,8 @@ report did not name them.
 ## Updates, 6:00 PM
 
 - **Wave 6 committed as `73f779c`.** 46 guides, site now 292 best roundups and
-  382 guides. Waves 5 and 6 are both committed locally and NOT pushed.
+  382 guides. Waves 5 and 6 were committed locally and unpushed WHEN THIS LINE
+  WAS WRITTEN. Both are long since pushed.
 - **Wave 7 writers spawned**, lists `list-w7-A.txt` (20) and `-B.txt` (27).
   A covers use-case, patio-budget and two budget-caps; B covers patio-core and
   patio-budget. Outdoor is a new category for the site.
@@ -563,8 +588,9 @@ slug carries a constraint word.**
   part of running a wave, and awaiting the owner's decision.
 - **The stray guide** `how-to-mount-a-computer-monitor-with-or-without-holes` is
   still on disk, unregistered and uncommitted, awaiting the owner's decision.
-- **Waves 5 to 10 are committed and NOT pushed.** Push only after the owner
-  approves the local preview.
+- **Push state as of the wave 10 note:** waves 5 to 10 were committed locally.
+  This was true when written and is NOT true now. See the banner at the top of
+  this file; as of 2026-12-04 nothing is unpushed.
 
 
 ## Wave 11 is committed. The topic pool is empty. 582 pages.
@@ -625,8 +651,8 @@ issued the Creators API credentials, which still work.
 
 ## What is left
 
-- **The pool is empty.** Going further needs new keyword research to refill
-  `source-index.json`, which is a different job from running a wave.
+- **The pool was empty after wave 11 and was refilled for wave 12** by
+  `scripts/clone/plan-w12.mjs`, which is the script to copy for the next round.
 - **The template-frame backlog**: roughly 157 published guides share the Comfort
   Score frame, plus the x44 and x21 frames. A fixer per cluster. Awaiting the
   owner's decision.
@@ -634,16 +660,315 @@ issued the Creators API credentials, which still work.
   job, same decision pending.
 - **The stray guide** `how-to-mount-a-computer-monitor-with-or-without-holes` is
   still on disk, unregistered and uncommitted, awaiting the owner's decision.
-- **Push state, checked rather than assumed.** `origin/main` is at `462d50f`
-  ("Fix every legacy redirect, which 404d in the trailing-slash form"), a commit
-  this session did not make, which sits between wave 8 and wave 9. So waves 5 to
-  8 are already pushed, by another session. **Four commits are unpushed and the
-  push is a fast-forward**: wave 9 `b1ea9b2`, wave 10 `61d9495`, the tag change
-  `ac2453e`, wave 11 `4dde0d0`. Earlier notes in this file said waves 5 to 10
-  were unpushed; that was stale. Re-check with
-  `git log --oneline @{u}..HEAD` rather than trusting this file.
+- **Push state: nothing is unpushed.** Verified 2026-12-04: `HEAD` and
+  `origin/main` are both `eaba924`. The four commits a previous note called
+  unpushed (wave 9 `b1ea9b2`, wave 10 `61d9495`, the tag change `ac2453e`,
+  wave 11 `4dde0d0`) were pushed by a peer session. **Do not report a push state
+  from this file.** Run `git fetch origin && git log --oneline @{u}..HEAD`.
+- **The affiliate tag is live.** `chairadviser-amz-20` is what the site serves.
+  An earlier note said the old tag was still live pending a push; that is done.
 - **Another session is committing to this repo.** Three peer sessions were live
-  during wave 7. `git pull` before starting a wave, as Stage A already says.
-- **The live site still carries the old affiliate tag** until `ac2453e` is
-  pushed and Cloudflare rebuilds. That is the one unpushed change with revenue
-  attached. Push only after the owner approves the local preview.
+  during wave 7 and a peer pushed waves 9 to 11. `git pull` before starting a
+  wave, and `git fetch` before saying anything about what is or is not live.
+
+## Wave 12, in flight from 2026-12-04. 101 topics, 4 writers.
+
+The pool was empty after wave 11, so this round began with fresh keyword
+research rather than with Stage A. `scripts/clone/plan-w12.mjs` holds the whole
+candidate list and both dedupe passes, and is the file to copy for wave 14.
+
+Lists: `list-w12-A.txt` (25), `list-w12-B.txt` (26), `list-w13-A.txt` (26),
+`list-w13-B.txt` (24). Research: nine new files in `docs/research/`, each naming
+an older file to read first. All four writers ran at once at the owner's
+instruction, against the playbook's waves-of-2 rule.
+
+### Slug dedupe is not topic dedupe, and this is how the round nearly shipped three duplicates
+
+The normaliser in CLAUDE.md section 5 passed all 144 candidates with zero
+collisions, and so did a check against five independent slug sources: the guides
+directory, `data/guides.ts`, `public/_redirects`, `docs/legacy-urls.md` and the
+dynamic registry. Zero. **A slug can be unique while the page is not.**
+
+Two further passes found the real duplicates:
+
+1. **By eye against the published slug list**, 40 of 144 were dropped. Examples:
+   `best-30-inch-bar-stools` against the published `best-29-inch-bar-stools`,
+   which is the same stool; `best-patio-chairs-that-dont-rust` against
+   `best-weather-resistant-patio-chairs`. The full table with a reason per slug
+   is the `MANUAL_DROP` map in `plan-w12.mjs`.
+2. **By comparing each candidate POOL against all 490 published lineups.** This
+   is the pass that matters and no existing script did it, because
+   `lineup-overlap.mjs` reads specs that do not exist until a writer has written
+   them. Three topics had to be skipped after they had already been assigned:
+
+   | slug | why |
+   | --- | --- |
+   | `best-glider-recliner` | 4 of the 6 picks of the published `best-swivel-rocker-recliner` sit in its pool, and the pool's own titles read "Swivel Rocker Recliner / Nursery Glider Recliner". On Amazon a glider recliner IS a swivel rocker recliner. The mechanical distinction between a tipping runner and a parallel linkage is real; the product pool does not carry it. |
+   | `best-fabric-rocker-recliner` | all 6 picks of the published `best-rocker-recliner`, plus 4 of 6 from `best-fabric-recliner`. The topic is the intersection of two live pages. |
+   | `best-memory-foam-seat-cushion` | all 6 picks of `best-seat-cushion-for-office-chair`, plus 4 of 6 from `best-seat-cushion-under-50`. |
+
+**Run this pass before spawning, not after.** The script is
+`pool-vs-published.mjs` logic: for each new pool, count how many of each
+published guide's ASINs it contains, and read every result of 4 or more. It
+returned 47 results over 101 pools. Most are a possibility rather than a
+duplicate, since a writer can choose other picks, so the output is a briefing
+input and not a kill list: for the 14 borderline slugs the per-slug ASIN avoid
+lists went to the writers with the count of candidates remaining, which was
+never below 8. Only the three above had a pool that was essentially spent.
+
+### A pool can be exhausted before a word is written, and only Stage A fixes it
+
+Before spawning, five gaming slugs had exactly ONE candidate not already ranked
+on a published page: sciatica, posture, wide-hips, ergonomic-under-300 and
+mesh-under-150. `search.mjs` on three fresh keywords each took the pools from 10
+to 19, 10 to 24, 12 to 21, 14 to 35 and 13 to 28. Sixteen slugs were refilled
+this way. **Count free candidates against the whole published set before
+spawning, not overlap against the one sibling you happen to be looking at.**
+
+Two genuinely thin pools were also rescued rather than skipped:
+`best-swivel-dining-chairs` 6 to 19 and `best-camping-chair-with-canopy` 6 to 14.
+
+### Two junk.mjs bugs, both the shape CLAUDE.md predicts
+
+CLAUDE.md says every gate bug so far is "the record states the figure in a form
+the gate cannot parse". These two are the filter's version of the same thing: the
+title states what the product IS in a form the filter reads as an accessory.
+
+1. **A chair that names its own footrest was dropped as a footrest.** "OS MOTOR
+   Gaming Chair with Headrest and Footrest for Home Office" matched the phrase
+   `footrest for`. Order is what separates the two cases: a chair names the chair
+   first and its footrest after, while an accessory listing opens with the
+   footrest. The fix is `chairNamingItsOwnFootrest()`, a chair word followed by a
+   footrest word with no footrest word before it. Diffed over the whole corpus:
+   **10,440 candidates, 78 verdicts changed, 75 real chairs recovered, zero
+   accessories kept.** The first draft omitted the before-check and kept two
+   ComfiLife foot stools whose titles read "Foot Rest for Under Desk ... Under
+   Desk Chair", which is why the check exists.
+   **This bug had been silently thinning published gaming pools for ten waves.**
+2. **`best-wobble-stool` kept 5 items, all kids' classroom wiggle stools**, while
+   12 real adult wobble stools were dropped for saying "Standing Desk Chair" in
+   their titles. This is the drafting-chair bug from CLAUDE.md section 4b exactly,
+   and the infrastructure for it already existed: `junkProfile:
+   "standing-desk-chairs"`. Set on `best-wobble-stool`, `best-leaning-stool` and
+   `best-rolling-shop-stool`. The pool inverted from 5 wrong products to 11 right
+   ones. **The item count alone said 5 and looked like a thin pool; only the
+   drop reasons showed it was an inverted one.**
+
+### The lean brief was the source of the template-frame backlog
+
+CLAUDE.md records that 196 of 486 guides shared one skeleton for the Comfort
+Score disclosure, the one piece of wording the project calls non-negotiable.
+`template-frame.mjs` now puts it at 157 guides for "and they are editorial
+rankings with" and 132 for "editorial rankings with no laboratory number".
+
+**The cause was in `docs/BEST-GUIDE-BRIEF-LEAN.md` itself.** The two example
+disclosures it offered as models both ended on that exact clause. Writers were
+told the sentence must never be boilerplate and were then handed the boilerplate
+to copy. The brief now carries three examples that differ in STRUCTURE rather
+than in nouns, an explicit instruction not to copy either the wording or the
+shape, a rule against ending on "editorial" plus a negation of testing, and a
+new "template frame" section with the measured table.
+
+**The general lesson, which is worth more than the fix: when a wave repeats a
+mistake the brief warns against, read the brief for an example of the mistake.**
+A rule stated once and demonstrated once is learned from the demonstration.
+
+### The excluded-sitter audit cannot be done by pattern, and the reason is structural
+
+CLAUDE.md tells the coordinator to audit the excluded-sitter sentence by hand
+with "a broad set of shapes, not one", and records that a narrow pattern once
+flagged 120 of 299 products wrongly. Wave 12 pushed that further and the result
+is worth stating plainly.
+
+A 29-pattern audit over writer A and B's 299 products flagged 14. **All 14 had
+the sentence.** The wording the patterns missed: "the VAKTULS is the better fit
+for that sitter", "a bar above 38 inches is out of its reach", "the Brage Living
+wipes clean instead", "a 34 inch seat is a climb and a fall for young children".
+
+Patterns were then added FROM that prose, taking the set to 46. It flagged 8.
+**All 8 had the sentence**, in wording the 46 still missed: "should not choose
+it", "should pass on", "will be paying for a feature they switch off", "a heavy
+sitter should not buy a chair that prints no rating", "will not enjoy woven
+fabric".
+
+Final count: **0 of 299 missing. 22 of 22 flags were false.**
+
+The cause is not a weak pattern list, it is a contradiction between two rules
+this project holds at once:
+- the excluded-sitter sentence is **required** in every description;
+- `template-frame.mjs` requires that its SHAPE differ from guide to guide.
+
+A writer obeying both produces 299 differently-shaped sentences, which is
+exactly the set no pattern can enumerate. **Pattern coverage and shape variety
+are inversely related, so the better the writing the worse the audit performs.**
+
+So: do not act on a pattern audit of this sentence. Use it only to pick a sample
+to READ. Where a writer admits to trimming by script, read all of its flags;
+where a writer trimmed by hand, read five and stop. The 35-of-155 ratio CLAUDE.md
+uses to detect a script after the fact is still valid, because a script's
+omissions are total rather than differently worded.
+
+### A non-numeric claim is still checkable, and it is worth checking
+
+The provenance gates only see digits, so a certification, standard or material
+is invisible to both. A crude substring audit over A and B's 50 guides for 13
+certifying bodies flagged 4. Reading them: `iso` matched inside "compar-iso-n";
+the BIFMA line was a NEGATIVE claim, that the chair gives up the stated testing,
+which is the honest form; and the other two attributed a claim to a named
+SIBLING chair, which is the blind spot CLAUDE.md names. Those two were checked
+against the sibling's own record and both were true: PrimeZone states
+"Solid FSC-Certified rubberwood frame", MALOL states "an SGS-certified gas lift".
+
+**Result: 0 unsupported certification claims in 50 guides.** The audit is cheap
+and worth repeating, with three rules learned here: match whole words not
+substrings, read the polarity before calling a hit, and resolve the claim to the
+brand it is attributed to rather than to the product entry it sits in.
+
+### Gate change: both provenance gates now read the inch MARK
+
+A spec written `18.5"` rather than `18.5 inches` was invisible to the SCAN side
+of both gates, because `UNIT` listed only word units. 65 product spec blocks
+across 562 published guides carry one, and none of those figures had ever been
+checked. The record side was never affected, since it takes every number
+regardless of unit, so this was a silent false NEGATIVE, not a false accusation.
+
+`UNIT` in both gates now also accepts `\"`, `''`, `″` and `′`, and a lookbehind
+blocks a match that starts mid-number or after a feet mark, so `Fits 5'3" to
+6'0"` is no longer read as a "0 inch" claim. Feet-and-inches sizing claims
+remain unchecked, which is what they were before and is a miss rather than a
+false accusation.
+
+**Diffed over all 563 guides and 3,400 products: 0 verdicts changed.** The hole
+was real and closing it caught nothing, which is the honest result and the one
+to record. Keep the fix: the next fabricated figure written with an inch mark
+would have walked through.
+
+Two notes for whoever touches these gates next:
+- The "this chair actually states:" preview line is unit-aware and was therefore
+  prime-blind while the verdict logic was not. It printed a record summary with
+  the real figure missing, which sent this session chasing a gate bug that did
+  not exist. **A gate's human-readable preview must share the gate's own
+  parsing, or it will mislead the person reading it.** It now does.
+- Before patching a gate, confirm which SIDE is blind. The record side here
+  takes every number and needed nothing.
+
+### Two writer-side findings the gates caught correctly
+
+- **Derived figures in a spec chip.** `best-salon-stool` put "9.5 inches of
+  cylinder travel" and "6.3 inches" in `specs`, both correct subtractions of a
+  published range's endpoints, neither published. The gate is right to flag it: a
+  spec chip reads as the maker's own figure. The fix is to move the arithmetic
+  into prose, which shows its working and which the gates deliberately do not
+  scan. Note the research file for the cluster had ASKED for cylinder travel, so
+  **a research file that names a derived specification will produce exactly this,
+  and should say where to put it.**
+- **Rounding up is not licence to overstate.** `best-camping-chair-with-canopy`
+  wrote "About 11.1 lb" against a record of 11.0231131, and "About 13.3 lb"
+  against 13.007273458. CLAUDE.md's "round up or keep the decimal" exists to stop
+  understating; it does not permit 11.02 to become 11.1. The gate's tolerance is
+  0.051. With a long decimal, keep two places or use the nearest whole number.
+
+## Wave 12 is committed. 100 guides, 682 total. Not pushed.
+
+Four writers at once, at the owner's instruction, against the playbook's
+waves-of-2 rule. 101 topics assigned, **1 skipped by a writer**
+(`best-36-inch-bar-stools`: only 2 stools in the pool reach 36 inches and the
+rest are the 34 inch lineup, confirmed after a Stage A retry) on top of the 3
+the coordinator skipped before spawning.
+
+### Final gate state, over the wave's 100 and then over all 682
+
+| gate | result |
+| --- | --- |
+| `cross-dupe` 45/2 over the wave | 0 |
+| `cross-dupe` 45/2 over **all 682 published slugs** | **0** |
+| `template-frame` threshold 4 | clean, nothing above 3 |
+| `near-dupe` 0.9 | 7 pairs, each the same arithmetic with different chairs and figures |
+| `asin-provenance` | 0 on 600 products |
+| `numeric-provenance` | 0 fabricated PRODUCT figures |
+| `lineup-overlap` | 0 pairs sharing 4+ of 6 picks, 595 distinct ASINs |
+| excluded-sitter sentence | present on all 600, verified by reading samples |
+| certification claims | 0 unsupported |
+| SEO budgets, `relatedGuides`, price leakage, dashes, brackets, voice gate | 0 issues |
+| typecheck, lint | clean |
+| build | prints both "Compiled successfully" and "Finished TypeScript", 707 HTML pages |
+| `page-compliance` | 689 pages, 0 issues |
+
+The 682-slug `cross-dupe` reaching zero is new. CLAUDE.md records 321 blocks at
+threshold 30 among waves 1 to 6 as an outstanding backlog; that run is a
+different threshold, but at 45/2 the whole site is now clean.
+
+### Four writers at once costs exactly one extra round, and this is its shape
+
+Each writer was clean on `template-frame` within its own 24 to 26 guides. Run
+over the combined 100, the wave had **74 skeletons at 4 or more**. Nobody
+reused a sentence; four writers independently reached the same sentence SHAPES,
+because they were given the same brief, the same required sentences and the same
+nine research files.
+
+The fix took three rounds and is worth copying:
+1. **Allocate, do not ask everyone to vary.** For each frame, the writer holding
+   the most instances KEEPS up to 3 and every other writer eliminates its own.
+   Telling all four to "vary the shape" would have traded 74 frames for 74 new
+   ones. Worklists were generated per writer into `scripts/clone/frames-<W>.txt`
+   so the instruction was a file rather than a 74-item message.
+2. That took 74 to 9, each at exactly 4 with one instance per writer. **Nine
+   single-sentence edits**, allocated to whoever held fewest, finished it.
+3. Two more appeared from the rewrites themselves, which is why the combined gate
+   must be re-run after every round rather than trusted once.
+
+**The cheaper route is the playbook's: two waves of two.** With A and B finished
+first, their frames would have been known before C and D wrote a word, and the
+briefs for C and D could have forbidden those shapes up front.
+
+### The brief and the research files were causing the duplication
+
+Both root causes were in the coordinator's own files, not in the writers:
+- The lean brief's two example Comfort Score disclosures both ended on "and they
+  are editorial rankings with no laboratory number under them". **157 published
+  guides share that clause.** Writers copied the example they were given. Replaced
+  with three examples that differ in STRUCTURE, plus a rule against ending on
+  "editorial" plus a negation of testing.
+- `docs/research/cushions-support.md` contained a ready-made sentence about a
+  cushion wider than the seat bridging the edges. It reached two writers' pages
+  as one sentence. Rewritten as an instruction, and **all nine wave 12 research
+  files now carry a header saying they hold findings, not sentences.**
+
+**When a wave repeats a mistake the brief warns against, read the brief for an
+example of the mistake.** A rule stated once and demonstrated once is learned
+from the demonstration.
+
+### junk.mjs gained three more phrases, by the fixed procedure
+
+A coordinator Stage A retry on "patio chair with rubber feet" pulled in foot
+caps, tube leg protector caps and a stack chair dolly. Added `feet caps`,
+`leg protector` and `chair dolly`. **10,934 candidates, 3 verdicts changed, all
+three accessories, zero real chairs lost.** The existing `leg caps` and
+`silicone caps` did not catch "Feet Caps for 1.23\" Chair Leg".
+
+### Pools: three skips, and how many had to be refilled
+
+Checking each new pool against all 490 published lineups before spawning is now
+a required step, and it is not the same as `lineup-overlap`, which cannot run
+until specs exist. It found three topics whose pool was already the lineup of a
+live page, and they were skipped before a writer touched them.
+
+It also found **five gaming pools with exactly ONE candidate not already ranked
+somewhere**. Sixteen slugs were refilled with fresh keywords before spawning:
+sciatica 10 to 19, posture 10 to 24, wide-hips 12 to 21, ergonomic-under-300 14
+to 35, mesh-under-150 13 to 28. Two thin pools were rescued rather than skipped
+(`best-swivel-dining-chairs` 6 to 19, `best-camping-chair-with-canopy` 6 to 14),
+and `best-patio-chairs-for-concrete-patio` was refilled mid-wave from 12 to 15
+after a writer honestly reported it had only 5 picks and one of them was a bench.
+**A bench is not a chair on a page whose slug says chairs.**
+
+### What is left
+
+- **Nothing is pushed.** Wave 12 is one local commit. `git log --oneline @{u}..HEAD`.
+- **The template-frame backlog on older guides** is untouched: roughly 157 guides
+  share the Comfort Score frame, plus the x44 and x21 frames. Its root cause is
+  now fixed in the brief, so a fixer per cluster would not be undone by the next
+  wave.
+- **The topic pool is empty again.** `scripts/clone/plan-w12.mjs` is the file to
+  copy for wave 14: it holds the candidate list, the normaliser and the
+  `MANUAL_DROP` table with a reason per dropped slug.

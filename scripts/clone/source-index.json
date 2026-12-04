@@ -7703,5 +7703,1354 @@
   "batch": 11,
   "writer": "B",
   "wave": 1
+ },
+ {
+  "slug": "best-26-inch-counter-stools",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "26 inch counter stools",
+  "queries": [
+   "26 inch counter stools",
+   "26 inch bar stools set"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-34-inch-bar-stools",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "34 inch bar stools",
+  "queries": [
+   "34 inch bar stools",
+   "extra tall bar stools 34"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-36-inch-bar-stools",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "36 inch bar stools",
+  "queries": [
+   "36 inch bar stools",
+   "spectator height bar stool"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-bar-stools-set-of-2",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "bar stools set of 2",
+  "queries": [
+   "bar stools set of 2",
+   "2 piece bar stool set"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-bar-stools-set-of-4",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "bar stools set of 4",
+  "queries": [
+   "bar stools set of 4",
+   "4 piece counter stool set"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-counter-stools-set-of-2",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "counter stools set of 2",
+  "queries": [
+   "counter stools set of 2",
+   "counter height stools 2 pack"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-bar-stools-under-50",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "bar stools under 50",
+  "queries": [
+   "bar stools under 50",
+   "cheap bar stool single"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-bar-stools-with-arms",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "bar stools with arms",
+  "queries": [
+   "bar stools with arms",
+   "bar stool with armrests swivel"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-bar-stools-for-seniors",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "bar stools for seniors",
+  "queries": [
+   "bar stools for seniors",
+   "easy to get out of bar stool"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-narrow-bar-stools",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "narrow bar stools",
+  "queries": [
+   "narrow bar stools",
+   "slim bar stool small kitchen"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-black-bar-stools",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "black bar stools",
+  "queries": [
+   "black bar stools",
+   "matte black bar stool set"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-white-bar-stools",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "white bar stools",
+  "queries": [
+   "white bar stools",
+   "white counter stool modern"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-velvet-bar-stools",
+  "category": "dining-kitchen",
+  "cluster": "stools-sizing",
+  "mainKeyword": "velvet bar stools",
+  "queries": [
+   "velvet bar stools",
+   "velvet counter stool gold legs"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-swivel-dining-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "swivel dining chairs",
+  "queries": [
+   "swivel dining chairs",
+   "swivel dining chair set"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-dining-chairs-set-of-8",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "dining chairs set of 8",
+  "queries": [
+   "dining chairs set of 8",
+   "8 piece dining chair set"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-navy-dining-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "navy dining chairs",
+  "queries": [
+   "navy dining chairs",
+   "navy blue upholstered dining chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-brown-dining-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "brown dining chairs",
+  "queries": [
+   "brown dining chairs",
+   "brown leather dining chair set"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-gold-dining-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "gold dining chairs",
+  "queries": [
+   "gold dining chairs",
+   "gold leg dining chair set"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-coastal-dining-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "coastal dining chairs",
+  "queries": [
+   "coastal dining chairs",
+   "woven seagrass dining chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-easy-to-clean-dining-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "easy to clean dining chairs",
+  "queries": [
+   "easy to clean dining chairs",
+   "wipeable dining chair family"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-banquet-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "banquet chairs",
+  "queries": [
+   "banquet chairs",
+   "stackable banquet chair padded"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-church-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "church chairs",
+  "queries": [
+   "church chairs",
+   "stackable church sanctuary chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-classroom-chairs",
+  "category": "dining-kitchen",
+  "cluster": "dining-style",
+  "mainKeyword": "classroom chairs",
+  "queries": [
+   "classroom chairs",
+   "stackable student classroom chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-accent-chairs-set-of-2",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "accent chairs set of 2",
+  "queries": [
+   "accent chairs set of 2",
+   "pair of accent chairs living room"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-accent-chair-with-ottoman",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "accent chair with ottoman",
+  "queries": [
+   "accent chair with ottoman",
+   "accent chair and ottoman set"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-gray-accent-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "gray accent chair",
+  "queries": [
+   "gray accent chair",
+   "grey upholstered accent chair"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-blue-accent-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "blue accent chair",
+  "queries": [
+   "blue accent chair",
+   "navy accent chair living room"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-green-accent-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "green accent chair",
+  "queries": [
+   "green accent chair",
+   "emerald velvet accent chair"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-white-accent-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "white accent chair",
+  "queries": [
+   "white accent chair",
+   "cream accent chair modern"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-small-accent-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "small accent chair",
+  "queries": [
+   "small accent chair",
+   "small space accent chair narrow"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-oversized-accent-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "oversized accent chair",
+  "queries": [
+   "oversized accent chair",
+   "extra wide accent chair"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-cane-accent-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "cane accent chair",
+  "queries": [
+   "cane accent chair",
+   "rattan accent chair boho"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-mid-century-accent-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "mid century accent chair",
+  "queries": [
+   "mid century accent chair",
+   "mid century modern lounge chair"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-accent-chair-for-bedroom",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "accent chair for bedroom",
+  "queries": [
+   "accent chair for bedroom",
+   "bedroom corner chair small"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-accent-chairs-for-elderly",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "accent chairs for elderly",
+  "queries": [
+   "accent chairs for elderly",
+   "high seat accent chair firm"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-bean-bag-chair-for-adults",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "bean bag chair for adults",
+  "queries": [
+   "bean bag chair for adults",
+   "large bean bag chair adult"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-floor-chair-with-back",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "floor chair with back",
+  "queries": [
+   "floor chair with back",
+   "adjustable floor chair back support"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-futon-chair",
+  "category": "recliners-lounge",
+  "cluster": "accent-seating",
+  "mainKeyword": "futon chair",
+  "queries": [
+   "futon chair",
+   "convertible futon chair sleeper"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-reclining-loveseat",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "reclining loveseat",
+  "queries": [
+   "reclining loveseat",
+   "double recliner loveseat"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-recliners-set-of-2",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "recliners set of 2",
+  "queries": [
+   "recliners set of 2",
+   "matching recliner pair living room"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-glider-recliner",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "glider recliner",
+  "queries": [
+   "glider recliner",
+   "gliding recliner chair nursery"
+  ],
+  "status": "skipped",
+  "skipReason": "pool shares 4 of the 6 picks of the published best-swivel-rocker-recliner, and its own titles read \"Swivel Rocker Recliner / Nursery Glider Recliner\": on Amazon a glider recliner IS a swivel rocker recliner. Also 2 of 6 with best-nursery-glider and 1 each with best-glider-chair and best-leather-rocker-recliner. The mechanical distinction is real but the product pool is not."
+ },
+ {
+  "slug": "best-small-lift-recliner",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "small lift recliner",
+  "queries": [
+   "small lift recliner",
+   "petite lift chair recliner"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-recliner-for-knee-replacement",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "recliner for knee replacement",
+  "queries": [
+   "recliner for knee replacement",
+   "recliner after knee surgery leg"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-recliner-for-swollen-legs",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "recliner for swollen legs",
+  "queries": [
+   "recliner for swollen legs",
+   "leg elevation recliner edema"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-recliner-for-copd",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "recliner for copd",
+  "queries": [
+   "recliner for copd",
+   "upright recliner breathing support"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-recliner-with-power-headrest",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "recliner with power headrest",
+  "queries": [
+   "recliner with power headrest",
+   "power recliner adjustable headrest"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-fabric-rocker-recliner",
+  "category": "recliners-lounge",
+  "cluster": "recliner-extra",
+  "mainKeyword": "fabric rocker recliner",
+  "queries": [
+   "fabric rocker recliner",
+   "upholstered rocking recliner"
+  ],
+  "status": "skipped",
+  "skipReason": "all 6 picks of the published best-rocker-recliner sit in this pool, plus 4 of 6 from best-fabric-recliner. The topic is the intersection of two pages we already have."
+ },
+ {
+  "slug": "best-camping-chair-with-footrest",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "camping chair with footrest",
+  "queries": [
+   "camping chair with footrest",
+   "reclining camp chair footrest"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-camping-chair-with-canopy",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "camping chair with canopy",
+  "queries": [
+   "camping chair with canopy",
+   "camp chair with shade canopy"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-rocking-camping-chair",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "rocking camping chair",
+  "queries": [
+   "rocking camping chair",
+   "camp rocker chair outdoor"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-heavy-duty-camping-chair",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "heavy duty camping chair",
+  "queries": [
+   "heavy duty camping chair",
+   "camping chair 500 lb capacity"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-double-camping-chair",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "double camping chair",
+  "queries": [
+   "double camping chair",
+   "two person camp loveseat chair"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-low-profile-camping-chair",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "low profile camping chair",
+  "queries": [
+   "low profile camping chair",
+   "low seat camping chair concert"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-backpack-beach-chair",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "backpack beach chair",
+  "queries": [
+   "backpack beach chair",
+   "beach chair with backpack straps"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-beach-chair-for-seniors",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "beach chair for seniors",
+  "queries": [
+   "beach chair for seniors",
+   "easy up beach chair elderly"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-oversized-beach-chair",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "oversized beach chair",
+  "queries": [
+   "oversized beach chair",
+   "extra wide beach chair heavy duty"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-stadium-seats-with-backs",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "stadium seats with backs",
+  "queries": [
+   "stadium seats with backs",
+   "bleacher seat with back support"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-folding-stool",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "folding stool",
+  "queries": [
+   "folding stool",
+   "portable folding stool compact"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-fishing-chair",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "fishing chair",
+  "queries": [
+   "fishing chair",
+   "fishing chair with rod holder"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-tailgate-chairs",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "tailgate chairs",
+  "queries": [
+   "tailgate chairs",
+   "tailgating chair cooler"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-kids-camping-chair",
+  "category": "outdoor-patio",
+  "cluster": "outdoor-portable",
+  "mainKeyword": "kids camping chair",
+  "queries": [
+   "kids camping chair",
+   "toddler camp chair outdoor"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-patio-chairs-set-of-4",
+  "category": "outdoor-patio",
+  "cluster": "patio-sets",
+  "mainKeyword": "patio chairs set of 4",
+  "queries": [
+   "patio chairs set of 4",
+   "4 piece outdoor chair set"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-patio-chairs-set-of-2",
+  "category": "outdoor-patio",
+  "cluster": "patio-sets",
+  "mainKeyword": "patio chairs set of 2",
+  "queries": [
+   "patio chairs set of 2",
+   "2 pack patio chair"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-outdoor-dining-chairs-set-of-4",
+  "category": "outdoor-patio",
+  "cluster": "patio-sets",
+  "mainKeyword": "outdoor dining chairs set of 4",
+  "queries": [
+   "outdoor dining chairs set of 4",
+   "patio dining chair 4 pack"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-aluminum-patio-chairs",
+  "category": "outdoor-patio",
+  "cluster": "patio-sets",
+  "mainKeyword": "aluminum patio chairs",
+  "queries": [
+   "aluminum patio chairs",
+   "cast aluminum patio chair set"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-acacia-wood-patio-chairs",
+  "category": "outdoor-patio",
+  "cluster": "patio-sets",
+  "mainKeyword": "acacia wood patio chairs",
+  "queries": [
+   "acacia wood patio chairs",
+   "acacia outdoor chair set"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-patio-chairs-for-shade",
+  "category": "outdoor-patio",
+  "cluster": "patio-sets",
+  "mainKeyword": "patio chairs for shade",
+  "queries": [
+   "patio chairs for shade",
+   "patio chair with canopy shade"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-patio-chairs-for-concrete-patio",
+  "category": "outdoor-patio",
+  "cluster": "patio-sets",
+  "mainKeyword": "patio chairs for concrete patio",
+  "queries": [
+   "patio chairs for concrete patio",
+   "outdoor chair concrete floor feet"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-outdoor-rocking-chairs-set-of-2",
+  "category": "outdoor-patio",
+  "cluster": "patio-sets",
+  "mainKeyword": "outdoor rocking chairs set of 2",
+  "queries": [
+   "outdoor rocking chairs set of 2",
+   "porch rocker set of 2"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-office-chair-for-wide-shoulders",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "office chair for wide shoulders",
+  "queries": [
+   "office chair for wide shoulders",
+   "broad shoulder office chair back width"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-office-chair-for-nurses",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "office chair for nurses",
+  "queries": [
+   "office chair for nurses",
+   "clinic chair easy clean wipeable"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-office-chair-for-dentists",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "dental operator stool",
+  "queries": [
+   "dental operator stool",
+   "dentist chair stool back support"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-office-chair-for-adhd",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "office chair for adhd",
+  "queries": [
+   "office chair for adhd",
+   "fidget friendly active office chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-wobble-stool",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "wobble stool",
+  "queries": [
+   "wobble stool",
+   "wobble stool active sitting desk"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-leaning-stool",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "leaning stool",
+  "queries": [
+   "leaning stool",
+   "perch stool standing desk lean"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-rolling-shop-stool",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "rolling shop stool",
+  "queries": [
+   "rolling shop stool",
+   "garage stool with wheels seat"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-salon-stool",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "salon stool",
+  "queries": [
+   "salon stool",
+   "hydraulic salon stool with back"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-lab-stool",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "lab stool",
+  "queries": [
+   "lab stool",
+   "laboratory stool adjustable height"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-vanity-stool",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "vanity stool",
+  "queries": [
+   "vanity stool",
+   "makeup vanity stool chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-red-office-chair",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "red office chair",
+  "queries": [
+   "red office chair",
+   "red mesh desk chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-blue-office-chair",
+  "category": "office-chairs",
+  "cluster": "office-niche",
+  "mainKeyword": "blue office chair",
+  "queries": [
+   "blue office chair",
+   "navy blue task chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-gaming-chair-with-cup-holder",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "gaming chair with cup holder",
+  "queries": [
+   "gaming chair with cup holder",
+   "gaming chair cup holder armrest"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-gaming-chair-for-sciatica",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "gaming chair for sciatica",
+  "queries": [
+   "gaming chair for sciatica",
+   "gaming chair sciatica seat cushion"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-gaming-chair-for-neck-pain",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "gaming chair for neck pain",
+  "queries": [
+   "gaming chair for neck pain",
+   "gaming chair neck support headrest"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-gaming-chair-for-posture",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "gaming chair for posture",
+  "queries": [
+   "gaming chair for posture",
+   "posture gaming chair lumbar"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-gaming-chair-for-wide-hips",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "gaming chair for wide hips",
+  "queries": [
+   "gaming chair for wide hips",
+   "wide seat gaming chair hips"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-ergonomic-gaming-chair-under-300",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "ergonomic gaming chair under 300",
+  "queries": [
+   "ergonomic gaming chair under 300",
+   "ergonomic gaming chair budget"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-mesh-gaming-chair-under-150",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "mesh gaming chair under 150",
+  "queries": [
+   "mesh gaming chair under 150",
+   "cheap mesh gaming chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-red-gaming-chair",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "red gaming chair",
+  "queries": [
+   "red gaming chair",
+   "red and black gaming chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-blue-gaming-chair",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "blue gaming chair",
+  "queries": [
+   "blue gaming chair",
+   "blue gaming chair racing"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-green-gaming-chair",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "green gaming chair",
+  "queries": [
+   "green gaming chair",
+   "green gaming chair racing style"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-purple-gaming-chair",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "purple gaming chair",
+  "queries": [
+   "purple gaming chair",
+   "purple gaming chair rgb"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-black-gaming-chair",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "black gaming chair",
+  "queries": [
+   "black gaming chair",
+   "all black gaming chair"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-gaming-chair-for-two-monitors",
+  "category": "gaming-chairs",
+  "cluster": "gaming-extra",
+  "mainKeyword": "gaming chair for dual monitors",
+  "queries": [
+   "gaming chair for dual monitors",
+   "gaming chair high back dual monitor"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-donut-cushion",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "donut cushion",
+  "queries": [
+   "donut cushion",
+   "donut pillow tailbone relief"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "B"
+ },
+ {
+  "slug": "best-memory-foam-seat-cushion",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "memory foam seat cushion",
+  "queries": [
+   "memory foam seat cushion",
+   "memory foam chair pad office"
+  ],
+  "status": "skipped",
+  "skipReason": "all 6 picks of the published best-seat-cushion-for-office-chair sit in this pool, plus 4 of 6 from best-seat-cushion-under-50."
+ },
+ {
+  "slug": "best-seat-cushion-for-truck-drivers",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "seat cushion for truck drivers",
+  "queries": [
+   "seat cushion for truck drivers",
+   "truck driver seat cushion long haul"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-lumbar-support-for-car-seat",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "lumbar support for car seat",
+  "queries": [
+   "lumbar support for car seat",
+   "car lumbar cushion back support"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-seat-cushion-for-wheelchair",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "wheelchair seat cushion",
+  "queries": [
+   "wheelchair seat cushion",
+   "wheelchair cushion pressure relief"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
+ },
+ {
+  "slug": "best-bench-cushion",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "bench cushion indoor",
+  "queries": [
+   "bench cushion indoor",
+   "dining bench cushion long"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-rollerblade-caster-wheels",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "rollerblade caster wheels",
+  "queries": [
+   "rollerblade caster wheels",
+   "office chair wheels hardwood rubber"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-office-chair-armrest-extender",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "armrest extender office chair",
+  "queries": [
+   "armrest extender office chair",
+   "chair arm extension pad"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "A"
+ },
+ {
+  "slug": "best-anti-slip-chair-pads",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "non slip chair pads",
+  "queries": [
+   "non slip chair pads",
+   "chair cushion with ties non slip"
+  ],
+  "status": "inprogress",
+  "wave": 12,
+  "w": "A"
+ },
+ {
+  "slug": "best-seat-riser-cushion-for-elderly",
+  "category": "seating-accessories",
+  "cluster": "cushions-support",
+  "mainKeyword": "seat riser cushion for elderly",
+  "queries": [
+   "seat riser cushion for elderly",
+   "high seat cushion help standing"
+  ],
+  "status": "inprogress",
+  "wave": 13,
+  "w": "B"
  }
 ]
